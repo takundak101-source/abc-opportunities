@@ -26,7 +26,7 @@ add_action('transition_post_status', function ($new_status, $old_status, $post) 
         return;
     }
 
-    $github_owner = 'itshertakue';
+    $github_owner = 'takundak101-source';
     $github_repo  = 'abc-opportunities';
     $github_token = 'YOUR_GITHUB_PAT';
 

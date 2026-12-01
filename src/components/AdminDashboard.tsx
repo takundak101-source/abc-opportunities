@@ -134,7 +134,7 @@ export default function AdminDashboard() {
   const [categoryFilter, setCategoryFilter] = useState("all");
 
   // GitHub config
-  const [owner, setOwner] = useState("itshertakue");
+  const [owner, setOwner] = useState("takundak101-source");
   const [repo, setRepo] = useState("abc-opportunities");
   const [branch, setBranch] = useState("main");
   const [token, setToken] = useState("");
