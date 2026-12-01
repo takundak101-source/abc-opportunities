@@ -34,7 +34,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: "npm"
           cache-dependency-path: package-lock.json
 
@@ -80,12 +80,17 @@ jobs:
       # 7. Deploy to Firebase Hosting (public access, zero restrictions)
       - name: Deploy to Firebase Hosting
         if: env.CHANGED == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'repository_dispatch' || github.event_name == 'push'
-        uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-          projectId: abcopportunities-3751a
-          channelId: live
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$FIREBASE_SA" ]; then
+            echo "ERROR: FIREBASE_SERVICE_ACCOUNT repository secret is missing!"
+            exit 1
+          fi
+          printf '%s' "$FIREBASE_SA" > /tmp/firebase-sa.json
+          export GOOGLE_APPLICATION_CREDENTIALS=/tmp/firebase-sa.json
+          npx --yes firebase-tools deploy --only hosting --project abcopportunities-3751a --non-interactive
+          rm -f /tmp/firebase-sa.json
 
       # 8. Auto-post newly synced listings (with live abcopportunities.com link) to Social Media
       - name: Share new posts to Social Media
