@@ -1,9 +1,9 @@
 name: ABC Opportunities – Auto Sync & Deploy
 
 on:
-  # Run every 30 minutes automatically
+  # Run every 30 minutes at off-peak minutes (avoids :00/:30 GitHub queue delays)
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "13,43 * * * *"
 
   # Deploy immediately on push to main (and fetch any new posts unless it's an Admin edit)
   push:
