@@ -10,8 +10,10 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const NEW_POSTS_FILE = join(__dirname, ".new-posts.json");
+const POSTS_FILE = join(__dirname, "../src/data/posts.json");
 const SITE_URL = process.env.SITE_URL || "https://abcopportunities.com";
 const MAX_PER_RUN = 5;
+const MAX_MANUAL_BATCH = 25;
 
 function buildPayload(post) {
   const url = `${SITE_URL}/blog/${post.slug}`;
@@ -338,15 +340,49 @@ async function postToWebhook(post, payload) {
 }
 
 async function main() {
-  if (!existsSync(NEW_POSTS_FILE)) {
-    console.log("No .new-posts.json file — skipping social posting.");
-    return;
+  const shareDateEnv = (process.env.SHARE_DATE || "").trim();
+  const shareSlugsEnv = (process.env.SHARE_SLUGS || "").trim();
+  let newPosts = [];
+  let limit = MAX_PER_RUN;
+
+  if (shareDateEnv || shareSlugsEnv) {
+    if (!existsSync(POSTS_FILE)) {
+      console.log("posts.json not found — skipping manual share.");
+      return;
+    }
+    const allPosts = JSON.parse(
+      readFileSync(POSTS_FILE, "utf8").replace(/^\uFEFF/, "")
+    );
+    if (shareSlugsEnv) {
+      const slugSet = new Set(
+        shareSlugsEnv
+          .split(",")
+          .map((s) => s.trim())
+          .filter(Boolean)
+      );
+      newPosts = allPosts.filter((p) => slugSet.has(p.slug));
+    } else {
+      const targetDate =
+        shareDateEnv.toLowerCase() === "today"
+          ? new Date().toISOString().slice(0, 10)
+          : shareDateEnv.slice(0, 10);
+      newPosts = allPosts.filter((p) => (p.date || "").startsWith(targetDate));
+    }
+    limit = MAX_MANUAL_BATCH;
+    console.log(
+      `Manual batch share matched ${newPosts.length} post(s) (limit ${limit}).`
+    );
+  } else {
+    if (!existsSync(NEW_POSTS_FILE)) {
+      console.log("No .new-posts.json file — skipping social posting.");
+      return;
+    }
+    const raw = readFileSync(NEW_POSTS_FILE, "utf8").replace(/^\uFEFF/, "");
+    newPosts = JSON.parse(raw);
   }
 
-  const raw = readFileSync(NEW_POSTS_FILE, "utf8").replace(/^\uFEFF/, "");
-  const newPosts = JSON.parse(raw);
   if (!Array.isArray(newPosts) || newPosts.length === 0) {
-    console.log("No new posts to share on social media.");
+    console.log("No matching posts to share on social media.");
     return;
   }
 
@@ -372,7 +408,7 @@ async function main() {
     return;
   }
 
-  const batch = newPosts.slice(0, MAX_PER_RUN).reverse();
+  const batch = newPosts.slice(0, limit).reverse();
   console.log(`Sharing ${batch.length} new post(s) (image + link)...`);
 
   for (const post of batch) {

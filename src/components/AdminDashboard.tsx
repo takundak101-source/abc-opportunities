@@ -11,11 +11,14 @@ import {
   signOut,
 } from "firebase/auth";
 import {
+  Check,
   CheckCircle2,
+  Copy,
   Download,
   ExternalLink,
   Eye,
   Github,
+  Image as ImageIcon,
   KeyRound,
   Lock,
   LogOut,
@@ -24,6 +27,7 @@ import {
   RefreshCw,
   Save,
   Search,
+  Share2,
   ShieldCheck,
   Trash2,
   UploadCloud,
@@ -132,6 +136,11 @@ export default function AdminDashboard() {
   // Search & filter
   const [search, setSearch] = useState("");
   const [categoryFilter, setCategoryFilter] = useState("all");
+  const [dateFilter, setDateFilter] = useState("");
+
+  // Social share modal
+  const [showShareModal, setShowShareModal] = useState(false);
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   // GitHub config
   const [owner, setOwner] = useState("takundak101-source");
@@ -445,8 +454,77 @@ export default function AdminDashboard() {
     URL.revokeObjectURL(url);
   }
 
+  async function copyText(key: string, text: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedKey(key);
+      setTimeout(() => setCopiedKey(null), 2000);
+    } catch {
+      setStatus({ type: "error", message: "Clipboard copy blocked by browser." });
+    }
+  }
+
+  async function triggerBatchSocialWorkflow(batchPosts: OpportunityPost[]) {
+    if (!token.trim()) {
+      setShowShareModal(false);
+      setShowSettings(true);
+      setStatus({
+        type: "error",
+        message: "Connect your GitHub token first to auto-post via GitHub.",
+      });
+      return;
+    }
+    if (batchPosts.length === 0) return;
+
+    setBusy(true);
+    setStatus(null);
+    try {
+      const slugs = batchPosts
+        .slice(0, 25)
+        .map((p) => p.slug)
+        .join(",");
+      const res = await fetch(
+        `https://api.github.com/repos/${owner.trim()}/${repo.trim()}/actions/workflows/sync-deploy.yml/dispatches`,
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${token.trim()}`,
+            Accept: "application/vnd.github+json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            ref: branch.trim(),
+            inputs: { share_slugs: slugs },
+          }),
+        }
+      );
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.message || `Trigger failed (${res.status})`);
+      }
+      setShowShareModal(false);
+      setStatus({
+        type: "success",
+        message: `Sent ${Math.min(batchPosts.length, 25)} post(s) to GitHub Social Auto-Poster!`,
+      });
+    } catch (err) {
+      setStatus({
+        type: "error",
+        message:
+          err instanceof Error
+            ? err.message
+            : "Failed to trigger batch social share.",
+      });
+    } finally {
+      setBusy(false);
+    }
+  }
+
   const filteredPosts = useMemo(() => {
     return posts.filter((post) => {
+      if (dateFilter && !(post.date || "").startsWith(dateFilter)) {
+        return false;
+      }
       if (
         categoryFilter !== "all" &&
         post.categorySlug !== categoryFilter &&
@@ -464,7 +542,16 @@ export default function AdminDashboard() {
       }
       return true;
     });
-  }, [posts, categoryFilter, search]);
+  }, [posts, categoryFilter, search, dateFilter]);
+
+  const shareBatchPosts = useMemo(() => {
+    if (selectedSlugs.size > 0) {
+      return posts.filter((p) => selectedSlugs.has(p.slug));
+    }
+    return filteredPosts.slice(0, 25);
+  }, [posts, filteredPosts, selectedSlugs]);
+
+  const todayIsoDate = new Date().toISOString().slice(0, 10);
 
   const counts = useMemo(() => {
     return {
@@ -986,9 +1073,9 @@ export default function AdminDashboard() {
       </div>
 
       {/* Controls Bar */}
-      <div className="bg-white dark:bg-[#0C1E26] p-4 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <div className="flex flex-1 flex-col sm:flex-row gap-3">
-          <div className="relative flex-1">
+      <div className="bg-white dark:bg-[#0C1E26] p-4 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 flex flex-col xl:flex-row xl:items-center justify-between gap-3">
+        <div className="flex flex-1 flex-col sm:flex-row flex-wrap gap-2.5">
+          <div className="relative flex-1 min-w-[200px]">
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="search"
@@ -1010,9 +1097,51 @@ export default function AdminDashboard() {
               </option>
             ))}
           </select>
+
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() =>
+                setDateFilter((d) => (d === todayIsoDate ? "" : todayIsoDate))
+              }
+              className={`px-3 py-2 text-xs font-bold rounded-xl border transition-colors ${
+                dateFilter === todayIsoDate
+                  ? "bg-[#D97706] text-white border-[#D97706]"
+                  : "border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+              }`}
+            >
+              Today
+            </button>
+            <input
+              type="date"
+              value={dateFilter}
+              onChange={(e) => setDateFilter(e.target.value)}
+              aria-label="Filter by date"
+              className="px-2.5 py-1.5 text-xs sm:text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100"
+            />
+            {dateFilter && (
+              <button
+                type="button"
+                onClick={() => setDateFilter("")}
+                aria-label="Clear date filter"
+                className="p-1.5 text-slate-400 hover:text-slate-600"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            )}
+          </div>
         </div>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            disabled={shareBatchPosts.length === 0}
+            onClick={() => setShowShareModal(true)}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white text-sm font-bold disabled:opacity-50"
+          >
+            <Share2 className="w-4 h-4" />
+            Share {selectedSlugs.size > 0 ? "Selected" : dateFilter ? "Day" : "Batch"} ({shareBatchPosts.length})
+          </button>
           {selectedSlugs.size > 0 && (
             <button
               type="button"
@@ -1348,6 +1477,168 @@ export default function AdminDashboard() {
                 </button>
               </div>
             </form>
+          </div>
+        </div>
+      )}
+
+      {/* Batch Social Media Share Modal */}
+      {showShareModal && (
+        <div className="fixed inset-0 z-50 bg-black/55 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white dark:bg-[#0C1E26] rounded-2xl border border-[#E2E8F0] dark:border-slate-700 shadow-xl w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden">
+            <div className="px-5 sm:px-6 py-4 border-b border-[#E2E8F0] dark:border-slate-700 flex items-center justify-between gap-3">
+              <div>
+                <h2 className="text-lg font-extrabold text-[#082F3A] dark:text-white flex items-center gap-2">
+                  <Share2 className="w-5 h-5 text-[#D97706]" />
+                  Share {shareBatchPosts.length} Opportunity Post(s)
+                </h2>
+                <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
+                  Copy all links at once for WhatsApp/Facebook/LinkedIn, or
+                  auto-post all via GitHub.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowShareModal(false)}
+                className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            {/* Batch Top Actions */}
+            <div className="px-5 sm:px-6 py-3.5 bg-[#F0FDFA] dark:bg-slate-900/70 border-b border-[#E2E8F0] dark:border-slate-700 flex flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => {
+                  const digest = shareBatchPosts
+                    .map(
+                      (p, i) =>
+                        `${i + 1}. ${p.title}\n${SITE_CONFIG.url}/blog/${p.slug}`
+                    )
+                    .join("\n\n");
+                  copyText("digest", digest);
+                }}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0F4C5C] hover:bg-[#082F3A] text-white text-xs sm:text-sm font-bold"
+              >
+                {copiedKey === "digest" ? (
+                  <Check className="w-4 h-4" />
+                ) : (
+                  <Copy className="w-4 h-4" />
+                )}
+                {copiedKey === "digest"
+                  ? "Copied All Posts!"
+                  : `Copy All ${shareBatchPosts.length} Posts + Links`}
+              </button>
+
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => triggerBatchSocialWorkflow(shareBatchPosts)}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white text-xs sm:text-sm font-bold disabled:opacity-50"
+              >
+                <UploadCloud className="w-4 h-4" />
+                Auto-Post All via GitHub
+              </button>
+            </div>
+
+            {/* Per-post Quick Share List */}
+            <div className="p-5 sm:p-6 overflow-y-auto space-y-3 flex-1">
+              {shareBatchPosts.map((post) => {
+                const postUrl = `${SITE_CONFIG.url}/blog/${post.slug}`;
+                const caption = `${post.title}\n\n${postUrl}`;
+                const copyId = `post-${post.slug}`;
+
+                return (
+                  <div
+                    key={post.slug}
+                    className="p-3.5 rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 flex flex-col sm:flex-row sm:items-center gap-3.5"
+                  >
+                    {post.featuredImage && (
+                      <img
+                        src={post.featuredImage}
+                        alt={post.title}
+                        className="w-full sm:w-20 h-32 sm:h-16 object-cover rounded-lg shrink-0"
+                      />
+                    )}
+
+                    <div className="flex-1 min-w-0">
+                      <p className="text-sm font-bold text-[#082F3A] dark:text-white line-clamp-2">
+                        {post.title}
+                      </p>
+                      <p className="text-xs text-[#0F4C5C] dark:text-teal-300 truncate mt-0.5">
+                        {postUrl}
+                      </p>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => copyText(copyId, caption)}
+                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-[#E2E8F0] dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100"
+                      >
+                        {copiedKey === copyId ? (
+                          <Check className="w-3.5 h-3.5 text-emerald-600" />
+                        ) : (
+                          <Copy className="w-3.5 h-3.5" />
+                        )}
+                        {copiedKey === copyId ? "Copied" : "Copy"}
+                      </button>
+
+                      {post.featuredImage && (
+                        <a
+                          href={post.featuredImage}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-[#E2E8F0] dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100"
+                        >
+                          <ImageIcon className="w-3.5 h-3.5" />
+                          Image
+                        </a>
+                      )}
+
+                      <a
+                        href={`https://wa.me/?text=${encodeURIComponent(caption)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold"
+                      >
+                        WhatsApp
+                      </a>
+                      <a
+                        href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(
+                          postUrl
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-2.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold"
+                      >
+                        FB
+                      </a>
+                      <a
+                        href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(
+                          postUrl
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-2.5 py-1.5 rounded-lg bg-sky-700 hover:bg-sky-800 text-white text-xs font-bold"
+                      >
+                        LinkedIn
+                      </a>
+                      <a
+                        href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(
+                          post.title
+                        )}&url=${encodeURIComponent(postUrl)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold"
+                      >
+                        X
+                      </a>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       )}

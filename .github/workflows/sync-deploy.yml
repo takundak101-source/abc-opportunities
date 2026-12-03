@@ -12,6 +12,15 @@ on:
 
   # Also allow manual trigger from GitHub UI or Admin Dashboard
   workflow_dispatch:
+    inputs:
+      share_date:
+        description: "Optional YYYY-MM-DD date to batch-share all posts from that day"
+        required: false
+        default: ""
+      share_slugs:
+        description: "Optional comma-separated post slugs to batch-share"
+        required: false
+        default: ""
 
   # Trigger instantly (0 min wait) when a post is published on applynow.co.zw
   repository_dispatch:
@@ -94,10 +103,12 @@ jobs:
 
       # 8. Auto-post newly synced listings (with live abcopportunities.com link) to Social Media
       - name: Share new posts to Social Media
-        if: env.CHANGED == 'true'
+        if: env.CHANGED == 'true' || github.event.inputs.share_date != '' || github.event.inputs.share_slugs != ''
         run: node scripts/post-social.mjs
         env:
           SITE_URL: "https://abcopportunities.com"
+          SHARE_DATE: ${{ github.event.inputs.share_date }}
+          SHARE_SLUGS: ${{ github.event.inputs.share_slugs }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
