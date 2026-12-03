@@ -20,7 +20,7 @@ export default function Header() {
             Scholarships
           </span>
           <span className="hidden sm:inline font-semibold text-amber-300 shrink-0">
-            100% Free to Apply • Updated Automatically
+            100% Free to Apply • Updated Daily
           </span>
         </div>
       </div>
