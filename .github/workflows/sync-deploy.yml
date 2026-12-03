@@ -54,6 +54,7 @@ jobs:
         run: node scripts/sync-posts.mjs
         env:
           SOURCE_FEED_API: ${{ secrets.SOURCE_FEED_API }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       # 4. Commit updated posts.json and mirrored images back to repo (only if changed)
       - name: Commit updated posts and media

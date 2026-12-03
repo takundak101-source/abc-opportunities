@@ -24,6 +24,9 @@ const API_BASE =
   process.env.APPLYNOW_API ||
   "https://applynow.co.zw/wp-json/wp/v2";
 const MAX_POSTS = 1000;
+const MAX_BACKFILL_REWRITES = 8;
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 
 const CAT_MAP = {
   7: { slug: "remote", name: "Remote" },
@@ -105,6 +108,98 @@ async function mirrorImageLocally(imageUrl, slug) {
   } catch {
     return null;
   }
+}
+
+function extractExternalLinks(html) {
+  const matches = [...(html || "").matchAll(/<a[^>]+href=["']([^"']+)["'][^>]*>(.*?)<\/a>/gi)];
+  return matches
+    .map((m) => ({
+      href: m[1],
+      text: m[2].replace(/<[^>]+>/g, "").trim() || "Apply Here",
+    }))
+    .filter((l) => /^https?:\/\//i.test(l.href) && !/applynow\.co\.zw/i.test(l.href));
+}
+
+async function rewriteWithGemini(post) {
+  if (!GEMINI_API_KEY) return null;
+
+  const links = extractExternalLinks(post.content);
+  const prompt = `You are a senior career editor for ABC Opportunities (abcopportunities.com).
+Rewrite the following opportunity listing into fresh, 100% original, natural English prose so it reads distinctly from the source while keeping EVERY factual detail accurate.
+
+Rules:
+1. Keep 100% of facts intact: organization name, job title, location, salary/stipend, deadlines, requirements, email addresses, and ALL external application links (<a href="..." target="_blank" rel="noopener">...</a>).
+2. Rewrite the headline ("title") cleanly without changing the organization, role, or salary.
+3. Write a concise 1-sentence "excerpt" (max 160 characters).
+4. Rewrite "content" as clean semantic HTML using <h2>, <h3>, <p>, <ul>, <li>, <strong>, and <a> tags (no <h1>, no markdown, no <html>/<body> wrappers). Reorder or group paragraphs naturally and add a short helpful <h2>Application Tips for Candidates</h2> section with 3 tailored tips for this role.
+5. Never mention "applynow" anywhere.
+
+Return strict JSON with keys: "title", "excerpt", "content".
+
+Input Title: ${post.title}
+Category: ${post.categoryName}
+Input HTML:
+${post.content}`;
+
+  const modelsToTry = [GEMINI_MODEL, "gemini-3.5-flash-lite"];
+  for (const model of modelsToTry) {
+    try {
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(
+          GEMINI_API_KEY
+        )}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.7,
+              responseMimeType: "application/json",
+            },
+          }),
+        }
+      );
+
+      if (!res.ok) {
+        const errTxt = await res.text().catch(() => "");
+        console.warn(`  Gemini (${model}) HTTP ${res.status}: ${errTxt.slice(0, 140)}`);
+        continue;
+      }
+
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!rawText) continue;
+
+      const parsed = JSON.parse(rawText);
+      if (!parsed.title || !parsed.content) continue;
+
+      let rewrittenContent = scrubBranding(parsed.content);
+      // Ensure every original application link is preserved
+      const missingLinks = links.filter((l) => !rewrittenContent.includes(l.href));
+      if (missingLinks.length > 0) {
+        const linksHtml = missingLinks
+          .map(
+            (l) =>
+              `<li><a href="${l.href}" target="_blank" rel="noopener"><strong>${l.text}</strong></a></li>`
+          )
+          .join("");
+        rewrittenContent += `\n<h3>Official Application Links</h3><ul>${linksHtml}</ul>`;
+      }
+
+      const cleanExcerpt = scrubBranding(parsed.excerpt || post.excerpt).slice(0, 177);
+      return {
+        ...post,
+        title: scrubBranding(parsed.title),
+        excerpt: cleanExcerpt,
+        content: rewrittenContent,
+        rewritten: true,
+      };
+    } catch (err) {
+      console.warn(`  Gemini rewrite failed (${model}): ${err.message}`);
+    }
+  }
+  return null;
 }
 
 async function mapPost(p) {
@@ -230,14 +325,41 @@ async function main() {
 
     for (const p of items) {
       if (!existingSlugs.has(p.slug)) {
-        const mapped = await mapPost(p);
+        let mapped = await mapPost(p);
+        if (GEMINI_API_KEY) {
+          const rewritten = await rewriteWithGemini(mapped);
+          if (rewritten) {
+            mapped = rewritten;
+            console.log(`  NEW + REWRITTEN [${mapped.categoryName}]: ${mapped.title}`);
+          } else {
+            console.log(`  NEW [${mapped.categoryName}]: ${mapped.title}`);
+          }
+          await new Promise((r) => setTimeout(r, 1200));
+        } else {
+          console.log(`  NEW [${mapped.categoryName}]: ${mapped.title}`);
+        }
         newPosts.push(mapped);
-        console.log(`  NEW [${mapped.categoryName}]: ${mapped.title}`);
       }
     }
   }
 
-  if (newPosts.length === 0 && !migratedExisting) {
+  // Backfill original AI wording for existing posts not yet rewritten
+  let backfilled = 0;
+  if (GEMINI_API_KEY) {
+    for (let i = 0; i < existing.length && backfilled < MAX_BACKFILL_REWRITES; i++) {
+      if (!existing[i].rewritten) {
+        const rewritten = await rewriteWithGemini(existing[i]);
+        if (rewritten) {
+          existing[i] = rewritten;
+          backfilled++;
+          console.log(`  REWRITTEN existing: ${rewritten.title}`);
+        }
+        await new Promise((r) => setTimeout(r, 1500));
+      }
+    }
+  }
+
+  if (newPosts.length === 0 && !migratedExisting && backfilled === 0) {
     writeFileSync(NEW_POSTS_FILE, "[]", "utf8");
     console.log("No new posts. Nothing to update.");
     return;
