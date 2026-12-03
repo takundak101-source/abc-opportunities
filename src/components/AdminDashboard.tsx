@@ -398,7 +398,7 @@ export default function AdminDashboard() {
     }
   }
 
-  async function triggerApplyNowSync() {
+  async function triggerContentSync() {
     if (!token.trim()) {
       setShowSettings(true);
       setStatus({
@@ -429,7 +429,7 @@ export default function AdminDashboard() {
       setStatus({
         type: "success",
         message:
-          "Triggered ApplyNow sync workflow on GitHub Actions! Click Connect & Load Live Posts in ~1 minute.",
+          "Triggered content sync workflow on GitHub Actions! Click Connect & Load Live Posts in ~1 minute.",
       });
     } catch (err) {
       setStatus({
@@ -865,11 +865,11 @@ export default function AdminDashboard() {
           <button
             type="button"
             disabled={busy}
-            onClick={triggerApplyNowSync}
+            onClick={triggerContentSync}
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-sm font-semibold text-[#0F4C5C] bg-[#F0FDFA] dark:bg-slate-800 hover:bg-[#CCFBF1] disabled:opacity-50"
           >
             <RefreshCw className={`w-4 h-4 ${busy ? "animate-spin" : ""}`} />
-            Sync ApplyNow
+            Sync Latest Posts
           </button>
 
           <button

@@ -19,8 +19,13 @@ export function GET() {
     .map((post) => {
       const link = `${SITE_CONFIG.url}/blog/${post.slug}`;
       const pubDate = new Date(post.date).toUTCString();
-      const enclosure = post.featuredImage
-        ? `<enclosure url="${escapeXml(post.featuredImage)}" type="image/jpeg" />`
+      const imgUrl = post.featuredImage
+        ? post.featuredImage.startsWith("/")
+          ? `${SITE_CONFIG.url}${post.featuredImage}`
+          : post.featuredImage
+        : "";
+      const enclosure = imgUrl
+        ? `<enclosure url="${escapeXml(imgUrl)}" type="image/jpeg" />`
         : "";
       return `    <item>
       <title>${escapeXml(post.title)}</title>

@@ -91,6 +91,11 @@ export function buildWebsiteJsonLd() {
   };
 }
 
+export function resolveImageUrl(img?: string | null): string {
+  if (!img) return `${SITE_CONFIG.url}/icon-512.png`;
+  return img.startsWith("/") ? `${SITE_CONFIG.url}${img}` : img;
+}
+
 export function buildArticleJsonLd(post: OpportunityPost) {
   const url = `${SITE_CONFIG.url}/blog/${post.slug}`;
   return {
@@ -106,7 +111,7 @@ export function buildArticleJsonLd(post: OpportunityPost) {
           "@type": "WebPage",
           "@id": url,
         },
-        image: [post.featuredImage || `${SITE_CONFIG.url}/icon-512.png`],
+        image: [resolveImageUrl(post.featuredImage)],
         articleSection: post.categoryName,
         keywords: buildPostKeywords(post).join(", "),
         author: {

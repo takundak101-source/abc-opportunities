@@ -18,10 +18,14 @@ const MAX_MANUAL_BATCH = 25;
 function buildPayload(post) {
   const url = `${SITE_URL}/blog/${post.slug}`;
   const caption = `${post.title}\n\n${url}`;
+  let image = post.featuredImage || null;
+  if (image && image.startsWith("/")) {
+    image = `${SITE_URL}${image}`;
+  }
   return {
     url,
     caption,
-    image: post.featuredImage || null,
+    image,
   };
 }
 

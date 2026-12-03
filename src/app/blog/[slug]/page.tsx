@@ -14,6 +14,7 @@ import {
   buildArticleJsonLd,
   buildPostDescription,
   buildPostKeywords,
+  resolveImageUrl,
 } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/site";
 
@@ -33,7 +34,7 @@ export async function generateMetadata({
   const description = buildPostDescription(post);
   const keywords = buildPostKeywords(post);
   const canonicalUrl = `${SITE_CONFIG.url}/blog/${post.slug}`;
-  const ogImage = post.featuredImage || `${SITE_CONFIG.url}/icon-512.png`;
+  const ogImage = resolveImageUrl(post.featuredImage);
 
   return {
     title: post.title,

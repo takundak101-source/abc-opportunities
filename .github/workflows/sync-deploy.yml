@@ -47,21 +47,21 @@ jobs:
           cache: "npm"
           cache-dependency-path: package-lock.json
 
-      # 3. Fetch new posts from ApplyNow.co.zw immediately (skip only on Admin Dashboard commits)
+      # 3. Fetch new posts immediately (skip only on Admin Dashboard commits)
       - name: Sync new posts for ABC Opportunities
         id: sync
         if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'admin:')
         run: node scripts/sync-posts.mjs
         env:
-          APPLYNOW_API: "https://applynow.co.zw/wp-json/wp/v2"
+          SOURCE_FEED_API: ${{ secrets.SOURCE_FEED_API }}
 
-      # 4. Commit updated posts.json back to repo (only if changed)
-      - name: Commit updated posts.json
+      # 4. Commit updated posts.json and mirrored images back to repo (only if changed)
+      - name: Commit updated posts and media
         if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'admin:')
         run: |
           git config user.name "ABC Opportunities Bot"
           git config user.email "sync@abcopportunities.com"
-          git add src/data/posts.json
+          git add src/data/posts.json public/uploads/posts
           if git diff --cached --quiet; then
             echo "No new posts — skipping commit."
             echo "CHANGED=false" >> $GITHUB_ENV
