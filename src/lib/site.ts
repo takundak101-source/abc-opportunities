@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   description:
     "Discover verified global remote jobs, Zimbabwe vacancies, fully funded scholarships, fellowships, internships, and practical career advice.",
   adsenseClient:
-    process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-1723560365315815",
+    process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-1270317704243280",
   ezoicVerification: "09uTlN7Hvasi29o4eDOoqi0CaYMuZM",
   allowedAdminEmail: process.env.NEXT_PUBLIC_ADMIN_EMAIL || "",
 };
