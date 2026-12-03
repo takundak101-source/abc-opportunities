@@ -1198,9 +1198,16 @@ export default function AdminDashboard() {
                     />
                   </td>
                   <td className="py-3.5 px-4 max-w-md">
-                    <p className="font-bold text-[#252A34] line-clamp-2">
-                      {post.title}
-                    </p>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <p className="font-bold text-[#252A34] dark:text-slate-100 line-clamp-2">
+                        {post.title}
+                      </p>
+                      {post.rewritten && (
+                        <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">
+                          Modified
+                        </span>
+                      )}
+                    </div>
                     <p className="text-xs text-slate-500 mt-0.5 truncate">
                       /blog/{post.slug}
                     </p>

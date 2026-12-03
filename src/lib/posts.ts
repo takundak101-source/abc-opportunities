@@ -13,6 +13,7 @@ export interface OpportunityPost {
   tags: string[];
   featuredImage: string | null;
   sourceUrl: string;
+  rewritten?: boolean;
 }
 
 const posts = rawPosts as OpportunityPost[];
