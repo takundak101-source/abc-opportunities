@@ -139,6 +139,20 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+
+        {/* Infolinks Ads */}
+        <Script
+          id="infolinks-config"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: "var infolinks_pid = 3450218; var infolinks_wsid = 0;",
+          }}
+        />
+        <Script
+          id="infolinks-main"
+          strategy="afterInteractive"
+          src="https://resources.infolinks.com/js/infolinks_main.js"
+        />
       </body>
     </html>
   );
