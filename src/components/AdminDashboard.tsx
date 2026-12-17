@@ -1025,6 +1025,38 @@ export default function AdminDashboard() {
         </div>
       )}
 
+      {/* Quick Add Email to CV List */}
+      <form
+        onSubmit={addEmailToCvList}
+        className="bg-white dark:bg-[#0C1E26] p-4 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5"
+      >
+        <span className="text-xs font-bold uppercase tracking-wider text-[#0F4C5C] dark:text-teal-300 shrink-0 px-1">
+          + Add CV Email:
+        </span>
+        <input
+          type="email"
+          required
+          value={cvEmailInput}
+          onChange={(e) => setCvEmailInput(e.target.value)}
+          placeholder="hr@company.com"
+          className="flex-1 px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100"
+        />
+        <input
+          type="text"
+          value={cvCompanyInput}
+          onChange={(e) => setCvCompanyInput(e.target.value)}
+          placeholder="Company name (optional)"
+          className="flex-1 px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100"
+        />
+        <button
+          type="submit"
+          disabled={busy}
+          className="px-4 py-2 rounded-xl bg-[#0F4C5C] hover:bg-[#082F3A] text-white text-sm font-bold shrink-0 disabled:opacity-50"
+        >
+          Add to List
+        </button>
+      </form>
+
       {/* GitHub Publishing Settings Panel */}
       {showSettings && (
         <div className="bg-white dark:bg-[#0C1E26] p-5 sm:p-6 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 space-y-4">
