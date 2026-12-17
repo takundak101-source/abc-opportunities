@@ -41,7 +41,7 @@ function loadEnvLocal() {
 }
 
 function buildEmailBody(job, applicantName, applicantPhone) {
-  const companyRef = job.company ? ` at ${job.company}` : "";
+  const companyRef = " at your organisation";
   const subject = `Application for Software Engineering Position – ${applicantName}`;
   const text = `Dear Sir/Madam,
 
