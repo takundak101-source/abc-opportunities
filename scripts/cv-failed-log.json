@@ -1,1 +1,1212 @@
-[]
+[
+  {
+    "email": "advisory@aurafin.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.437Z"
+  },
+  {
+    "email": "admin@actzim.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@airzimbabwe.aero",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "wealth@akriboscapital.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "vacancies@ahpcz.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment1@alliedtimbers.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "tmunenga@almin.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@almondafrica.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hrofficer@alphapackaging.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@altranafrica.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@amacon.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "humanresources@amtec.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "diocesansecretary@manicaland.anglican.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@awet.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr.dept@atz.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "tdcvittie@hotmail.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "deputyregistrar@aju.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "humanresource@askeland.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "ceo@ardcz.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@astra.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hrzim@astrafrica.tech",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "courager@atsolutions.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@auragrp.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@autospeed.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "admin@bainesclinic.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@bainesintercare.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "procurement@baineshos.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "cv@bakertilly.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "humanresources@baklogistics.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "careerszim@bancabc.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@bantwana.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "applications@barzem.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "civils@bchodhre.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "em6kevnxhitsrizrdqd3i4jh2tdvvwjuxsfjauhqctkmnkbh+yj3ez09f4twvmdyo1clo@bantwana.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "s+q2b+bzzrh2njupbvt6c4h8w6kbnneksu+nfjx1jnk9epk6dsmsst30taynjy6eaahcddjoy@atz.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "sem@bchodhre.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "careers@bdo.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "mail@berebrothers.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "careers@bergasthouse.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "accounts@bernardmizekicollege.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "rmarima@bigway.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@buse.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "procurement@biohubtrust.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@biorichinvestments.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "sales@biorichinvestments.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@blackshark.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "vacancies@blitztechelectronics.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hrzimbabwe@boc.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "colleen@antelopepark.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "carol@antelopepark.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "bzgtp2020@bravurasa.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "jobs@bryt-knowledge.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "prouie@buyzim.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "general@cafod.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "jmaronda@cafod.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "amurimbika@cafod.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@cashelvalley.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@cailogistics.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@cakefairy1.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "zimbabwe@camfed.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "zimbabwe.crs@crs.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "careers@cuz.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "bankrof@africaonline.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "l15kdj@bryt-knowledge.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "cskpmjqokd40e2jqnzyfzaf23kwmgrwowia4umjpvtd0xzlacv6dhpchnebe0kbfdi@bigway.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "ahgh+rolhipo9vdpx6go6ypirpyx11q3zgq1iyyzswvt4rutvdmlp61wqnfnizexiatokyrj913h0kuu@bergasthouse.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "headsoffice@falconcollege.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@dpcorp.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "dappadmin@mweb.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "dappaccounts@mweb.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "dappzim1@mweb.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@dpaafrica.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "madondo@dmcmedical.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment.high@dominicanconvent.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hro@dorowa.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@durationgold.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "humanresources@easygo.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "marketing@eccensys.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "kkambarami@eccensys.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "enmlib@comone.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "admin@elandoak.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "jobvacancy@erczim.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "registry@ema.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "elliot@elliotandnephew.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@empowerbank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "pickme@enthuseafrika.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@environmentafrica.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "vacancies@eshagi.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "careers2020@fabmarkstocktake.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@fact.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "safety@faniragroup.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@farmandcity.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@fasfitmatlock.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "zw.careers@fastjet.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "s5cuiuhklrjzbzt3hvmuf3qr9rxxzaopj12y2kyl7bdms7mty@dmcmedical.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "imanyera@hotel.cut.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@clickdrive.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hrdept@cloverleaf.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "katsof@cmed.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@cnbmzim.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "performance@infinitebustech.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "dmapture@infinitebustech.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@common-fund.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "admin@ctdt.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr@caipensions.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@concretemasters.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@cps.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "office@contactcentre.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr.zimbabwe@cordaid.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@countryside.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "jmawire@cpl.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@cresta.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@crocoholdings.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "jobs@crosscountry.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "manjer.coopl@curechem.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "programs@cyclehealth.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "zimrecruitment@cureinternational.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@dairibord.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "info@dabane.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "manayiti@dairyfreshdistributors.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@dandemutande.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "danhiko@africaonline.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "hr.recruitment@datlabs.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "vacancies@danlogbranding.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "admin@delcov.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "j.makotsa@delta.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "j.kuutsi@delta.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "evelynk@dendairy.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.439Z"
+  },
+  {
+    "email": "recruitment@celebrate.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "operations@celeste.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@celeste.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "psamhembere@cellinsurance.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "czonke@nectarcare.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "info@cite.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "shadreck@ccmt.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "wonder@ccmt.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "vacancies@ceshhar.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruiting@cesvizimbabwe.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@cfi.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@cfsmicrobank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "thembi@charmines.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hr@championsinsurance.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "accounts@charlode.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@caa.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@cicmglobal.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hrmanager@chemplex.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "info@chengetedzai.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "jobs@chickenhut.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@chiedzachenyika.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "admin@cps.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hr@childline.org.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "fchitemerere@chitaitai.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hr@cut.ac.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@cbm-global.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "l.gwaye@cirad.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "info@cityplastics.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "ishmaelc@claremontbs.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "accounts@clamoreonline.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "applications@clientsure.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "ahgh+rpp0erevggrzd9bp03vjcxvlrkcu9zhfbwdctgj2scqjlaf7wtseo5ez8+h+ornn1krsgg4zvpu@celeste.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@fossilzim.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "elizabeth@fawcetts.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "micro@fbc.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "human.resources@fbc.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@fidelitylife.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "jmukuwe@fpr.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@firstmutual.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@forestry.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "zungul@dairyfreshtubutors.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@fredarebecca.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "ephraim.chiseri@friendshipbench.io",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "chengetayi.nyamukapa@friendshipbench.io",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "jobs@froltech.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@gain.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "jobs@galz.co",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "headmaster@gatewayhigh.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "admin@gatewayzimbabwe.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "macheda.muchumairi@gec.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "sales.lhm@gec.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@ger-mainelearningcenter.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "jobzimbabwe@giz.de",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hr@glytimefoods.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@gmbdura.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "ko2do4zisrt4raahbtc6ogkkgtyfrpr+8ujdmhs6ghcd3ygv+tuinxr7lynw6ce@froltech.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "afnelj9t5prgfcz0xswlxmg3rbq8dnqlw9duw5kis1njhff6nhvjvjdj27u8x4xqbnptvkv73uwz7fl3@fpr.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "ahgh+rqgvotocy+k6gugvz4cug1vwhittkelwmtccvoouswljhyq1tjjc+uctz7n7u3enqfmwi0a@chengetedzai.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "bpkq5fl0c0qnees1y+lxl@cpl.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "magunje@agribank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "dyyfvxq0@agribank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "finance@abbmotorspares.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "shingi@ace-ambulance.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "kunaka@ace-ambulance.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@adspaces.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hr@adrazimbabwe.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "eva.mtukudzi@aelworld.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "vacancies@africaahead.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "opportunities@africabet.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@africancentury.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hrvacancies@afdis.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@afrodad.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hradmin@africanparks.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@africansunhotels.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@ati-aca.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "jobs@africanunicorn.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "info@africansolar.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@africau.edu",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "hreapplications@africau.edu",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "admin@afrifuture.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "marketing@afrisahara.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "admin@afrisure.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "recruitment@afrosoft.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "info@aganangconsultancy.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "chinhoyi@agribank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "karoi@agribank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@arda.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "careers@afcholdings.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "info@ama.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "dainosc@agrifoods.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "vacancies@agrimed.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "amasma@agrimed.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "globalhr.africa@aidshealth.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "2rbdafu4depipcflcu8hwrqcyf4xtgryw4fodag5whdkdejplxam+iuaztfzylklw6zcq@countryside.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "cwu+by+kgkwtcon9zfbspccu6oydcxeqz6hz3ranbawl@cirad.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "rqeqaar0upado@agribank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.440Z"
+  },
+  {
+    "email": "afnelj9xqql4dqtwxkqzs9a1bdrxalfwyva9r5m5r21t3r52buejiuivi2tggosgrcryajhgnbq7@countryside.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "knuqs0qwrff2akak73fvqttj@cirad.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "yy1ztocm0hndiyj1wf1qockxcitcy1@cirad.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "ahgh+rowlibkkbtmigvmrlrp44dodmmyck4fundubav89+8wkq1ly9ryy1eijs+idfrfh0i+vnqy@countryside.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "8wg7jpxbd+0eo4x8wvug+4lafk8u74vpdklbgqkteoetfwkmc6orxbj661mowdmtcqb@agribank.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "recruitment@megapack.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "recruitment@acz.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "careers@zimswitch.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "hr@crystalwhite.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "jobs@profibix.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "zwrecruitment@deloitte.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "humanresourcesdept@nmbz.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "careers@smartech.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "careers@cassava.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "careers@g-p.com",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "careers@paynow.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "jobs@cjrfund.org",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  },
+  {
+    "email": "cimascruitment@cimas.co.zw",
+    "error": "Bounced back (Mailer-Daemon)",
+    "timestamp": "2026-12-17T18:21:19.441Z"
+  }
+]
