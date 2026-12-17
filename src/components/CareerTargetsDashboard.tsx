@@ -12,6 +12,12 @@ import {
   Search,
 } from "lucide-react";
 import careerData from "@/data/career-targets.json";
+import rawJobEmails from "../../scripts/job-emails.json";
+
+interface CvEmailEntry {
+  email: string;
+  company?: string;
+}
 
 interface CompanyTarget {
   name: string;
@@ -34,8 +40,14 @@ interface PortalListing {
 export default function CareerTargetsDashboard() {
   const companies = careerData.companies as CompanyTarget[];
   const portalListings = careerData.portalListings as PortalListing[];
+  const initialEmails = (rawJobEmails as Array<CvEmailEntry | string>).map((e) =>
+    typeof e === "string" ? { email: e, company: "" } : e
+  );
 
-  const [tab, setTab] = useState<"companies" | "portals">("companies");
+  const [tab, setTab] = useState<"companies" | "portals" | "emails">("companies");
+  const [cvEmails, setCvEmails] = useState<CvEmailEntry[]>(initialEmails);
+  const [newEmail, setNewEmail] = useState("");
+  const [newCompany, setNewCompany] = useState("");
   const [search, setSearch] = useState("");
   const [regionFilter, setRegionFilter] = useState("all");
   const [sectorFilter, setSectorFilter] = useState("all");
@@ -68,6 +80,44 @@ export default function CareerTargetsDashboard() {
       );
     });
   }, [portalListings, search]);
+
+  const filteredEmails = useMemo(() => {
+    if (!search.trim()) return cvEmails;
+    const q = search.toLowerCase();
+    return cvEmails.filter(
+      (e) =>
+        e.email.toLowerCase().includes(q) ||
+        (e.company && e.company.toLowerCase().includes(q))
+    );
+  }, [cvEmails, search]);
+
+  function handleAddEmail(e: React.FormEvent) {
+    e.preventDefault();
+    const clean = newEmail.trim();
+    if (!clean) return;
+    if (cvEmails.some((x) => x.email.toLowerCase() === clean.toLowerCase())) {
+      return;
+    }
+    setCvEmails((prev) => [{ email: clean, company: newCompany.trim() }, ...prev]);
+    setNewEmail("");
+    setNewCompany("");
+  }
+
+  function downloadEmailsCsv() {
+    const csv = [
+      "email,company",
+      ...cvEmails.map(
+        (r) => `"${r.email}","${(r.company || "").replace(/"/g, '""')}"`
+      ),
+    ].join("\n");
+    const blob = new Blob([csv], { type: "text/csv" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "job-emails.csv";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
 
   async function copyEmail(email: string) {
     try {
@@ -118,6 +168,17 @@ export default function CareerTargetsDashboard() {
             }`}
           >
             Portal Jobs ({portalListings.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab("emails")}
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors ${
+              tab === "emails"
+                ? "bg-emerald-600 text-white"
+                : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+            }`}
+          >
+            CV Emails ({cvEmails.length})
           </button>
         </div>
       </div>
@@ -229,7 +290,7 @@ export default function CareerTargetsDashboard() {
             </div>
           ))}
         </div>
-      ) : (
+      ) : tab === "portals" ? (
         <div className="space-y-3">
           {filteredPortals.map((p) => (
             <div
@@ -268,6 +329,85 @@ export default function CareerTargetsDashboard() {
               </div>
             </div>
           ))}
+        </div>
+      ) : (
+        <div className="space-y-4">
+          <form
+            onSubmit={handleAddEmail}
+            className="bg-white dark:bg-[#0C1E26] p-4 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5"
+          >
+            <input
+              type="email"
+              required
+              value={newEmail}
+              onChange={(e) => setNewEmail(e.target.value)}
+              placeholder="hr@company.com"
+              className="flex-1 px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100"
+            />
+            <input
+              type="text"
+              value={newCompany}
+              onChange={(e) => setNewCompany(e.target.value)}
+              placeholder="Company name (optional)"
+              className="flex-1 px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100"
+            />
+            <button
+              type="submit"
+              className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shrink-0"
+            >
+              + Add Email
+            </button>
+            <button
+              type="button"
+              onClick={downloadEmailsCsv}
+              className="px-4 py-2 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-200 shrink-0"
+            >
+              Export CSV
+            </button>
+          </form>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            {filteredEmails.map((item) => (
+              <div
+                key={item.email}
+                className="bg-white dark:bg-[#0C1E26] rounded-xl border border-[#E2E8F0] dark:border-slate-700 p-4 flex items-center justify-between gap-3"
+              >
+                <div className="min-w-0">
+                  <p className="text-sm font-bold text-[#082F3A] dark:text-white truncate">
+                    {item.email}
+                  </p>
+                  {item.company && (
+                    <p className="text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">
+                      {item.company}
+                    </p>
+                  )}
+                </div>
+                <div className="flex items-center gap-1.5 shrink-0">
+                  <a
+                    href={`mailto:${item.email}?subject=${encodeURIComponent(
+                      "Application: Software Engineer / IT Specialist – Takunda Kondongwe"
+                    )}`}
+                    className="p-2 rounded-lg bg-[#D97706] hover:bg-[#B45309] text-white"
+                    title="Email now"
+                  >
+                    <Mail className="w-3.5 h-3.5" />
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => copyEmail(item.email)}
+                    className="p-2 rounded-lg border border-[#E2E8F0] dark:border-slate-700 text-slate-700 dark:text-slate-200"
+                    title="Copy email"
+                  >
+                    {copiedEmail === item.email ? (
+                      <Check className="w-3.5 h-3.5 text-emerald-600" />
+                    ) : (
+                      <Copy className="w-3.5 h-3.5" />
+                    )}
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       )}
     </div>
