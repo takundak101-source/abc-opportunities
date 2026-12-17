@@ -1,0 +1,275 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import {
+  Building2,
+  Check,
+  Copy,
+  ExternalLink,
+  Globe,
+  Mail,
+  Search,
+} from "lucide-react";
+import careerData from "@/data/career-targets.json";
+
+interface CompanyTarget {
+  name: string;
+  sector: string;
+  region: string;
+  method: string;
+  portalUrl: string;
+  email: string | null;
+  notes: string;
+}
+
+interface PortalListing {
+  title: string;
+  slug: string;
+  category: string;
+  date: string;
+  applyUrl: string;
+}
+
+export default function CareerTargetsDashboard() {
+  const companies = careerData.companies as CompanyTarget[];
+  const portalListings = careerData.portalListings as PortalListing[];
+
+  const [tab, setTab] = useState<"companies" | "portals">("companies");
+  const [search, setSearch] = useState("");
+  const [regionFilter, setRegionFilter] = useState("all");
+  const [sectorFilter, setSectorFilter] = useState("all");
+  const [copiedEmail, setCopiedEmail] = useState<string | null>(null);
+
+  const filteredCompanies = useMemo(() => {
+    return companies.filter((c) => {
+      if (regionFilter !== "all" && c.region !== regionFilter) return false;
+      if (sectorFilter !== "all" && c.sector !== sectorFilter) return false;
+      if (search.trim()) {
+        const q = search.toLowerCase();
+        return (
+          c.name.toLowerCase().includes(q) ||
+          c.sector.toLowerCase().includes(q) ||
+          c.notes.toLowerCase().includes(q) ||
+          (c.email && c.email.toLowerCase().includes(q))
+        );
+      }
+      return true;
+    });
+  }, [companies, regionFilter, sectorFilter, search]);
+
+  const filteredPortals = useMemo(() => {
+    return portalListings.filter((p) => {
+      if (!search.trim()) return true;
+      const q = search.toLowerCase();
+      return (
+        p.title.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q)
+      );
+    });
+  }, [portalListings, search]);
+
+  async function copyEmail(email: string) {
+    try {
+      await navigator.clipboard.writeText(email);
+      setCopiedEmail(email);
+      setTimeout(() => setCopiedEmail(null), 1800);
+    } catch {
+      // ignore
+    }
+  }
+
+  return (
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+      <div className="bg-white dark:bg-[#0C1E26] p-6 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#F0FDFA] dark:bg-slate-800 text-[#0F4C5C] dark:text-teal-300 mb-1.5">
+            <Building2 className="w-3.5 h-3.5" />
+            Software Engineer Apply Hub
+          </span>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#082F3A] dark:text-white">
+            Tech Companies &amp; Application Portals
+          </h1>
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
+            Direct career portals for Banks, Betting &amp; Gaming Tech,
+            Telecoms, Global Remote companies, plus portal-only job listings.
+          </p>
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => setTab("companies")}
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors ${
+              tab === "companies"
+                ? "bg-[#0F4C5C] text-white"
+                : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+            }`}
+          >
+            Tech Companies ({companies.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab("portals")}
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors ${
+              tab === "portals"
+                ? "bg-[#D97706] text-white"
+                : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+            }`}
+          >
+            Portal Jobs ({portalListings.length})
+          </button>
+        </div>
+      </div>
+
+      {/* Filters */}
+      <div className="bg-white dark:bg-[#0C1E26] p-4 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 flex flex-col sm:flex-row flex-wrap gap-3">
+        <div className="relative flex-1 min-w-[200px]">
+          <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <input
+            type="search"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Search companies, banks, betting, remote..."
+            className="w-full pl-10 pr-4 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100 focus:outline-none focus:border-[#0F4C5C]"
+          />
+        </div>
+
+        {tab === "companies" && (
+          <>
+            <select
+              value={regionFilter}
+              onChange={(e) => setRegionFilter(e.target.value)}
+              className="px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100 font-medium"
+            >
+              <option value="all">All Regions</option>
+              <option value="Zimbabwe">Zimbabwe</option>
+              <option value="Africa">Africa</option>
+              <option value="Global Remote">Global Remote</option>
+            </select>
+
+            <select
+              value={sectorFilter}
+              onChange={(e) => setSectorFilter(e.target.value)}
+              className="px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100 font-medium"
+            >
+              <option value="all">All Sectors</option>
+              <option value="Banking & Fintech">Banking &amp; Fintech</option>
+              <option value="Betting & Gaming Tech">Betting &amp; Gaming Tech</option>
+              <option value="Telecoms & ISP">Telecoms &amp; ISP</option>
+              <option value="Global Tech & Remote">Global Tech &amp; Remote</option>
+            </select>
+          </>
+        )}
+      </div>
+
+      {/* Companies Grid */}
+      {tab === "companies" ? (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {filteredCompanies.map((c) => (
+            <div
+              key={c.name}
+              className="bg-white dark:bg-[#0C1E26] rounded-2xl border border-[#E2E8F0] dark:border-slate-700 p-5 flex flex-col justify-between gap-4"
+            >
+              <div className="space-y-2">
+                <div className="flex items-center justify-between gap-2 text-xs">
+                  <span className="px-2.5 py-0.5 rounded-full font-bold bg-teal-50 dark:bg-teal-950/70 text-[#0F4C5C] dark:text-teal-300">
+                    {c.sector}
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400 font-medium">
+                    <Globe className="w-3.5 h-3.5" />
+                    {c.region}
+                  </span>
+                </div>
+                <h2 className="text-lg font-extrabold text-[#082F3A] dark:text-white">
+                  {c.name}
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+                  {c.notes}
+                </p>
+              </div>
+
+              <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-2">
+                <a
+                  href={c.portalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#0F4C5C] hover:bg-[#082F3A] text-white text-xs font-bold"
+                >
+                  Open Portal
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+
+                {c.email && (
+                  <>
+                    <a
+                      href={`mailto:${c.email}?subject=${encodeURIComponent(
+                        "Application: Software Engineer / IT Specialist"
+                      )}`}
+                      className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white text-xs font-bold"
+                    >
+                      <Mail className="w-3.5 h-3.5" />
+                      Email
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => copyEmail(c.email!)}
+                      className="inline-flex items-center gap-1 px-2.5 py-2 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200"
+                    >
+                      {copiedEmail === c.email ? (
+                        <Check className="w-3.5 h-3.5 text-emerald-600" />
+                      ) : (
+                        <Copy className="w-3.5 h-3.5" />
+                      )}
+                      {copiedEmail === c.email ? "Copied" : c.email}
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className="space-y-3">
+          {filteredPortals.map((p) => (
+            <div
+              key={p.slug}
+              className="bg-white dark:bg-[#0C1E26] rounded-2xl border border-[#E2E8F0] dark:border-slate-700 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+            >
+              <div className="min-w-0">
+                <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-1">
+                  <span className="font-bold text-[#0F4C5C] dark:text-teal-300">
+                    {p.category}
+                  </span>
+                  <span>•</span>
+                  <span>{p.date}</span>
+                </div>
+                <h2 className="text-sm sm:text-base font-bold text-[#082F3A] dark:text-white">
+                  {p.title}
+                </h2>
+              </div>
+
+              <div className="flex items-center gap-2 shrink-0">
+                <Link
+                  href={`/blog/${p.slug}`}
+                  className="px-3 py-2 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200"
+                >
+                  Details
+                </Link>
+                <a
+                  href={p.applyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white text-xs font-bold"
+                >
+                  Apply on Portal
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

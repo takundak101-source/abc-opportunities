@@ -27,6 +27,11 @@
 sync.log
 *firebase-adminsdk*.json
 scripts/.new-posts.json
+scripts/.sent-cvs.json
+scripts/.failed-cvs.json
+scripts/failed-cvs.csv
+scripts/job-emails.json
+scripts/job-emails.csv
 
 # debug
 npm-debug.log*

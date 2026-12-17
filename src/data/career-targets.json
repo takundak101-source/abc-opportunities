@@ -1,0 +1,508 @@
+{
+  "generatedAt": "2026-12-17T00:03:16.293Z",
+  "companies": [
+    {
+      "name": "CBZ Holdings",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.cbz.co.zw/careers/",
+      "email": "recruitment@cbz.co.zw",
+      "notes": "Software Engineers, Core Banking, IT Security"
+    },
+    {
+      "name": "Stanbic Bank Zimbabwe",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.stanbicbank.co.zw/zimbabwe/personal/about-us/careers",
+      "email": null,
+      "notes": "Standard Bank Group IT & Digital Banking"
+    },
+    {
+      "name": "CABS",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.cabs.co.zw/about-us/careers",
+      "email": null,
+      "notes": "Old Mutual / CABS Digital & Systems"
+    },
+    {
+      "name": "FBC Holdings",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.fbc.co.zw/careers",
+      "email": "hr@fbc.co.zw",
+      "notes": "FBC Bank & Microplan IT"
+    },
+    {
+      "name": "Steward Bank",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.stewardbank.co.zw/careers",
+      "email": null,
+      "notes": "EcoCash Holdings Fintech & Square"
+    },
+    {
+      "name": "NMB Bank Zimbabwe",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.nmbz.co.zw/careers/",
+      "email": null,
+      "notes": "Digital Banking & Software"
+    },
+    {
+      "name": "Ecobank Zimbabwe",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://ecobank.com/group/careers",
+      "email": null,
+      "notes": "Pan-African Banking Tech"
+    },
+    {
+      "name": "Mukuru",
+      "sector": "Banking & Fintech",
+      "region": "Africa",
+      "method": "Portal",
+      "portalUrl": "https://www.mukuru.com/careers/",
+      "email": null,
+      "notes": "Fintech Engineering, Backend, Mobile"
+    },
+    {
+      "name": "Paynow Zimbabwe",
+      "sector": "Banking & Fintech",
+      "region": "Zimbabwe",
+      "method": "Email",
+      "portalUrl": "https://www.paynow.co.zw/",
+      "email": "careers@paynow.co.zw",
+      "notes": "Web & Payment Gateway Engineering"
+    },
+    {
+      "name": "AfricaBet Zimbabwe",
+      "sector": "Betting & Gaming Tech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.africabet.co.zw/",
+      "email": "hr@africabet.co.zw",
+      "notes": "Sportsbook Platform, IT Support, Web"
+    },
+    {
+      "name": "SpinCity / Moors World of Sport",
+      "sector": "Betting & Gaming Tech",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.mwos.co.zw/",
+      "email": null,
+      "notes": "Retail & Online Betting Systems"
+    },
+    {
+      "name": "Betway Africa (Super Group)",
+      "sector": "Betting & Gaming Tech",
+      "region": "Africa",
+      "method": "Portal",
+      "portalUrl": "https://www.betwaygroup.com/careers/",
+      "email": null,
+      "notes": "Software Engineers, QA, DevOps, Data"
+    },
+    {
+      "name": "Hollywoodbets",
+      "sector": "Betting & Gaming Tech",
+      "region": "Africa",
+      "method": "Portal",
+      "portalUrl": "https://careers.hollywoodbets.net/",
+      "email": null,
+      "notes": "Full-Stack, C#, React, Mobile, DevOps"
+    },
+    {
+      "name": "Betika",
+      "sector": "Betting & Gaming Tech",
+      "region": "Africa",
+      "method": "Portal",
+      "portalUrl": "https://www.betika.com/en-ke/careers",
+      "email": null,
+      "notes": "High-concurrency Betting Systems"
+    },
+    {
+      "name": "SportPesa",
+      "sector": "Betting & Gaming Tech",
+      "region": "Africa",
+      "method": "Portal",
+      "portalUrl": "https://www.sportpesa.com/",
+      "email": null,
+      "notes": "Backend, Cloud & Payment Integrations"
+    },
+    {
+      "name": "Flutter Entertainment",
+      "sector": "Betting & Gaming Tech",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://www.flutter.com/careers/",
+      "email": null,
+      "notes": "Global Sports Betting & iGaming Tech"
+    },
+    {
+      "name": "Entain",
+      "sector": "Betting & Gaming Tech",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://entaingroup.com/careers/",
+      "email": null,
+      "notes": "Global Gaming Software Engineering"
+    },
+    {
+      "name": "Bet365",
+      "sector": "Betting & Gaming Tech",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://www.bet365careers.com/",
+      "email": null,
+      "notes": "Distributed Systems, Go, C#, JS"
+    },
+    {
+      "name": "Econet Wireless Zimbabwe",
+      "sector": "Telecoms & ISP",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.econet.co.zw/careers",
+      "email": null,
+      "notes": "Software, Billing, Network & Cloud"
+    },
+    {
+      "name": "Liquid Intelligent Technologies",
+      "sector": "Telecoms & ISP",
+      "region": "Africa",
+      "method": "Portal",
+      "portalUrl": "https://liquid.tech/careers/",
+      "email": null,
+      "notes": "Cloud, Cyber, Fiber & Software"
+    },
+    {
+      "name": "TelOne Zimbabwe",
+      "sector": "Telecoms & ISP",
+      "region": "Zimbabwe",
+      "method": "Email",
+      "portalUrl": "https://www.telone.co.zw/careers",
+      "email": "careers@telone.co.zw",
+      "notes": "Systems, Network & Software"
+    },
+    {
+      "name": "Zol / Liquid Home",
+      "sector": "Telecoms & ISP",
+      "region": "Zimbabwe",
+      "method": "Portal",
+      "portalUrl": "https://www.zol.co.zw/",
+      "email": null,
+      "notes": "ISP Systems & Customer Portals"
+    },
+    {
+      "name": "Andela",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://www.andela.com/join-andela",
+      "email": null,
+      "notes": "Global Remote Software Engineers"
+    },
+    {
+      "name": "Turing",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://www.turing.com/jobs",
+      "email": null,
+      "notes": "Remote Full-Stack, AI, Backend"
+    },
+    {
+      "name": "RemoteOK",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://remoteok.com/remote-dev-jobs",
+      "email": null,
+      "notes": "Global Remote Software Engineering"
+    },
+    {
+      "name": "We Work Remotely",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://weworkremotely.com/categories/remote-programming-jobs",
+      "email": null,
+      "notes": "Programming & DevOps Remote Jobs"
+    },
+    {
+      "name": "Wellfound (AngelList)",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://wellfound.com/jobs",
+      "email": null,
+      "notes": "Startup Software Engineering Roles"
+    },
+    {
+      "name": "GitLab",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://about.gitlab.com/jobs/",
+      "email": null,
+      "notes": "100% Remote Engineering"
+    },
+    {
+      "name": "Canonical (Ubuntu)",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://canonical.com/careers",
+      "email": null,
+      "notes": "Global Remote Python, Go, TS, Linux"
+    },
+    {
+      "name": "Automattic",
+      "sector": "Global Tech & Remote",
+      "region": "Global Remote",
+      "method": "Portal",
+      "portalUrl": "https://automattic.com/work-with-us/",
+      "email": null,
+      "notes": "WordPress / JS / PHP Remote"
+    }
+  ],
+  "portalListings": [
+    {
+      "title": "Canopy Is Hiring a Director, CanopyStyle (Remote, CAD$145,000 per Year)",
+      "slug": "canopy",
+      "category": "Remote",
+      "date": "2026-12-03",
+      "applyUrl": "https://canopyplanet.org/about-us/director-canopystyle"
+    },
+    {
+      "title": "Sandvik Is Hiring a Field Service Technician – Rock Processing in Zimbabwe",
+      "slug": "sandvik",
+      "category": "Zimbabwe",
+      "date": "2026-12-03",
+      "applyUrl": "https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs/job/Zimbabwe-Harare/Field-Service-Technician--Rock-Processing_R0100133?source=LinkedIn"
+    },
+    {
+      "title": "Old Mutual (CABS) Seeks a Teller in Bulawayo",
+      "slug": "cabs",
+      "category": "Zimbabwe",
+      "date": "2026-12-02",
+      "applyUrl": "https://oldmutual.wd3.myworkdayjobs.com/en-US/Old_Mutual_Careers/details/Teller_JR-85887?q=zimbabwe"
+    },
+    {
+      "title": "Mutapa Gold Resources Is Hiring for 2 Positions in Zimbabwe – December 2026",
+      "slug": "mutapa-gold-resources-4",
+      "category": "Zimbabwe",
+      "date": "2026-12-02",
+      "applyUrl": "https://hris.peoplehum.com/ehire/jobs/b892ba4c-7e9d-42d9-ae43-c448f2751bf2/c730738d-1a99-4472-b386-8ed1155b4804?source_name=LinkedIn&amp;source_type=Social"
+    },
+    {
+      "title": "CARE Zimbabwe Is Hiring an Agribusiness Officer",
+      "slug": "care-zimbabwe-6",
+      "category": "Zimbabwe",
+      "date": "2026-12-02",
+      "applyUrl": "https://jobs.smartrecruiters.com/CareInternationalInZimbabwe/744000164235409-agribusiness-officer"
+    },
+    {
+      "title": "Mukuru Is Hiring a Senior Financial Accountant in Zimbabwe",
+      "slug": "mukuru-2",
+      "category": "Zimbabwe",
+      "date": "2026-12-02",
+      "applyUrl": "https://mukuru.breezy.hr/p/6c00f4c38383-senior-financial-accountant?Source=Linkedin"
+    },
+    {
+      "title": "AstraZeneca Young Health Programme Scholarships 2027: Fully Funded AFS Youth Assembly in New York and Geneva",
+      "slug": "astrazeneca",
+      "category": "Fellowships",
+      "date": "2026-12-02",
+      "applyUrl": "https://www.youthassembly.org/scholarships/astrazeneca-2027/"
+    },
+    {
+      "title": "Plan International Zimbabwe Recruits Youth and Gender Lead (U-RISE)",
+      "slug": "plan-international-zimbabwe",
+      "category": "Zimbabwe",
+      "date": "2026-12-02",
+      "applyUrl": "https://jobs.plan-international.org/job/Bulawayo-Youth-and-Gender-Lead-%28U-RISE%29/1460959033/"
+    },
+    {
+      "title": "The Nature Conservancy Is Hiring a Digital Marketing Specialist – Remote",
+      "slug": "the-nature-conservancy-8",
+      "category": "Remote",
+      "date": "2026-12-02",
+      "applyUrl": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote---Washington/Digital-Marketing-Specialist_JR104363"
+    },
+    {
+      "title": "First Mutual Life Assurance Is Hiring a Client Relationship Management Consultant",
+      "slug": "first-mutual-life-assurance",
+      "category": "Zimbabwe",
+      "date": "2026-12-01",
+      "applyUrl": "https://forms.cloud.microsoft/r/f1J0Z7FGXt"
+    },
+    {
+      "title": "Cresta Hotels Is Hiring a Food and Beverage Manager in Harare",
+      "slug": "cresta-hotels-2",
+      "category": "Zimbabwe",
+      "date": "2026-12-01",
+      "applyUrl": "https://cresta.tenddai.com/hr/apply.php?job_id=38"
+    },
+    {
+      "title": "World Economic Forum: Hoffmann Leaders for Planetary Futures Programme 2027 – Applications Open",
+      "slug": "hoffmann-leaders-for-planetary-futures",
+      "category": "Fellowships",
+      "date": "2026-12-01",
+      "applyUrl": "https://wefglobal.eu.qualtrics.com/jfe/form/SV_7Qy1fiK3OSEG8S2"
+    },
+    {
+      "title": "Everyday Speech Is Hiring a Remote Senior Product Manager – Salary: US$134,565 per Year",
+      "slug": "everyday-speech",
+      "category": "Remote",
+      "date": "2026-12-01",
+      "applyUrl": "https://ats.rippling.com/everyday-speech/jobs"
+    },
+    {
+      "title": "Cambridge Climate Challenge 2027: Win Up to £5,000 for Your Climate Innovation",
+      "slug": "cambridge-climate-challenge-2027",
+      "category": "CareerHack",
+      "date": "2026-12-01",
+      "applyUrl": "https://forms.cloud.microsoft/e/QMZSrG5s7J"
+    },
+    {
+      "title": "British Council English Language Assistants Programme 2027–2028: Paid Teaching Opportunities in 9 Countries",
+      "slug": "british-council-english-language-assistants",
+      "category": "Fellowships",
+      "date": "2026-11-30",
+      "applyUrl": "https://www.britishcouncil.org/study-work-abroad/outside-uk/english-language-assistants"
+    },
+    {
+      "title": "Global Survivors Fund Is Hiring a Regional Finance Coordinator (Home-Based)",
+      "slug": "global-survivors-fund-5",
+      "category": "Remote",
+      "date": "2026-11-30",
+      "applyUrl": "https://globalsurvivorsfund1.recruitee.com/o/regional-finance-coordinator"
+    },
+    {
+      "title": "Global Survivors Fund: Systems and Digital Solutions Internship – Paid Remote Internship 2027",
+      "slug": "global-survivors-fund-4",
+      "category": "Remote",
+      "date": "2026-11-30",
+      "applyUrl": "https://globalsurvivorsfund1.recruitee.com/o/systems-and-digital-solutions-intern"
+    },
+    {
+      "title": "Zvitambo Is Hiring a Communications Manager in Zimbabwe – Earn Up to US$29,412 Annually",
+      "slug": "zvitambo-2",
+      "category": "Zimbabwe",
+      "date": "2026-11-30",
+      "applyUrl": "https://form.jotform.com/262981871094569"
+    },
+    {
+      "title": "International Service for Human Rights Is Hiring a Remote Project Coordinator – The Bridge (Salary US$3,500)",
+      "slug": "international-service-for-human-rights",
+      "category": "Remote",
+      "date": "2026-11-30",
+      "applyUrl": "https://ishr.ch/wp-content/uploads/2026/11/TOR_Project-Coordinator_The-Bridge_February_2027-1.pdf"
+    },
+    {
+      "title": "UNDP Is Hiring a Climate Communications Social Media Intern (Home-Based)",
+      "slug": "undp-climate",
+      "category": "Remote",
+      "date": "2026-11-28",
+      "applyUrl": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38317"
+    },
+    {
+      "title": "FAO Is Hiring a Home-Based Communications Specialist (11-Month Contract)",
+      "slug": "fao-5",
+      "category": "Consultancies",
+      "date": "2026-11-28",
+      "applyUrl": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602397"
+    },
+    {
+      "title": "World Meteorological Organization (WMO) Is Hiring a Home-Based Senior Climate Indices Expert",
+      "slug": "world-meteorological-organization-3",
+      "category": "Remote",
+      "date": "2026-11-28",
+      "applyUrl": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38209"
+    },
+    {
+      "title": "Global Survivors Fund Is Hiring a Global Partnerships Institutional Lead – Earn CHF 96,000 Annually",
+      "slug": "global-survivors-fund-3",
+      "category": "Remote",
+      "date": "2026-11-28",
+      "applyUrl": "https://globalsurvivorsfund1.recruitee.com/o/global-partnerships-institutional-lead"
+    },
+    {
+      "title": "Cresta Hotels Zimbabwe Is Hiring a Maintenance Supervisor",
+      "slug": "cresta-hotels",
+      "category": "Zimbabwe",
+      "date": "2026-11-28",
+      "applyUrl": "https://cresta.tenddai.com/hr/apply.php?job_id=39"
+    },
+    {
+      "title": "Shurugwi Town Council Is Hiring for 10 Vacancies Across Various Departments",
+      "slug": "shurugwi-town-council-3",
+      "category": "Zimbabwe",
+      "date": "2026-11-28",
+      "applyUrl": "https://www.facebook.com/profile.php?id=100064355005084"
+    },
+    {
+      "title": "Fully Funded Queen Elizabeth Commonwealth Scholarships 2027–2028: Applications Open in 7 Countries",
+      "slug": "queen-elizabeth-commonwealth-scholarships",
+      "category": "CareerHack",
+      "date": "2026-11-27",
+      "applyUrl": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/"
+    },
+    {
+      "title": "BRTI Zimbabwe Is Hiring a Study Coordinator – STOP Trial",
+      "slug": "brti-zimbabwe-2",
+      "category": "Zimbabwe",
+      "date": "2026-11-27",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScE1Q6f9i4djT3otEemT5tztZs3dee82KWhH4IAG_-7AmWKIA/viewform?pli=1"
+    },
+    {
+      "title": "Mutapa Gold Resources Is Hiring for 3 New Vacancies in Zimbabwe",
+      "slug": "mutapa-gold-resources-3",
+      "category": "Zimbabwe",
+      "date": "2026-11-27",
+      "applyUrl": "https://hris.peoplehum.com/ehire/jobs/b892ba4c-7e9d-42d9-ae43-c448f2751bf2/55e459f9-d50b-4668-a367-0113fbdccee9?source_name=LinkedIn&amp;source_type=Social"
+    },
+    {
+      "title": "Save the Children Zimbabwe Is Hiring a Finance Coordinator",
+      "slug": "save-the-children",
+      "category": "Zimbabwe",
+      "date": "2026-11-27",
+      "applyUrl": "https://www.savethechildren.net/careers/apply/details?jid=18228"
+    },
+    {
+      "title": "African Wildlife Foundation Is Hiring a Senior Officer – Monitoring, Evaluation and Learning (MEL)",
+      "slug": "african-wildlife-foundation",
+      "category": "Remote",
+      "date": "2026-11-26",
+      "applyUrl": "https://awf.bamboohr.com/careers/32"
+    },
+    {
+      "title": "The Nature Conservancy Is Hiring a Communications Manager – Large-Scale Fisheries (Remote)",
+      "slug": "the-nature-conservancy-7",
+      "category": "Remote",
+      "date": "2026-11-26",
+      "applyUrl": "https://careers.tnc.org/us/en/job/JR104446/Communications-Manager-Large-Scale-Fisheries"
+    },
+    {
+      "title": "First Mutual Life Assurance Is Hiring a Marketing Assistant",
+      "slug": "first-mutual-life",
+      "category": "Zimbabwe",
+      "date": "2026-11-26",
+      "applyUrl": "https://forms.cloud.microsoft/r/PH7WzE9KFE"
+    },
+    {
+      "title": "ARUA Mastercard Foundation Early Career Research Fellowship 2027: 40 Fellowships Available (US$2,000 Monthly Stipend)",
+      "slug": "arua-mastercard-foundation",
+      "category": "Fellowships",
+      "date": "2026-11-26",
+      "applyUrl": "https://arua.org/wp-content/uploads/Age-Limit-Inclusion-Criteria-MCF-ECR-Fellowship.pdf"
+    }
+  ]
+}
