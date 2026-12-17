@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:46:05.433Z",
+  "generatedAt": "2026-12-17T00:49:13.642Z",
   "companies": [
     {
       "name": "CBZ Holdings",
@@ -270,6 +270,4533 @@
       "portalUrl": "https://automattic.com/work-with-us/",
       "email": null,
       "notes": "WordPress / JS / PHP Remote"
+    },
+    {
+      "name": "3M",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=3M%20careers",
+      "email": null,
+      "notes": "Industrial Conglomerates • HQ: Saint Paul, Minnesota (MMM)"
+    },
+    {
+      "name": "A. O. Smith",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=A.%20O.%20Smith%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Milwaukee, Wisconsin (AOS)"
+    },
+    {
+      "name": "Abbott Laboratories",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Abbott%20Laboratories%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: North Chicago, Illinois (ABT)"
+    },
+    {
+      "name": "AbbVie",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=AbbVie%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: North Chicago, Illinois (ABBV)"
+    },
+    {
+      "name": "Accenture",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Accenture%20careers",
+      "email": null,
+      "notes": "IT Consulting & Other Services • HQ: Dublin, Ireland (ACN)"
+    },
+    {
+      "name": "Adobe Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Adobe%20Inc.%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: San Jose, California (ADBE)"
+    },
+    {
+      "name": "Advanced Micro Devices",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Advanced%20Micro%20Devices%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Santa Clara, California (AMD)"
+    },
+    {
+      "name": "Aflac",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Aflac%20careers",
+      "email": null,
+      "notes": "Life & Health Insurance • HQ: Columbus, Georgia (AFL)"
+    },
+    {
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Agilent%20Technologies%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Santa Clara, California (A)"
+    },
+    {
+      "name": "Air Products",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Air%20Products%20careers",
+      "email": null,
+      "notes": "Industrial Gases • HQ: Upper Macungie Township, Pennsylvania (APD)"
+    },
+    {
+      "name": "Airbnb",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Airbnb%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: San Francisco, California (ABNB)"
+    },
+    {
+      "name": "Akamai Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Akamai%20Technologies%20careers",
+      "email": null,
+      "notes": "Internet Services & Infrastructure • HQ: Cambridge, Massachusetts (AKAM)"
+    },
+    {
+      "name": "Albemarle Corporation",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Albemarle%20Corporation%20careers",
+      "email": null,
+      "notes": "Specialty Chemicals • HQ: Charlotte, North Carolina (ALB)"
+    },
+    {
+      "name": "Alexandria Real Estate Equities",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Alexandria%20Real%20Estate%20Equities%20careers",
+      "email": null,
+      "notes": "Office REITs • HQ: Pasadena, California (ARE)"
+    },
+    {
+      "name": "Align Technology",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Align%20Technology%20careers",
+      "email": null,
+      "notes": "Health Care Supplies • HQ: Tempe, Arizona (ALGN)"
+    },
+    {
+      "name": "Allegion",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Allegion%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Dublin, Ireland (ALLE)"
+    },
+    {
+      "name": "Alliant Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Alliant%20Energy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Madison, Wisconsin (LNT)"
+    },
+    {
+      "name": "Allstate",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Allstate%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Northbrook, Illinois (ALL)"
+    },
+    {
+      "name": "Alphabet Inc. (Class A)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Alphabet%20Inc.%20(Class%20A)%20careers",
+      "email": null,
+      "notes": "Interactive Media & Services • HQ: Mountain View, California (GOOGL)"
+    },
+    {
+      "name": "Alphabet Inc. (Class C)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Alphabet%20Inc.%20(Class%20C)%20careers",
+      "email": null,
+      "notes": "Interactive Media & Services • HQ: Mountain View, California (GOOG)"
+    },
+    {
+      "name": "Altria",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Altria%20careers",
+      "email": null,
+      "notes": "Tobacco • HQ: Richmond, Virginia (MO)"
+    },
+    {
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Amazon%20careers",
+      "email": null,
+      "notes": "Broadline Retail • HQ: Seattle, Washington (AMZN)"
+    },
+    {
+      "name": "Amcor",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Amcor%20careers",
+      "email": null,
+      "notes": "Paper & Plastic Packaging Products & Materials • HQ: Warmley, Bristol, United Kingdom (AMCR)"
+    },
+    {
+      "name": "Ameren",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ameren%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: St. Louis, Missouri (AEE)"
+    },
+    {
+      "name": "American Electric Power",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=American%20Electric%20Power%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Columbus, Ohio (AEP)"
+    },
+    {
+      "name": "American Express",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=American%20Express%20careers",
+      "email": null,
+      "notes": "Consumer Finance • HQ: New York City, New York (AXP)"
+    },
+    {
+      "name": "American International Group",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=American%20International%20Group%20careers",
+      "email": null,
+      "notes": "Multi-line Insurance • HQ: New York City, New York (AIG)"
+    },
+    {
+      "name": "American Tower",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=American%20Tower%20careers",
+      "email": null,
+      "notes": "Telecom Tower REITs • HQ: Boston, Massachusetts (AMT)"
+    },
+    {
+      "name": "American Water Works",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=American%20Water%20Works%20careers",
+      "email": null,
+      "notes": "Water Utilities • HQ: Camden, New Jersey (AWK)"
+    },
+    {
+      "name": "Ameriprise Financial",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ameriprise%20Financial%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: Minneapolis, Minnesota (AMP)"
+    },
+    {
+      "name": "Ametek",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ametek%20careers",
+      "email": null,
+      "notes": "Electrical Components & Equipment • HQ: Berwyn, Pennsylvania (AME)"
+    },
+    {
+      "name": "Amgen",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Amgen%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Thousand Oaks, California (AMGN)"
+    },
+    {
+      "name": "Amphenol",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Amphenol%20careers",
+      "email": null,
+      "notes": "Electronic Components • HQ: Wallingford, Connecticut (APH)"
+    },
+    {
+      "name": "Analog Devices",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Analog%20Devices%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Wilmington, Massachusetts (ADI)"
+    },
+    {
+      "name": "Aon plc",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Aon%20plc%20careers",
+      "email": null,
+      "notes": "Insurance Brokers • HQ: London, United Kingdom (AON)"
+    },
+    {
+      "name": "APA Corporation",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=APA%20Corporation%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Houston, Texas (APA)"
+    },
+    {
+      "name": "Apollo Global Management",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Apollo%20Global%20Management%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: New York City, New York (APO)"
+    },
+    {
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Apple%20Inc.%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Cupertino, California (AAPL)"
+    },
+    {
+      "name": "Applied Materials",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Applied%20Materials%20careers",
+      "email": null,
+      "notes": "Semiconductor Materials & Equipment • HQ: Santa Clara, California (AMAT)"
+    },
+    {
+      "name": "AppLovin",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=AppLovin%20careers",
+      "email": null,
+      "notes": "Advertising • HQ: Palo Alto, California (APP)"
+    },
+    {
+      "name": "Aptiv",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Aptiv%20careers",
+      "email": null,
+      "notes": "Automotive Parts & Equipment • HQ: Schaffhausen, Switzerland (APTV)"
+    },
+    {
+      "name": "Arch Capital Group",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Arch%20Capital%20Group%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Hamilton, Bermuda (ACGL)"
+    },
+    {
+      "name": "Archer Daniels Midland",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Archer%20Daniels%20Midland%20careers",
+      "email": null,
+      "notes": "Agricultural Products & Services • HQ: Chicago, Illinois (ADM)"
+    },
+    {
+      "name": "Ares Management",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ares%20Management%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: Los Angeles, California (ARES)"
+    },
+    {
+      "name": "Arista Networks",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Arista%20Networks%20careers",
+      "email": null,
+      "notes": "Communications Equipment • HQ: Santa Clara, California (ANET)"
+    },
+    {
+      "name": "Arthur J. Gallagher & Co.",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Arthur%20J.%20Gallagher%20%26%20Co.%20careers",
+      "email": null,
+      "notes": "Insurance Brokers • HQ: Rolling Meadows, Illinois (AJG)"
+    },
+    {
+      "name": "Assurant",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Assurant%20careers",
+      "email": null,
+      "notes": "Multi-line Insurance • HQ: Atlanta, Georgia (AIZ)"
+    },
+    {
+      "name": "AT&T",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=AT%26T%20careers",
+      "email": null,
+      "notes": "Integrated Telecommunication Services • HQ: Dallas, Texas (T)"
+    },
+    {
+      "name": "Atmos Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Atmos%20Energy%20careers",
+      "email": null,
+      "notes": "Gas Utilities • HQ: Dallas, Texas (ATO)"
+    },
+    {
+      "name": "Autodesk",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Autodesk%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: San Francisco, California (ADSK)"
+    },
+    {
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Automatic%20Data%20Processing%20careers",
+      "email": null,
+      "notes": "Human Resource & Employment Services • HQ: Roseland, New Jersey (ADP)"
+    },
+    {
+      "name": "AutoZone",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=AutoZone%20careers",
+      "email": null,
+      "notes": "Automotive Retail • HQ: Memphis, Tennessee (AZO)"
+    },
+    {
+      "name": "Avery Dennison",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Avery%20Dennison%20careers",
+      "email": null,
+      "notes": "Paper & Plastic Packaging Products & Materials • HQ: Mentor, Ohio (AVY)"
+    },
+    {
+      "name": "Axon Enterprise",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Axon%20Enterprise%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Scottsdale, Arizona (AXON)"
+    },
+    {
+      "name": "Baker Hughes",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Baker%20Hughes%20careers",
+      "email": null,
+      "notes": "Oil & Gas Equipment & Services • HQ: Houston, Texas (BKR)"
+    },
+    {
+      "name": "Ball Corporation",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ball%20Corporation%20careers",
+      "email": null,
+      "notes": "Metal, Glass & Plastic Containers • HQ: Broomfield, Colorado (BALL)"
+    },
+    {
+      "name": "Bank of America",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Bank%20of%20America%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: Charlotte, North Carolina (BAC)"
+    },
+    {
+      "name": "Baxter International",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Baxter%20International%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Deerfield, Illinois (BAX)"
+    },
+    {
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Becton%20Dickinson%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Franklin Lakes, New Jersey (BDX)"
+    },
+    {
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Berkshire%20Hathaway%20careers",
+      "email": null,
+      "notes": "Multi-Sector Holdings • HQ: Omaha, Nebraska (BRK.B)"
+    },
+    {
+      "name": "Best Buy",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Best%20Buy%20careers",
+      "email": null,
+      "notes": "Computer & Electronics Retail • HQ: Richfield, Minnesota (BBY)"
+    },
+    {
+      "name": "Biogen",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Biogen%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Cambridge, Massachusetts (BIIB)"
+    },
+    {
+      "name": "BlackRock",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=BlackRock%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: New York City, New York (BLK)"
+    },
+    {
+      "name": "Blackstone Inc.",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Blackstone%20Inc.%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: New York City, New York (BX)"
+    },
+    {
+      "name": "Block, Inc.",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Block%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: none (XYZ)"
+    },
+    {
+      "name": "Bloom Energy",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Bloom%20Energy%20careers",
+      "email": null,
+      "notes": "Electrical Components & Equipment • HQ: San Jose, California (BE)"
+    },
+    {
+      "name": "BNY Mellon",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=BNY%20Mellon%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: New York City, New York (BNY)"
+    },
+    {
+      "name": "Boeing",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Boeing%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Arlington, Virginia (BA)"
+    },
+    {
+      "name": "Booking Holdings",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Booking%20Holdings%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Norwalk, Connecticut (BKNG)"
+    },
+    {
+      "name": "Boston Scientific",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Boston%20Scientific%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Marlborough, Massachusetts (BSX)"
+    },
+    {
+      "name": "Bristol Myers Squibb",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Bristol%20Myers%20Squibb%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: New York City, New York (BMY)"
+    },
+    {
+      "name": "Broadcom",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Broadcom%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Palo Alto, California (AVGO)"
+    },
+    {
+      "name": "Broadridge Financial Solutions",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Broadridge%20Financial%20Solutions%20careers",
+      "email": null,
+      "notes": "Data Processing & Outsourced Services • HQ: Lake Success, New York (BR)"
+    },
+    {
+      "name": "Brown & Brown",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Brown%20%26%20Brown%20careers",
+      "email": null,
+      "notes": "Insurance Brokers • HQ: Daytona Beach, Florida (BRO)"
+    },
+    {
+      "name": "Brown–Forman",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Brown%E2%80%93Forman%20careers",
+      "email": null,
+      "notes": "Distillers & Vintners • HQ: Louisville, Kentucky (BF.B)"
+    },
+    {
+      "name": "Bunge Global",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Bunge%20Global%20careers",
+      "email": null,
+      "notes": "Agricultural Products & Services • HQ: Chesterfield, Missouri (BG)"
+    },
+    {
+      "name": "BXP, Inc.",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=BXP%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Office REITs • HQ: Boston, Massachusetts (BXP)"
+    },
+    {
+      "name": "C.H. Robinson",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=C.H.%20Robinson%20careers",
+      "email": null,
+      "notes": "Air Freight & Logistics • HQ: Eden Prairie, Minnesota (CHRW)"
+    },
+    {
+      "name": "Cadence Design Systems",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cadence%20Design%20Systems%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: San Jose, California (CDNS)"
+    },
+    {
+      "name": "Camden Property Trust",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Camden%20Property%20Trust%20careers",
+      "email": null,
+      "notes": "Multi-Family Residential REITs • HQ: Houston, Texas (CPT)"
+    },
+    {
+      "name": "Capital One",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Capital%20One%20careers",
+      "email": null,
+      "notes": "Consumer Finance • HQ: Tysons Corner, Virginia (COF)"
+    },
+    {
+      "name": "Cardinal Health",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cardinal%20Health%20careers",
+      "email": null,
+      "notes": "Health Care Distributors • HQ: Dublin, Ohio (CAH)"
+    },
+    {
+      "name": "Carnival Corporation",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Carnival%20Corporation%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Miami, Florida (CCL)"
+    },
+    {
+      "name": "Carrier Global",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Carrier%20Global%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Palm Beach Gardens, Florida (CARR)"
+    },
+    {
+      "name": "Carvana",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Carvana%20careers",
+      "email": null,
+      "notes": "Automotive Retail • HQ: Tempe, Arizona (CVNA)"
+    },
+    {
+      "name": "Casey's",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Casey's%20careers",
+      "email": null,
+      "notes": "Food Retail • HQ: Ankeny, Iowa (CASY)"
+    },
+    {
+      "name": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Caterpillar%20Inc.%20careers",
+      "email": null,
+      "notes": "Construction Machinery & Heavy Transportation Equipment • HQ: Irving, Texas (CAT)"
+    },
+    {
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cboe%20Global%20Markets%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: Chicago, Illinois (CBOE)"
+    },
+    {
+      "name": "CBRE Group",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CBRE%20Group%20careers",
+      "email": null,
+      "notes": "Real Estate Services • HQ: Dallas, Texas (CBRE)"
+    },
+    {
+      "name": "CDW Corporation",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CDW%20Corporation%20careers",
+      "email": null,
+      "notes": "Technology Distributors • HQ: Vernon Hills, Illinois (CDW)"
+    },
+    {
+      "name": "Cencora",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cencora%20careers",
+      "email": null,
+      "notes": "Health Care Distributors • HQ: Conshohocken, Pennsylvania (COR)"
+    },
+    {
+      "name": "Centene Corporation",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Centene%20Corporation%20careers",
+      "email": null,
+      "notes": "Managed Health Care • HQ: St. Louis, Missouri (CNC)"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CenterPoint%20Energy%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Houston, Texas (CNP)"
+    },
+    {
+      "name": "CF Industries",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CF%20Industries%20careers",
+      "email": null,
+      "notes": "Fertilizers & Agricultural Chemicals • HQ: Deerfield, Illinois (CF)"
+    },
+    {
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Charles%20River%20Laboratories%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Wilmington, Massachusetts (CRL)"
+    },
+    {
+      "name": "Charles Schwab Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Charles%20Schwab%20Corporation%20careers",
+      "email": null,
+      "notes": "Investment Banking & Brokerage • HQ: Westlake, Texas (SCHW)"
+    },
+    {
+      "name": "Charter Communications",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Charter%20Communications%20careers",
+      "email": null,
+      "notes": "Cable & Satellite • HQ: Stamford, Connecticut (CHTR)"
+    },
+    {
+      "name": "Chevron Corporation",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Chevron%20Corporation%20careers",
+      "email": null,
+      "notes": "Integrated Oil & Gas • HQ: Houston, Texas (CVX)"
+    },
+    {
+      "name": "Chipotle Mexican Grill",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Chipotle%20Mexican%20Grill%20careers",
+      "email": null,
+      "notes": "Restaurants • HQ: Newport Beach, California (CMG)"
+    },
+    {
+      "name": "Chubb Limited",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Chubb%20Limited%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Zurich, Switzerland (CB)"
+    },
+    {
+      "name": "Church & Dwight",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Church%20%26%20Dwight%20careers",
+      "email": null,
+      "notes": "Household Products • HQ: Ewing, New Jersey (CHD)"
+    },
+    {
+      "name": "Ciena",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ciena%20careers",
+      "email": null,
+      "notes": "Communications Equipment • HQ: Hanover, Maryland (CIEN)"
+    },
+    {
+      "name": "Cigna",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cigna%20careers",
+      "email": null,
+      "notes": "Health Care Services • HQ: Bloomfield, Connecticut (CI)"
+    },
+    {
+      "name": "Cincinnati Financial",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cincinnati%20Financial%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Fairfield, Ohio (CINF)"
+    },
+    {
+      "name": "Cintas",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cintas%20careers",
+      "email": null,
+      "notes": "Diversified Support Services • HQ: Mason, Ohio (CTAS)"
+    },
+    {
+      "name": "Cisco",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cisco%20careers",
+      "email": null,
+      "notes": "Communications Equipment • HQ: San Jose, California (CSCO)"
+    },
+    {
+      "name": "Citigroup",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Citigroup%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: New York City, New York (C)"
+    },
+    {
+      "name": "Citizens Financial Group",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Citizens%20Financial%20Group%20careers",
+      "email": null,
+      "notes": "Regional Banks • HQ: Providence, Rhode Island (CFG)"
+    },
+    {
+      "name": "Clorox",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Clorox%20careers",
+      "email": null,
+      "notes": "Household Products • HQ: Oakland, California (CLX)"
+    },
+    {
+      "name": "CME Group",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CME%20Group%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: Chicago, Illinois (CME)"
+    },
+    {
+      "name": "CMS Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CMS%20Energy%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Jackson, Michigan (CMS)"
+    },
+    {
+      "name": "Coca-Cola Company (The)",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Coca-Cola%20Company%20(The)%20careers",
+      "email": null,
+      "notes": "Soft Drinks & Non-alcoholic Beverages • HQ: Atlanta, Georgia (KO)"
+    },
+    {
+      "name": "Cognizant",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cognizant%20careers",
+      "email": null,
+      "notes": "IT Consulting & Other Services • HQ: Teaneck, New Jersey (CTSH)"
+    },
+    {
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Coherent%20Corp.%20careers",
+      "email": null,
+      "notes": "Electronic Components • HQ: Saxonburg, Pennsylvania (COHR)"
+    },
+    {
+      "name": "Coinbase",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Coinbase%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: New York City, New York (COIN)"
+    },
+    {
+      "name": "Colgate-Palmolive",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Colgate-Palmolive%20careers",
+      "email": null,
+      "notes": "Household Products • HQ: New York City, New York (CL)"
+    },
+    {
+      "name": "Comcast",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Comcast%20careers",
+      "email": null,
+      "notes": "Cable & Satellite • HQ: Philadelphia, Pennsylvania (CMCSA)"
+    },
+    {
+      "name": "Comfort Systems USA",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Comfort%20Systems%20USA%20careers",
+      "email": null,
+      "notes": "Construction & Engineering • HQ: Houston, Texas (FIX)"
+    },
+    {
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=ConocoPhillips%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Houston, Texas (COP)"
+    },
+    {
+      "name": "Consolidated Edison",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Consolidated%20Edison%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: New York City, New York (ED)"
+    },
+    {
+      "name": "Constellation Brands",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Constellation%20Brands%20careers",
+      "email": null,
+      "notes": "Distillers & Vintners • HQ: Rochester, New York (STZ)"
+    },
+    {
+      "name": "Constellation Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Constellation%20Energy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Baltimore, Maryland (CEG)"
+    },
+    {
+      "name": "Cooper Companies (The)",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cooper%20Companies%20(The)%20careers",
+      "email": null,
+      "notes": "Health Care Supplies • HQ: San Ramon, California (COO)"
+    },
+    {
+      "name": "Copart",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Copart%20careers",
+      "email": null,
+      "notes": "Diversified Support Services • HQ: Dallas, Texas (CPRT)"
+    },
+    {
+      "name": "Corning Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Corning%20Inc.%20careers",
+      "email": null,
+      "notes": "Electronic Components • HQ: Corning, New York (GLW)"
+    },
+    {
+      "name": "Corpay",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Corpay%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: Atlanta, Georgia (CPAY)"
+    },
+    {
+      "name": "CoStar Group",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CoStar%20Group%20careers",
+      "email": null,
+      "notes": "Real Estate Services • HQ: Washington, D.C. (CSGP)"
+    },
+    {
+      "name": "Costco",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Costco%20careers",
+      "email": null,
+      "notes": "Consumer Staples Merchandise Retail • HQ: Issaquah, Washington (COST)"
+    },
+    {
+      "name": "CRH plc",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CRH%20plc%20careers",
+      "email": null,
+      "notes": "Construction Materials • HQ: Dublin, Ireland (CRH)"
+    },
+    {
+      "name": "CrowdStrike",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CrowdStrike%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: Austin, Texas (CRWD)"
+    },
+    {
+      "name": "Crown Castle",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Crown%20Castle%20careers",
+      "email": null,
+      "notes": "Telecom Tower REITs • HQ: Houston, Texas (CCI)"
+    },
+    {
+      "name": "CSX Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CSX%20Corporation%20careers",
+      "email": null,
+      "notes": "Rail Transportation • HQ: Jacksonville, Florida (CSX)"
+    },
+    {
+      "name": "Cummins",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Cummins%20careers",
+      "email": null,
+      "notes": "Construction Machinery & Heavy Transportation Equipment • HQ: Columbus, Indiana (CMI)"
+    },
+    {
+      "name": "CVS Health",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=CVS%20Health%20careers",
+      "email": null,
+      "notes": "Health Care Services • HQ: Woonsocket, Rhode Island (CVS)"
+    },
+    {
+      "name": "Danaher Corporation",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Danaher%20Corporation%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Washington, D.C. (DHR)"
+    },
+    {
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Darden%20Restaurants%20careers",
+      "email": null,
+      "notes": "Restaurants • HQ: Orlando, Florida (DRI)"
+    },
+    {
+      "name": "Datadog",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Datadog%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: New York City, New York (DDOG)"
+    },
+    {
+      "name": "DaVita",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=DaVita%20careers",
+      "email": null,
+      "notes": "Health Care Services • HQ: Denver, Colorado (DVA)"
+    },
+    {
+      "name": "Deckers Brands",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Deckers%20Brands%20careers",
+      "email": null,
+      "notes": "Footwear • HQ: Goleta, California (DECK)"
+    },
+    {
+      "name": "Deere & Company",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Deere%20%26%20Company%20careers",
+      "email": null,
+      "notes": "Agricultural & Farm Machinery • HQ: Moline, Illinois (DE)"
+    },
+    {
+      "name": "Dell Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dell%20Technologies%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Round Rock, Texas (DELL)"
+    },
+    {
+      "name": "Delta Air Lines",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Delta%20Air%20Lines%20careers",
+      "email": null,
+      "notes": "Passenger Airlines • HQ: Atlanta, Georgia (DAL)"
+    },
+    {
+      "name": "Devon Energy",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Devon%20Energy%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Oklahoma City, Oklahoma (DVN)"
+    },
+    {
+      "name": "Dexcom",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dexcom%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: San Diego, California (DXCM)"
+    },
+    {
+      "name": "Diamondback Energy",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Diamondback%20Energy%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Midland, Texas (FANG)"
+    },
+    {
+      "name": "Digital Realty",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Digital%20Realty%20careers",
+      "email": null,
+      "notes": "Data Center REITs • HQ: Austin, Texas (DLR)"
+    },
+    {
+      "name": "Dollar General",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dollar%20General%20careers",
+      "email": null,
+      "notes": "Consumer Staples Merchandise Retail • HQ: Goodlettsville, Tennessee (DG)"
+    },
+    {
+      "name": "Dollar Tree",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dollar%20Tree%20careers",
+      "email": null,
+      "notes": "Consumer Staples Merchandise Retail • HQ: Chesapeake, Virginia (DLTR)"
+    },
+    {
+      "name": "Dominion Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dominion%20Energy%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Richmond, Virginia (D)"
+    },
+    {
+      "name": "Domino's",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Domino's%20careers",
+      "email": null,
+      "notes": "Restaurants • HQ: Ann Arbor, Michigan (DPZ)"
+    },
+    {
+      "name": "DoorDash",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=DoorDash%20careers",
+      "email": null,
+      "notes": "Specialized Consumer Services • HQ: San Francisco, California (DASH)"
+    },
+    {
+      "name": "Dover Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dover%20Corporation%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Downers Grove, Illinois (DOV)"
+    },
+    {
+      "name": "Dow Inc.",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Dow%20Inc.%20careers",
+      "email": null,
+      "notes": "Commodity Chemicals • HQ: Midland, Michigan (DOW)"
+    },
+    {
+      "name": "D. R. Horton",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=D.%20R.%20Horton%20careers",
+      "email": null,
+      "notes": "Homebuilding • HQ: Arlington, Texas (DHI)"
+    },
+    {
+      "name": "DTE Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=DTE%20Energy%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Detroit, Michigan (DTE)"
+    },
+    {
+      "name": "Duke Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Duke%20Energy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Charlotte, North Carolina (DUK)"
+    },
+    {
+      "name": "DuPont",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=DuPont%20careers",
+      "email": null,
+      "notes": "Industrial Conglomerates • HQ: Wilmington, Delaware (DD)"
+    },
+    {
+      "name": "Eaton Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Eaton%20Corporation%20careers",
+      "email": null,
+      "notes": "Electrical Components & Equipment • HQ: Dublin, Ireland (ETN)"
+    },
+    {
+      "name": "eBay Inc.",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=eBay%20Inc.%20careers",
+      "email": null,
+      "notes": "Broadline Retail • HQ: San Jose, California (EBAY)"
+    },
+    {
+      "name": "EchoStar",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=EchoStar%20careers",
+      "email": null,
+      "notes": "Wireless Telecommunication Services • HQ: Englewood, Colorado (ECHO)"
+    },
+    {
+      "name": "Ecolab",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ecolab%20careers",
+      "email": null,
+      "notes": "Specialty Chemicals • HQ: Saint Paul, Minnesota (ECL)"
+    },
+    {
+      "name": "Edison International",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Edison%20International%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Rosemead, California (EIX)"
+    },
+    {
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Edwards%20Lifesciences%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Irvine, California (EW)"
+    },
+    {
+      "name": "Elevance Health",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Elevance%20Health%20careers",
+      "email": null,
+      "notes": "Managed Health Care • HQ: Indianapolis, Indiana (ELV)"
+    },
+    {
+      "name": "Emcor",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Emcor%20careers",
+      "email": null,
+      "notes": "Construction & Engineering • HQ: Norwalk, Connecticut (EME)"
+    },
+    {
+      "name": "Emerson Electric",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Emerson%20Electric%20careers",
+      "email": null,
+      "notes": "Electrical Components & Equipment • HQ: Ferguson, Missouri (EMR)"
+    },
+    {
+      "name": "Entergy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Entergy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: New Orleans, Louisiana (ETR)"
+    },
+    {
+      "name": "EOG Resources",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=EOG%20Resources%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Houston, Texas (EOG)"
+    },
+    {
+      "name": "EQT Corporation",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=EQT%20Corporation%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Pittsburgh, Pennsylvania (EQT)"
+    },
+    {
+      "name": "Equifax",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Equifax%20careers",
+      "email": null,
+      "notes": "Research & Consulting Services • HQ: Atlanta, Georgia (EFX)"
+    },
+    {
+      "name": "Equinix",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Equinix%20careers",
+      "email": null,
+      "notes": "Data Center REITs • HQ: Redwood City, California (EQIX)"
+    },
+    {
+      "name": "Erie Indemnity",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Erie%20Indemnity%20careers",
+      "email": null,
+      "notes": "Insurance Brokers • HQ: Erie, Pennsylvania (ERIE)"
+    },
+    {
+      "name": "Essex Property Trust",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Essex%20Property%20Trust%20careers",
+      "email": null,
+      "notes": "Multi-Family Residential REITs • HQ: San Mateo, California (ESS)"
+    },
+    {
+      "name": "Estée Lauder Companies (The)",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Est%C3%A9e%20Lauder%20Companies%20(The)%20careers",
+      "email": null,
+      "notes": "Personal Care Products • HQ: New York City, New York (EL)"
+    },
+    {
+      "name": "Everest Group",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Everest%20Group%20careers",
+      "email": null,
+      "notes": "Reinsurance • HQ: Hamilton, Bermuda (EG)"
+    },
+    {
+      "name": "Evergy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Evergy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Kansas City, Missouri (EVRG)"
+    },
+    {
+      "name": "Everpure",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Everpure%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Santa Clara, California (P)"
+    },
+    {
+      "name": "Eversource Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Eversource%20Energy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Hartford, Connecticut (ES)"
+    },
+    {
+      "name": "Exelon",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Exelon%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Chicago, Illinois (EXC)"
+    },
+    {
+      "name": "Expand Energy",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Expand%20Energy%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Oklahoma City, Oklahoma (EXE)"
+    },
+    {
+      "name": "Expedia Group",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Expedia%20Group%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Seattle, Washington (EXPE)"
+    },
+    {
+      "name": "Expeditors International",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Expeditors%20International%20careers",
+      "email": null,
+      "notes": "Air Freight & Logistics • HQ: Seattle, Washington (EXPD)"
+    },
+    {
+      "name": "Extra Space Storage",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Extra%20Space%20Storage%20careers",
+      "email": null,
+      "notes": "Self-Storage REITs • HQ: Salt Lake City, Utah (EXR)"
+    },
+    {
+      "name": "ExxonMobil",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=ExxonMobil%20careers",
+      "email": null,
+      "notes": "Integrated Oil & Gas • HQ: Irving, Texas (XOM)"
+    },
+    {
+      "name": "F5, Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=F5%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Communications Equipment • HQ: Seattle, Washington (FFIV)"
+    },
+    {
+      "name": "FactSet",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=FactSet%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: Norwalk, Connecticut (FDS)"
+    },
+    {
+      "name": "Fair Isaac",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fair%20Isaac%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Bozeman, Montana (FICO)"
+    },
+    {
+      "name": "Fastenal",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fastenal%20careers",
+      "email": null,
+      "notes": "Trading Companies & Distributors • HQ: Winona, Minnesota (FAST)"
+    },
+    {
+      "name": "Federal Realty Investment Trust",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Federal%20Realty%20Investment%20Trust%20careers",
+      "email": null,
+      "notes": "Retail REITs • HQ: Rockville, Maryland (FRT)"
+    },
+    {
+      "name": "FedEx",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=FedEx%20careers",
+      "email": null,
+      "notes": "Air Freight & Logistics • HQ: Memphis, Tennessee (FDX)"
+    },
+    {
+      "name": "FedEx Freight",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=FedEx%20Freight%20careers",
+      "email": null,
+      "notes": "Cargo Ground Transportation • HQ: Memphis, Tennessee (FDXF)"
+    },
+    {
+      "name": "Ferguson Enterprises",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ferguson%20Enterprises%20careers",
+      "email": null,
+      "notes": "Trading Companies & Distributors • HQ: Newport News, Virginia (FERG)"
+    },
+    {
+      "name": "Fidelity National Information Services",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fidelity%20National%20Information%20Services%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: Jacksonville, Florida (FIS)"
+    },
+    {
+      "name": "Fifth Third Bancorp",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fifth%20Third%20Bancorp%20careers",
+      "email": null,
+      "notes": "Regional Banks • HQ: Cincinnati, Ohio (FITB)"
+    },
+    {
+      "name": "First Solar",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=First%20Solar%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Tempe, Arizona (FSLR)"
+    },
+    {
+      "name": "FirstEnergy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=FirstEnergy%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Akron, Ohio (FE)"
+    },
+    {
+      "name": "Fiserv",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fiserv%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: Brookfield, Wisconsin (FISV)"
+    },
+    {
+      "name": "Flex Ltd.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Flex%20Ltd.%20careers",
+      "email": null,
+      "notes": "Electronic Manufacturing Services • HQ: Austin, Texas (FLEX)"
+    },
+    {
+      "name": "Ford Motor Company",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ford%20Motor%20Company%20careers",
+      "email": null,
+      "notes": "Automobile Manufacturers • HQ: Dearborn, Michigan (F)"
+    },
+    {
+      "name": "Fortinet",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fortinet%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: Sunnyvale, California (FTNT)"
+    },
+    {
+      "name": "Fortive",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fortive%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Everett, Washington (FTV)"
+    },
+    {
+      "name": "Fox Corporation (Class A)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fox%20Corporation%20(Class%20A)%20careers",
+      "email": null,
+      "notes": "Broadcasting • HQ: New York City, New York (FOXA)"
+    },
+    {
+      "name": "Fox Corporation (Class B)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Fox%20Corporation%20(Class%20B)%20careers",
+      "email": null,
+      "notes": "Broadcasting • HQ: New York City, New York (FOX)"
+    },
+    {
+      "name": "Franklin Resources",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Franklin%20Resources%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: San Mateo, California (BEN)"
+    },
+    {
+      "name": "Freeport-McMoRan",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Freeport-McMoRan%20careers",
+      "email": null,
+      "notes": "Copper • HQ: Phoenix, Arizona (FCX)"
+    },
+    {
+      "name": "Garmin",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Garmin%20careers",
+      "email": null,
+      "notes": "Consumer Electronics • HQ: Schaffhausen, Switzerland (GRMN)"
+    },
+    {
+      "name": "Gartner",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Gartner%20careers",
+      "email": null,
+      "notes": "IT Consulting & Other Services • HQ: Stamford, Connecticut (IT)"
+    },
+    {
+      "name": "GE Aerospace",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=GE%20Aerospace%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Evendale, Ohio (GE)"
+    },
+    {
+      "name": "GE HealthCare",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=GE%20HealthCare%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Chicago, Illinois (GEHC)"
+    },
+    {
+      "name": "GE Vernova",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=GE%20Vernova%20careers",
+      "email": null,
+      "notes": "Heavy Electrical Equipment • HQ: Cambridge, Massachusetts (GEV)"
+    },
+    {
+      "name": "Gen Digital",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Gen%20Digital%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: Tempe, Arizona (GEN)"
+    },
+    {
+      "name": "Generac",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Generac%20careers",
+      "email": null,
+      "notes": "Heavy Electrical Equipment • HQ: Waukesha, Wisconsin (GNRC)"
+    },
+    {
+      "name": "General Dynamics",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=General%20Dynamics%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Reston, Virginia (GD)"
+    },
+    {
+      "name": "General Mills",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=General%20Mills%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Golden Valley, Minnesota (GIS)"
+    },
+    {
+      "name": "General Motors",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=General%20Motors%20careers",
+      "email": null,
+      "notes": "Automobile Manufacturers • HQ: Detroit, Michigan (GM)"
+    },
+    {
+      "name": "Genuine Parts Company",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Genuine%20Parts%20Company%20careers",
+      "email": null,
+      "notes": "Distributors • HQ: Atlanta, Georgia (GPC)"
+    },
+    {
+      "name": "Gilead Sciences",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Gilead%20Sciences%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Foster City, California (GILD)"
+    },
+    {
+      "name": "Global Payments",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Global%20Payments%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: Atlanta, Georgia (GPN)"
+    },
+    {
+      "name": "Globe Life",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Globe%20Life%20careers",
+      "email": null,
+      "notes": "Life & Health Insurance • HQ: McKinney, Texas (GL)"
+    },
+    {
+      "name": "GoDaddy",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=GoDaddy%20careers",
+      "email": null,
+      "notes": "Internet Services & Infrastructure • HQ: Tempe, Arizona (GDDY)"
+    },
+    {
+      "name": "Goldman Sachs",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Goldman%20Sachs%20careers",
+      "email": null,
+      "notes": "Investment Banking & Brokerage • HQ: New York City, New York (GS)"
+    },
+    {
+      "name": "Halliburton",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Halliburton%20careers",
+      "email": null,
+      "notes": "Oil & Gas Equipment & Services • HQ: Houston, Texas (HAL)"
+    },
+    {
+      "name": "Hartford (The)",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hartford%20(The)%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Hartford, Connecticut (HIG)"
+    },
+    {
+      "name": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hasbro%20careers",
+      "email": null,
+      "notes": "Leisure Products • HQ: Pawtucket, Rhode Island (HAS)"
+    },
+    {
+      "name": "HCA Healthcare",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=HCA%20Healthcare%20careers",
+      "email": null,
+      "notes": "Health Care Facilities • HQ: Nashville, Tennessee (HCA)"
+    },
+    {
+      "name": "Healthpeak Properties",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Healthpeak%20Properties%20careers",
+      "email": null,
+      "notes": "Health Care REITs • HQ: Denver, Colorado (DOC)"
+    },
+    {
+      "name": "Henry Schein",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Henry%20Schein%20careers",
+      "email": null,
+      "notes": "Health Care Distributors • HQ: Melville, New York (HSIC)"
+    },
+    {
+      "name": "Hershey Company (The)",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hershey%20Company%20(The)%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Hershey, Pennsylvania (HSY)"
+    },
+    {
+      "name": "Hewlett Packard Enterprise",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hewlett%20Packard%20Enterprise%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Houston, Texas (HPE)"
+    },
+    {
+      "name": "Hilton Worldwide",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hilton%20Worldwide%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Tysons Corner, Virginia (HLT)"
+    },
+    {
+      "name": "Home Depot (The)",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Home%20Depot%20(The)%20careers",
+      "email": null,
+      "notes": "Home Improvement Retail • HQ: Atlanta, Georgia (HD)"
+    },
+    {
+      "name": "Honeywell Aerospace",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Honeywell%20Aerospace%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Phoenix, Arizona (HONA)"
+    },
+    {
+      "name": "Honeywell Technologies",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Honeywell%20Technologies%20careers",
+      "email": null,
+      "notes": "Industrial Conglomerates • HQ: Charlotte, North Carolina (HON)"
+    },
+    {
+      "name": "Hormel Foods",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hormel%20Foods%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Austin, Minnesota (HRL)"
+    },
+    {
+      "name": "Host Hotels & Resorts",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Host%20Hotels%20%26%20Resorts%20careers",
+      "email": null,
+      "notes": "Hotel & Resort REITs • HQ: Bethesda, Maryland (HST)"
+    },
+    {
+      "name": "Howmet Aerospace",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Howmet%20Aerospace%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Pittsburgh, Pennsylvania (HWM)"
+    },
+    {
+      "name": "HP Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=HP%20Inc.%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Palo Alto, California (HPQ)"
+    },
+    {
+      "name": "Hubbell Incorporated",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Hubbell%20Incorporated%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Shelton, Connecticut (HUBB)"
+    },
+    {
+      "name": "Humana",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Humana%20careers",
+      "email": null,
+      "notes": "Managed Health Care • HQ: Louisville, Kentucky (HUM)"
+    },
+    {
+      "name": "Huntington Bancshares",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Huntington%20Bancshares%20careers",
+      "email": null,
+      "notes": "Regional Banks • HQ: Columbus, Ohio; Detroit, Michigan (HBAN)"
+    },
+    {
+      "name": "Huntington Ingalls Industries",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Huntington%20Ingalls%20Industries%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Newport News, Virginia (HII)"
+    },
+    {
+      "name": "IBM",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=IBM%20careers",
+      "email": null,
+      "notes": "IT Consulting & Other Services • HQ: Armonk, New York (IBM)"
+    },
+    {
+      "name": "IDEX Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=IDEX%20Corporation%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Northbrook, Illinois (IEX)"
+    },
+    {
+      "name": "Idexx Laboratories",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Idexx%20Laboratories%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Westbrook, Maine (IDXX)"
+    },
+    {
+      "name": "Illinois Tool Works",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Illinois%20Tool%20Works%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Glenview, Illinois (ITW)"
+    },
+    {
+      "name": "Illumina, Inc.",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Illumina%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: San Diego, California (ILMN)"
+    },
+    {
+      "name": "Incyte",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Incyte%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Wilmington, Delaware (INCY)"
+    },
+    {
+      "name": "Ingersoll Rand",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ingersoll%20Rand%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Davidson, North Carolina (IR)"
+    },
+    {
+      "name": "Insulet Corporation",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Insulet%20Corporation%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Acton, Massachusetts (PODD)"
+    },
+    {
+      "name": "Intel",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Intel%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Santa Clara, California (INTC)"
+    },
+    {
+      "name": "Interactive Brokers",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Interactive%20Brokers%20careers",
+      "email": null,
+      "notes": "Investment Banking & Brokerage • HQ: Greenwich, Connecticut (IBKR)"
+    },
+    {
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Intercontinental%20Exchange%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: Atlanta, Georgia (ICE)"
+    },
+    {
+      "name": "International Flavors & Fragrances",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=International%20Flavors%20%26%20Fragrances%20careers",
+      "email": null,
+      "notes": "Specialty Chemicals • HQ: New York City, New York (IFF)"
+    },
+    {
+      "name": "International Paper",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=International%20Paper%20careers",
+      "email": null,
+      "notes": "Paper & Plastic Packaging Products & Materials • HQ: Memphis, Tennessee (IP)"
+    },
+    {
+      "name": "Intuit",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Intuit%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Mountain View, California (INTU)"
+    },
+    {
+      "name": "Intuitive Surgical",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Intuitive%20Surgical%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Sunnyvale, California (ISRG)"
+    },
+    {
+      "name": "Invesco",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Invesco%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: Atlanta, Georgia (IVZ)"
+    },
+    {
+      "name": "Invitation Homes",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Invitation%20Homes%20careers",
+      "email": null,
+      "notes": "Single-Family Residential REITs • HQ: Dallas, Texas (INVH)"
+    },
+    {
+      "name": "IQVIA",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=IQVIA%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Durham, North Carolina (IQV)"
+    },
+    {
+      "name": "Iron Mountain",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Iron%20Mountain%20careers",
+      "email": null,
+      "notes": "Other Specialized REITs • HQ: Portsmouth, New Hampshire (IRM)"
+    },
+    {
+      "name": "J.B. Hunt",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=J.B.%20Hunt%20careers",
+      "email": null,
+      "notes": "Cargo Ground Transportation • HQ: Lowell, Arkansas (JBHT)"
+    },
+    {
+      "name": "Jabil",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Jabil%20careers",
+      "email": null,
+      "notes": "Electronic Manufacturing Services • HQ: St. Petersburg, Florida (JBL)"
+    },
+    {
+      "name": "Jack Henry & Associates",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Jack%20Henry%20%26%20Associates%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: Monett, Missouri (JKHY)"
+    },
+    {
+      "name": "Jacobs Solutions",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Jacobs%20Solutions%20careers",
+      "email": null,
+      "notes": "Construction & Engineering • HQ: Dallas, Texas (J)"
+    },
+    {
+      "name": "Johnson & Johnson",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Johnson%20%26%20Johnson%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: New Brunswick, New Jersey (JNJ)"
+    },
+    {
+      "name": "Johnson Controls",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Johnson%20Controls%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Cork, Ireland (JCI)"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=JPMorgan%20Chase%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: New York City, New York (JPM)"
+    },
+    {
+      "name": "Keurig Dr Pepper",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Keurig%20Dr%20Pepper%20careers",
+      "email": null,
+      "notes": "Soft Drinks & Non-alcoholic Beverages • HQ: Burlington, Massachusetts (KDP)"
+    },
+    {
+      "name": "KeyCorp",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=KeyCorp%20careers",
+      "email": null,
+      "notes": "Regional Banks • HQ: Cleveland, Ohio (KEY)"
+    },
+    {
+      "name": "Keysight Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Keysight%20Technologies%20careers",
+      "email": null,
+      "notes": "Electronic Equipment & Instruments • HQ: Santa Rosa, California (KEYS)"
+    },
+    {
+      "name": "Kimberly-Clark",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Kimberly-Clark%20careers",
+      "email": null,
+      "notes": "Household Products • HQ: Irving, Texas (KMB)"
+    },
+    {
+      "name": "Kimco Realty",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Kimco%20Realty%20careers",
+      "email": null,
+      "notes": "Retail REITs • HQ: Jericho, New York (KIM)"
+    },
+    {
+      "name": "Kinder Morgan",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Kinder%20Morgan%20careers",
+      "email": null,
+      "notes": "Oil & Gas Storage & Transportation • HQ: Houston, Texas (KMI)"
+    },
+    {
+      "name": "KKR & Co.",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=KKR%20%26%20Co.%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: New York City, New York (KKR)"
+    },
+    {
+      "name": "KLA Corporation",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=KLA%20Corporation%20careers",
+      "email": null,
+      "notes": "Semiconductor Materials & Equipment • HQ: Milpitas, California (KLAC)"
+    },
+    {
+      "name": "Kraft Heinz",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Kraft%20Heinz%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Chicago, Illinois; Pittsburgh, Pennsylvania (KHC)"
+    },
+    {
+      "name": "Kroger",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Kroger%20careers",
+      "email": null,
+      "notes": "Food Retail • HQ: Cincinnati, Ohio (KR)"
+    },
+    {
+      "name": "L3Harris",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=L3Harris%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Melbourne, Florida (LHX)"
+    },
+    {
+      "name": "Labcorp",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Labcorp%20careers",
+      "email": null,
+      "notes": "Health Care Services • HQ: Burlington, North Carolina (LH)"
+    },
+    {
+      "name": "Lam Research",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lam%20Research%20careers",
+      "email": null,
+      "notes": "Semiconductor Materials & Equipment • HQ: Fremont, California (LRCX)"
+    },
+    {
+      "name": "Las Vegas Sands",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Las%20Vegas%20Sands%20careers",
+      "email": null,
+      "notes": "Casinos & Gaming • HQ: Las Vegas, Nevada (LVS)"
+    },
+    {
+      "name": "Leidos",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Leidos%20careers",
+      "email": null,
+      "notes": "Diversified Support Services • HQ: Reston, Virginia (LDOS)"
+    },
+    {
+      "name": "Lennar",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lennar%20careers",
+      "email": null,
+      "notes": "Homebuilding • HQ: Miami, Florida (LEN)"
+    },
+    {
+      "name": "Lennox International",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lennox%20International%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Richardson, Texas (LII)"
+    },
+    {
+      "name": "Lilly (Eli)",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lilly%20(Eli)%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: Indianapolis, Indiana (LLY)"
+    },
+    {
+      "name": "Linde plc",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Linde%20plc%20careers",
+      "email": null,
+      "notes": "Industrial Gases • HQ: Guildford, United Kingdom (LIN)"
+    },
+    {
+      "name": "Live Nation Entertainment",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Live%20Nation%20Entertainment%20careers",
+      "email": null,
+      "notes": "Movies & Entertainment • HQ: Beverly Hills, California (LYV)"
+    },
+    {
+      "name": "Lockheed Martin",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lockheed%20Martin%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Bethesda, Maryland (LMT)"
+    },
+    {
+      "name": "Loews Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Loews%20Corporation%20careers",
+      "email": null,
+      "notes": "Multi-line Insurance • HQ: New York City, New York (L)"
+    },
+    {
+      "name": "Lowe's",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lowe's%20careers",
+      "email": null,
+      "notes": "Home Improvement Retail • HQ: Mooresville, North Carolina (LOW)"
+    },
+    {
+      "name": "Lululemon Athletica",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lululemon%20Athletica%20careers",
+      "email": null,
+      "notes": "Apparel, Accessories & Luxury Goods • HQ: Vancouver, Canada (LULU)"
+    },
+    {
+      "name": "Lumentum",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Lumentum%20careers",
+      "email": null,
+      "notes": "Communications Equipment • HQ: San Jose, California (LITE)"
+    },
+    {
+      "name": "LyondellBasell",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=LyondellBasell%20careers",
+      "email": null,
+      "notes": "Specialty Chemicals • HQ: Rotterdam, Netherlands (LYB)"
+    },
+    {
+      "name": "M&T Bank",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=M%26T%20Bank%20careers",
+      "email": null,
+      "notes": "Regional Banks • HQ: Buffalo, New York (MTB)"
+    },
+    {
+      "name": "Marathon Petroleum",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Marathon%20Petroleum%20careers",
+      "email": null,
+      "notes": "Oil & Gas Refining & Marketing • HQ: Findlay, Ohio (MPC)"
+    },
+    {
+      "name": "Marriott International",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Marriott%20International%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Bethesda, Maryland (MAR)"
+    },
+    {
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Marsh%20McLennan%20careers",
+      "email": null,
+      "notes": "Insurance Brokers • HQ: New York City, New York (MRSH)"
+    },
+    {
+      "name": "Martin Marietta Materials",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Martin%20Marietta%20Materials%20careers",
+      "email": null,
+      "notes": "Construction Materials • HQ: Raleigh, North Carolina (MLM)"
+    },
+    {
+      "name": "Marvell Technology",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Marvell%20Technology%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Santa Clara, California (MRVL)"
+    },
+    {
+      "name": "Masco",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Masco%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Livonia, Michigan (MAS)"
+    },
+    {
+      "name": "Mastercard",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Mastercard%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: Harrison, New York (MA)"
+    },
+    {
+      "name": "McCormick & Company",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=McCormick%20%26%20Company%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Hunt Valley, Maryland (MKC)"
+    },
+    {
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=McDonald's%20careers",
+      "email": null,
+      "notes": "Restaurants • HQ: Chicago, Illinois (MCD)"
+    },
+    {
+      "name": "McKesson",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=McKesson%20careers",
+      "email": null,
+      "notes": "Health Care Distributors • HQ: Irving, Texas (MCK)"
+    },
+    {
+      "name": "Medtronic",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Medtronic%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Galway, Ireland (MDT)"
+    },
+    {
+      "name": "Merck & Co.",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Merck%20%26%20Co.%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: Kenilworth, New Jersey (MRK)"
+    },
+    {
+      "name": "Meta Platforms",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Meta%20Platforms%20careers",
+      "email": null,
+      "notes": "Interactive Media & Services • HQ: Menlo Park, California (META)"
+    },
+    {
+      "name": "MetLife",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=MetLife%20careers",
+      "email": null,
+      "notes": "Life & Health Insurance • HQ: New York City, New York (MET)"
+    },
+    {
+      "name": "Mettler Toledo",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Mettler%20Toledo%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Columbus, Ohio (MTD)"
+    },
+    {
+      "name": "MGM Resorts",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=MGM%20Resorts%20careers",
+      "email": null,
+      "notes": "Casinos & Gaming • HQ: Paradise, Nevada (MGM)"
+    },
+    {
+      "name": "Microchip Technology",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Microchip%20Technology%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Chandler, Arizona (MCHP)"
+    },
+    {
+      "name": "Micron Technology",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Micron%20Technology%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Boise, Idaho (MU)"
+    },
+    {
+      "name": "Microsoft",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Microsoft%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: Redmond, Washington (MSFT)"
+    },
+    {
+      "name": "Mid-America Apartment Communities",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Mid-America%20Apartment%20Communities%20careers",
+      "email": null,
+      "notes": "Multi-Family Residential REITs • HQ: Memphis, Tennessee (MAA)"
+    },
+    {
+      "name": "Moderna",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Moderna%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Cambridge, Massachusetts (MRNA)"
+    },
+    {
+      "name": "Mondelez International",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Mondelez%20International%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Chicago, Illinois (MDLZ)"
+    },
+    {
+      "name": "Monolithic Power Systems",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Monolithic%20Power%20Systems%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Kirkland, Washington (MPWR)"
+    },
+    {
+      "name": "Monster Beverage",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Monster%20Beverage%20careers",
+      "email": null,
+      "notes": "Soft Drinks & Non-alcoholic Beverages • HQ: Corona, California (MNST)"
+    },
+    {
+      "name": "Moody's Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Moody's%20Corporation%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: New York City, New York (MCO)"
+    },
+    {
+      "name": "Morgan Stanley",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Morgan%20Stanley%20careers",
+      "email": null,
+      "notes": "Investment Banking & Brokerage • HQ: New York City, New York (MS)"
+    },
+    {
+      "name": "Mosaic Company (The)",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Mosaic%20Company%20(The)%20careers",
+      "email": null,
+      "notes": "Fertilizers & Agricultural Chemicals • HQ: Tampa, Florida (MOS)"
+    },
+    {
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Motorola%20Solutions%20careers",
+      "email": null,
+      "notes": "Communications Equipment • HQ: Chicago, Illinois (MSI)"
+    },
+    {
+      "name": "MSCI",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=MSCI%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: New York City, New York (MSCI)"
+    },
+    {
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Nasdaq%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: New York City, New York (NDAQ)"
+    },
+    {
+      "name": "NetApp",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=NetApp%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: San Jose, California (NTAP)"
+    },
+    {
+      "name": "Netflix",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Netflix%20careers",
+      "email": null,
+      "notes": "Movies & Entertainment • HQ: Los Gatos, California (NFLX)"
+    },
+    {
+      "name": "Newmont",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Newmont%20careers",
+      "email": null,
+      "notes": "Gold • HQ: Denver, Colorado (NEM)"
+    },
+    {
+      "name": "News Corp (Class A)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=News%20Corp%20(Class%20A)%20careers",
+      "email": null,
+      "notes": "Publishing • HQ: New York City, New York (NWSA)"
+    },
+    {
+      "name": "News Corp (Class B)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=News%20Corp%20(Class%20B)%20careers",
+      "email": null,
+      "notes": "Publishing • HQ: New York City, New York (NWS)"
+    },
+    {
+      "name": "NextEra Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=NextEra%20Energy%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Juno Beach, Florida (NEE)"
+    },
+    {
+      "name": "Nike, Inc.",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Nike%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Apparel, Accessories & Luxury Goods • HQ: Washington County, Oregon (NKE)"
+    },
+    {
+      "name": "NiSource",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=NiSource%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Merrillville, Indiana (NI)"
+    },
+    {
+      "name": "Nordson Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Nordson%20Corporation%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Westlake, Ohio (NDSN)"
+    },
+    {
+      "name": "Norfolk Southern",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Norfolk%20Southern%20careers",
+      "email": null,
+      "notes": "Rail Transportation • HQ: Atlanta, Georgia (NSC)"
+    },
+    {
+      "name": "Northern Trust",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Northern%20Trust%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: Chicago, Illinois (NTRS)"
+    },
+    {
+      "name": "Northrop Grumman",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Northrop%20Grumman%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: West Falls Church, Virginia[2] (NOC)"
+    },
+    {
+      "name": "Norwegian Cruise Line Holdings",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Norwegian%20Cruise%20Line%20Holdings%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Miami-Dade County, Florida[3] (NCLH)"
+    },
+    {
+      "name": "NRG Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=NRG%20Energy%20careers",
+      "email": null,
+      "notes": "Independent Power Producers & Energy Traders • HQ: Houston, Texas (NRG)"
+    },
+    {
+      "name": "Nucor",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Nucor%20careers",
+      "email": null,
+      "notes": "Steel • HQ: Charlotte, North Carolina (NUE)"
+    },
+    {
+      "name": "Nvidia",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Nvidia%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Santa Clara, California (NVDA)"
+    },
+    {
+      "name": "NVR, Inc.",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=NVR%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Homebuilding • HQ: Reston, Virginia (NVR)"
+    },
+    {
+      "name": "NXP Semiconductors",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=NXP%20Semiconductors%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Eindhoven, Netherlands (NXPI)"
+    },
+    {
+      "name": "O'Reilly Automotive",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=O'Reilly%20Automotive%20careers",
+      "email": null,
+      "notes": "Automotive Retail • HQ: Springfield, Missouri (ORLY)"
+    },
+    {
+      "name": "Occidental Petroleum",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Occidental%20Petroleum%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Houston, Texas (OXY)"
+    },
+    {
+      "name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Okta%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: San Francisco, California (OKTA)"
+    },
+    {
+      "name": "Old Dominion",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Old%20Dominion%20careers",
+      "email": null,
+      "notes": "Cargo Ground Transportation • HQ: Thomasville, North Carolina (ODFL)"
+    },
+    {
+      "name": "Omnicom Group",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Omnicom%20Group%20careers",
+      "email": null,
+      "notes": "Advertising • HQ: New York City, New York (OMC)"
+    },
+    {
+      "name": "ON Semiconductor",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=ON%20Semiconductor%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Phoenix, Arizona (ON)"
+    },
+    {
+      "name": "Oneok",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Oneok%20careers",
+      "email": null,
+      "notes": "Oil & Gas Storage & Transportation • HQ: Tulsa, Oklahoma (OKE)"
+    },
+    {
+      "name": "Oracle Corporation",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Oracle%20Corporation%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Austin, Texas (ORCL)"
+    },
+    {
+      "name": "Otis Worldwide",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Otis%20Worldwide%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Farmington, Connecticut (OTIS)"
+    },
+    {
+      "name": "Paccar",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Paccar%20careers",
+      "email": null,
+      "notes": "Construction Machinery & Heavy Transportation Equipment • HQ: Bellevue, Washington (PCAR)"
+    },
+    {
+      "name": "Packaging Corporation of America",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Packaging%20Corporation%20of%20America%20careers",
+      "email": null,
+      "notes": "Paper & Plastic Packaging Products & Materials • HQ: Lake Forest, Illinois (PKG)"
+    },
+    {
+      "name": "Palantir Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Palantir%20Technologies%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Aventura, Florida (PLTR)"
+    },
+    {
+      "name": "Palo Alto Networks",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Palo%20Alto%20Networks%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: Santa Clara, California (PANW)"
+    },
+    {
+      "name": "Parker Hannifin",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Parker%20Hannifin%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Cleveland, Ohio (PH)"
+    },
+    {
+      "name": "Paychex",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Paychex%20careers",
+      "email": null,
+      "notes": "Human Resource & Employment Services • HQ: Penfield, New York (PAYX)"
+    },
+    {
+      "name": "PayPal",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PayPal%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: San Jose, California (PYPL)"
+    },
+    {
+      "name": "Pentair",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Pentair%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Worsley, United Kingdom (PNR)"
+    },
+    {
+      "name": "PepsiCo",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PepsiCo%20careers",
+      "email": null,
+      "notes": "Soft Drinks & Non-alcoholic Beverages • HQ: Purchase, New York (PEP)"
+    },
+    {
+      "name": "Pfizer",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Pfizer%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: New York City, New York (PFE)"
+    },
+    {
+      "name": "PG&E Corporation",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PG%26E%20Corporation%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Oakland, California (PCG)"
+    },
+    {
+      "name": "Philip Morris International",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Philip%20Morris%20International%20careers",
+      "email": null,
+      "notes": "Tobacco • HQ: New York City, New York (PM)"
+    },
+    {
+      "name": "Phillips 66",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Phillips%2066%20careers",
+      "email": null,
+      "notes": "Oil & Gas Refining & Marketing • HQ: Houston, Texas (PSX)"
+    },
+    {
+      "name": "Pinnacle West Capital",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Pinnacle%20West%20Capital%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Phoenix, Arizona (PNW)"
+    },
+    {
+      "name": "PNC Financial Services",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PNC%20Financial%20Services%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: Pittsburgh, Pennsylvania (PNC)"
+    },
+    {
+      "name": "PPG Industries",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PPG%20Industries%20careers",
+      "email": null,
+      "notes": "Specialty Chemicals • HQ: Pittsburgh, Pennsylvania (PPG)"
+    },
+    {
+      "name": "PPL Corporation",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PPL%20Corporation%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Allentown, Pennsylvania (PPL)"
+    },
+    {
+      "name": "Principal Financial Group",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Principal%20Financial%20Group%20careers",
+      "email": null,
+      "notes": "Life & Health Insurance • HQ: Des Moines, Iowa (PFG)"
+    },
+    {
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Procter%20%26%20Gamble%20careers",
+      "email": null,
+      "notes": "Personal Care Products • HQ: Cincinnati, Ohio (PG)"
+    },
+    {
+      "name": "Progressive Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Progressive%20Corporation%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Mayfield Village, Ohio (PGR)"
+    },
+    {
+      "name": "Prologis",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Prologis%20careers",
+      "email": null,
+      "notes": "Industrial REITs • HQ: San Francisco, California (PLD)"
+    },
+    {
+      "name": "Prudential Financial",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Prudential%20Financial%20careers",
+      "email": null,
+      "notes": "Life & Health Insurance • HQ: Newark, New Jersey (PRU)"
+    },
+    {
+      "name": "PTC Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PTC%20Inc.%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Boston, Massachusetts (PTC)"
+    },
+    {
+      "name": "Public Service Enterprise Group",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Public%20Service%20Enterprise%20Group%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Newark, New Jersey (PEG)"
+    },
+    {
+      "name": "Public Storage",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Public%20Storage%20careers",
+      "email": null,
+      "notes": "Self-Storage REITs • HQ: Glendale, California (PSA)"
+    },
+    {
+      "name": "PulteGroup",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=PulteGroup%20careers",
+      "email": null,
+      "notes": "Homebuilding • HQ: Atlanta, Georgia (PHM)"
+    },
+    {
+      "name": "Qnity Electronics",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Qnity%20Electronics%20careers",
+      "email": null,
+      "notes": "Semiconductor Materials & Equipment • HQ: Wilmington, Delaware (Q)"
+    },
+    {
+      "name": "Qualcomm",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Qualcomm%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: San Diego, California (QCOM)"
+    },
+    {
+      "name": "Quanta Services",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Quanta%20Services%20careers",
+      "email": null,
+      "notes": "Construction & Engineering • HQ: Houston, Texas (PWR)"
+    },
+    {
+      "name": "Quest Diagnostics",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Quest%20Diagnostics%20careers",
+      "email": null,
+      "notes": "Health Care Services • HQ: Secaucus, New Jersey (DGX)"
+    },
+    {
+      "name": "Ralph Lauren Corporation",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ralph%20Lauren%20Corporation%20careers",
+      "email": null,
+      "notes": "Apparel, Accessories & Luxury Goods • HQ: New York City, New York (RL)"
+    },
+    {
+      "name": "Raymond James Financial",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Raymond%20James%20Financial%20careers",
+      "email": null,
+      "notes": "Investment Banking & Brokerage • HQ: St. Petersburg, Florida (RJF)"
+    },
+    {
+      "name": "Reddit",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Reddit%20careers",
+      "email": null,
+      "notes": "Interactive Media & Services • HQ: San Francisco, California (RDDT)"
+    },
+    {
+      "name": "Realty Income",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Realty%20Income%20careers",
+      "email": null,
+      "notes": "Retail REITs • HQ: San Diego, California (O)"
+    },
+    {
+      "name": "Regency Centers",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Regency%20Centers%20careers",
+      "email": null,
+      "notes": "Retail REITs • HQ: Jacksonville, Florida (REG)"
+    },
+    {
+      "name": "Regeneron Pharmaceuticals",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Regeneron%20Pharmaceuticals%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Tarrytown, New York (REGN)"
+    },
+    {
+      "name": "Regions Financial Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Regions%20Financial%20Corporation%20careers",
+      "email": null,
+      "notes": "Regional Banks • HQ: Birmingham, Alabama (RF)"
+    },
+    {
+      "name": "Republic Services",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Republic%20Services%20careers",
+      "email": null,
+      "notes": "Environmental & Facilities Services • HQ: Phoenix, Arizona (RSG)"
+    },
+    {
+      "name": "ResMed",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=ResMed%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: San Diego, California (RMD)"
+    },
+    {
+      "name": "Revvity",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Revvity%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Waltham, Massachusetts (RVTY)"
+    },
+    {
+      "name": "Robinhood Markets",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Robinhood%20Markets%20careers",
+      "email": null,
+      "notes": "Investment Banking & Brokerage • HQ: Menlo Park, California (HOOD)"
+    },
+    {
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Rocket%20Companies%20careers",
+      "email": null,
+      "notes": "Commercial & Residential Mortgage Finance • HQ: Detroit, Michigan (RKT)"
+    },
+    {
+      "name": "Rockwell Automation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Rockwell%20Automation%20careers",
+      "email": null,
+      "notes": "Electrical Components & Equipment • HQ: Milwaukee, Wisconsin (ROK)"
+    },
+    {
+      "name": "Rollins, Inc.",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Rollins%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Environmental & Facilities Services • HQ: Atlanta, Georgia (ROL)"
+    },
+    {
+      "name": "Roper Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Roper%20Technologies%20careers",
+      "email": null,
+      "notes": "Electronic Equipment & Instruments • HQ: Sarasota, Florida (ROP)"
+    },
+    {
+      "name": "Ross Stores",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ross%20Stores%20careers",
+      "email": null,
+      "notes": "Apparel Retail • HQ: Dublin, California (ROST)"
+    },
+    {
+      "name": "Royal Caribbean Group",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Royal%20Caribbean%20Group%20careers",
+      "email": null,
+      "notes": "Hotels, Resorts & Cruise Lines • HQ: Miami, Florida (RCL)"
+    },
+    {
+      "name": "RTX Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=RTX%20Corporation%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Waltham, Massachusetts (RTX)"
+    },
+    {
+      "name": "S&P Global",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=S%26P%20Global%20careers",
+      "email": null,
+      "notes": "Financial Exchanges & Data • HQ: New York City, New York (SPGI)"
+    },
+    {
+      "name": "Salesforce",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Salesforce%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: San Francisco, California (CRM)"
+    },
+    {
+      "name": "Sandisk",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Sandisk%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Milpitas, California (SNDK)"
+    },
+    {
+      "name": "SBA Communications",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=SBA%20Communications%20careers",
+      "email": null,
+      "notes": "Telecom Tower REITs • HQ: Boca Raton, Florida (SBAC)"
+    },
+    {
+      "name": "Schlumberger",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Schlumberger%20careers",
+      "email": null,
+      "notes": "Oil & Gas Equipment & Services • HQ: Houston, Texas (SLB)"
+    },
+    {
+      "name": "Seagate Technology",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Seagate%20Technology%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: Dublin, Ireland (STX)"
+    },
+    {
+      "name": "Sempra",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Sempra%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: San Diego, California (SRE)"
+    },
+    {
+      "name": "ServiceNow",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=ServiceNow%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: Santa Clara, California (NOW)"
+    },
+    {
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=SharkNinja%20careers",
+      "email": null,
+      "notes": "Household Appliances • HQ: Needham, Massachusetts (SN)"
+    },
+    {
+      "name": "Sherwin-Williams",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Sherwin-Williams%20careers",
+      "email": null,
+      "notes": "Specialty Chemicals • HQ: Cleveland, Ohio (SHW)"
+    },
+    {
+      "name": "Simon Property Group",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Simon%20Property%20Group%20careers",
+      "email": null,
+      "notes": "Retail REITs • HQ: Indianapolis, Indiana (SPG)"
+    },
+    {
+      "name": "Skydance",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Skydance%20careers",
+      "email": null,
+      "notes": "Movies & Entertainment • HQ: New York City, New York (SKYD)"
+    },
+    {
+      "name": "Skyworks Solutions",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Skyworks%20Solutions%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Irvine, California (SWKS)"
+    },
+    {
+      "name": "J.M. Smucker Company (The)",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=J.M.%20Smucker%20Company%20(The)%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Orrville, Ohio (SJM)"
+    },
+    {
+      "name": "Smurfit Westrock",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Smurfit%20Westrock%20careers",
+      "email": null,
+      "notes": "Paper & Plastic Packaging Products & Materials • HQ: Dublin, Ireland (SW)"
+    },
+    {
+      "name": "Snap-on",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Snap-on%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Kenosha, Wisconsin (SNA)"
+    },
+    {
+      "name": "Solventum",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Solventum%20careers",
+      "email": null,
+      "notes": "Health Care Technology • HQ: Saint Paul, Minnesota (SOLV)"
+    },
+    {
+      "name": "Southern Company",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Southern%20Company%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Atlanta, Georgia (SO)"
+    },
+    {
+      "name": "Southwest Airlines",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Southwest%20Airlines%20careers",
+      "email": null,
+      "notes": "Passenger Airlines • HQ: Dallas, Texas (LUV)"
+    },
+    {
+      "name": "Stanley Black & Decker",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Stanley%20Black%20%26%20Decker%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: New Britain, Connecticut (SWK)"
+    },
+    {
+      "name": "Starbucks",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Starbucks%20careers",
+      "email": null,
+      "notes": "Restaurants • HQ: Seattle, Washington (SBUX)"
+    },
+    {
+      "name": "State Street Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=State%20Street%20Corporation%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: Boston, Massachusetts (STT)"
+    },
+    {
+      "name": "Steel Dynamics",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Steel%20Dynamics%20careers",
+      "email": null,
+      "notes": "Steel • HQ: Fort Wayne, Indiana (STLD)"
+    },
+    {
+      "name": "Steris",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Steris%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Dublin, Ireland (STE)"
+    },
+    {
+      "name": "Stryker Corporation",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Stryker%20Corporation%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Kalamazoo, Michigan (SYK)"
+    },
+    {
+      "name": "Supermicro",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Supermicro%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: San Jose, California (SMCI)"
+    },
+    {
+      "name": "Synchrony Financial",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Synchrony%20Financial%20careers",
+      "email": null,
+      "notes": "Consumer Finance • HQ: Stamford, Connecticut (SYF)"
+    },
+    {
+      "name": "Synopsys",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Synopsys%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Sunnyvale, California (SNPS)"
+    },
+    {
+      "name": "Sysco",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Sysco%20careers",
+      "email": null,
+      "notes": "Food Distributors • HQ: Houston, Texas (SYY)"
+    },
+    {
+      "name": "T-Mobile US",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=T-Mobile%20US%20careers",
+      "email": null,
+      "notes": "Wireless Telecommunication Services • HQ: Bellevue, Washington (TMUS)"
+    },
+    {
+      "name": "T. Rowe Price",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=T.%20Rowe%20Price%20careers",
+      "email": null,
+      "notes": "Asset Management & Custody Banks • HQ: Baltimore, Maryland (TROW)"
+    },
+    {
+      "name": "Take-Two Interactive",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Take-Two%20Interactive%20careers",
+      "email": null,
+      "notes": "Interactive Home Entertainment • HQ: New York City, New York (TTWO)"
+    },
+    {
+      "name": "Tapestry, Inc.",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Tapestry%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Apparel, Accessories & Luxury Goods • HQ: New York City, New York (TPR)"
+    },
+    {
+      "name": "Targa Resources",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Targa%20Resources%20careers",
+      "email": null,
+      "notes": "Oil & Gas Storage & Transportation • HQ: Houston, Texas (TRGP)"
+    },
+    {
+      "name": "Target Corporation",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Target%20Corporation%20careers",
+      "email": null,
+      "notes": "Consumer Staples Merchandise Retail • HQ: Minneapolis, Minnesota (TGT)"
+    },
+    {
+      "name": "TE Connectivity",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=TE%20Connectivity%20careers",
+      "email": null,
+      "notes": "Electronic Manufacturing Services • HQ: Galway, Ireland (TEL)"
+    },
+    {
+      "name": "Teledyne Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Teledyne%20Technologies%20careers",
+      "email": null,
+      "notes": "Electronic Equipment & Instruments • HQ: Thousand Oaks, California (TDY)"
+    },
+    {
+      "name": "Teradyne",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Teradyne%20careers",
+      "email": null,
+      "notes": "Semiconductor Materials & Equipment • HQ: North Reading, Massachusetts (TER)"
+    },
+    {
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Tesla%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Automobile Manufacturers • HQ: Austin, Texas (TSLA)"
+    },
+    {
+      "name": "Texas Instruments",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Texas%20Instruments%20careers",
+      "email": null,
+      "notes": "Semiconductors • HQ: Dallas, Texas (TXN)"
+    },
+    {
+      "name": "Texas Pacific Land Corporation",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Texas%20Pacific%20Land%20Corporation%20careers",
+      "email": null,
+      "notes": "Oil & Gas Exploration & Production • HQ: Dallas, Texas (TPL)"
+    },
+    {
+      "name": "Textron",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Textron%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Providence, Rhode Island (TXT)"
+    },
+    {
+      "name": "Thermo Fisher Scientific",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Thermo%20Fisher%20Scientific%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Waltham, Massachusetts (TMO)"
+    },
+    {
+      "name": "TJX Companies",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=TJX%20Companies%20careers",
+      "email": null,
+      "notes": "Apparel Retail • HQ: Framingham, Massachusetts (TJX)"
+    },
+    {
+      "name": "TKO Group Holdings",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=TKO%20Group%20Holdings%20careers",
+      "email": null,
+      "notes": "Movies & Entertainment • HQ: New York City, New York (TKO)"
+    },
+    {
+      "name": "Tractor Supply",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Tractor%20Supply%20careers",
+      "email": null,
+      "notes": "Other Specialty Retail • HQ: Brentwood, Tennessee (TSCO)"
+    },
+    {
+      "name": "Trane Technologies",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Trane%20Technologies%20careers",
+      "email": null,
+      "notes": "Building Products • HQ: Dublin, Ireland (TT)"
+    },
+    {
+      "name": "TransDigm Group",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=TransDigm%20Group%20careers",
+      "email": null,
+      "notes": "Aerospace & Defense • HQ: Cleveland, Ohio (TDG)"
+    },
+    {
+      "name": "Travelers Companies (The)",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Travelers%20Companies%20(The)%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: New York City, New York (TRV)"
+    },
+    {
+      "name": "Trimble Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Trimble%20Inc.%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Westminster, Colorado (TRMB)"
+    },
+    {
+      "name": "Truist Financial",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Truist%20Financial%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: Charlotte, North Carolina (TFC)"
+    },
+    {
+      "name": "Twilio",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Twilio%20careers",
+      "email": null,
+      "notes": "Systems Software • HQ: San Francisco, California (TWLO)"
+    },
+    {
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Tyler%20Technologies%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Plano, Texas (TYL)"
+    },
+    {
+      "name": "Tyson Foods",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Tyson%20Foods%20careers",
+      "email": null,
+      "notes": "Packaged Foods & Meats • HQ: Springdale, Arkansas (TSN)"
+    },
+    {
+      "name": "U.S. Bancorp",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=U.S.%20Bancorp%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: Minneapolis, Minnesota (USB)"
+    },
+    {
+      "name": "Uber",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Uber%20careers",
+      "email": null,
+      "notes": "Passenger Ground Transportation • HQ: San Francisco, California (UBER)"
+    },
+    {
+      "name": "UDR, Inc.",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=UDR%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Multi-Family Residential REITs • HQ: Highlands Ranch, Colorado (UDR)"
+    },
+    {
+      "name": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ulta%20Beauty%20careers",
+      "email": null,
+      "notes": "Other Specialty Retail • HQ: Bolingbrook, Illinois (ULTA)"
+    },
+    {
+      "name": "Union Pacific Corporation",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Union%20Pacific%20Corporation%20careers",
+      "email": null,
+      "notes": "Rail Transportation • HQ: Omaha, Nebraska (UNP)"
+    },
+    {
+      "name": "United Airlines Holdings",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=United%20Airlines%20Holdings%20careers",
+      "email": null,
+      "notes": "Passenger Airlines • HQ: Chicago, Illinois (UAL)"
+    },
+    {
+      "name": "United Parcel Service",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=United%20Parcel%20Service%20careers",
+      "email": null,
+      "notes": "Air Freight & Logistics • HQ: Sandy Springs, Georgia (UPS)"
+    },
+    {
+      "name": "United Rentals",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=United%20Rentals%20careers",
+      "email": null,
+      "notes": "Trading Companies & Distributors • HQ: Stamford, Connecticut (URI)"
+    },
+    {
+      "name": "UnitedHealth Group",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=UnitedHealth%20Group%20careers",
+      "email": null,
+      "notes": "Managed Health Care • HQ: Eden Prairie, Minnesota (UNH)"
+    },
+    {
+      "name": "Universal Health Services",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Universal%20Health%20Services%20careers",
+      "email": null,
+      "notes": "Health Care Facilities • HQ: King of Prussia, Pennsylvania (UHS)"
+    },
+    {
+      "name": "Valero Energy",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Valero%20Energy%20careers",
+      "email": null,
+      "notes": "Oil & Gas Refining & Marketing • HQ: San Antonio, Texas (VLO)"
+    },
+    {
+      "name": "Veeva Systems",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Veeva%20Systems%20careers",
+      "email": null,
+      "notes": "Health Care Technology • HQ: Pleasanton, California (VEEV)"
+    },
+    {
+      "name": "Ventas",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Ventas%20careers",
+      "email": null,
+      "notes": "Health Care REITs • HQ: Chicago, Illinois (VTR)"
+    },
+    {
+      "name": "Veralto",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Veralto%20careers",
+      "email": null,
+      "notes": "Environmental & Facilities Services • HQ: Waltham, Massachusetts (VLTO)"
+    },
+    {
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Verisign%20careers",
+      "email": null,
+      "notes": "Internet Services & Infrastructure • HQ: Reston, Virginia (VRSN)"
+    },
+    {
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Verisk%20Analytics%20careers",
+      "email": null,
+      "notes": "Research & Consulting Services • HQ: Jersey City, New Jersey (VRSK)"
+    },
+    {
+      "name": "Verizon",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Verizon%20careers",
+      "email": null,
+      "notes": "Integrated Telecommunication Services • HQ: New York City, New York (VZ)"
+    },
+    {
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vertex%20Pharmaceuticals%20careers",
+      "email": null,
+      "notes": "Biotechnology • HQ: Boston, Massachusetts (VRTX)"
+    },
+    {
+      "name": "Vertiv",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vertiv%20careers",
+      "email": null,
+      "notes": "Electrical Components & Equipment • HQ: Westerville, Ohio (VRT)"
+    },
+    {
+      "name": "Viatris",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Viatris%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: Pittsburgh, Pennsylvania (VTRS)"
+    },
+    {
+      "name": "Vici Properties",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vici%20Properties%20careers",
+      "email": null,
+      "notes": "Hotel & Resort REITs • HQ: New York City, New York (VICI)"
+    },
+    {
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Visa%20Inc.%20careers",
+      "email": null,
+      "notes": "Transaction & Payment Processing Services • HQ: San Francisco, California (V)"
+    },
+    {
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vistra%20Corp.%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Irving, Texas (VST)"
+    },
+    {
+      "name": "Vivmark Residential",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vivmark%20Residential%20careers",
+      "email": null,
+      "notes": "Multi-Family Residential REITs • HQ: Chicago, Illinois (VMRK)"
+    },
+    {
+      "name": "Vulcan Materials Company",
+      "sector": "Materials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vulcan%20Materials%20Company%20careers",
+      "email": null,
+      "notes": "Construction Materials • HQ: Birmingham, Alabama (VMC)"
+    },
+    {
+      "name": "Vylor",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Vylor%20careers",
+      "email": null,
+      "notes": "Agricultural Products & Services • HQ: Johnston, Iowa (VYLR)"
+    },
+    {
+      "name": "W. R. Berkley Corporation",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=W.%20R.%20Berkley%20Corporation%20careers",
+      "email": null,
+      "notes": "Property & Casualty Insurance • HQ: Greenwich, Connecticut (WRB)"
+    },
+    {
+      "name": "W. W. Grainger",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=W.%20W.%20Grainger%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: Lake Forest, Illinois (GWW)"
+    },
+    {
+      "name": "Wabtec",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Wabtec%20careers",
+      "email": null,
+      "notes": "Construction Machinery & Heavy Transportation Equipment • HQ: Pittsburgh, Pennsylvania (WAB)"
+    },
+    {
+      "name": "Walmart",
+      "sector": "Consumer Staples",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Walmart%20careers",
+      "email": null,
+      "notes": "Consumer Staples Merchandise Retail • HQ: Bentonville, Arkansas (WMT)"
+    },
+    {
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Walt%20Disney%20Company%20(The)%20careers",
+      "email": null,
+      "notes": "Movies & Entertainment • HQ: Burbank, California (DIS)"
+    },
+    {
+      "name": "Waste Management",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Waste%20Management%20careers",
+      "email": null,
+      "notes": "Environmental & Facilities Services • HQ: Houston, Texas (WM)"
+    },
+    {
+      "name": "Waters Corporation",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Waters%20Corporation%20careers",
+      "email": null,
+      "notes": "Life Sciences Tools & Services • HQ: Milford, Massachusetts (WAT)"
+    },
+    {
+      "name": "WEC Energy Group",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=WEC%20Energy%20Group%20careers",
+      "email": null,
+      "notes": "Electric Utilities • HQ: Milwaukee, Wisconsin (WEC)"
+    },
+    {
+      "name": "Wells Fargo",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Wells%20Fargo%20careers",
+      "email": null,
+      "notes": "Diversified Banks • HQ: San Francisco, California (WFC)"
+    },
+    {
+      "name": "Welltower",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Welltower%20careers",
+      "email": null,
+      "notes": "Health Care REITs • HQ: Toledo, Ohio (WELL)"
+    },
+    {
+      "name": "West Pharmaceutical Services",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=West%20Pharmaceutical%20Services%20careers",
+      "email": null,
+      "notes": "Health Care Supplies • HQ: Exton, Pennsylvania (WST)"
+    },
+    {
+      "name": "Western Digital",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Western%20Digital%20careers",
+      "email": null,
+      "notes": "Technology Hardware, Storage & Peripherals • HQ: San Jose, California (WDC)"
+    },
+    {
+      "name": "Weyerhaeuser",
+      "sector": "Real Estate",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Weyerhaeuser%20careers",
+      "email": null,
+      "notes": "Timber REITs • HQ: Seattle, Washington (WY)"
+    },
+    {
+      "name": "Williams-Sonoma, Inc.",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Williams-Sonoma%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Homefurnishing Retail • HQ: San Francisco, California (WSM)"
+    },
+    {
+      "name": "Williams Companies",
+      "sector": "Energy",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Williams%20Companies%20careers",
+      "email": null,
+      "notes": "Oil & Gas Storage & Transportation • HQ: Tulsa, Oklahoma (WMB)"
+    },
+    {
+      "name": "Willis Towers Watson",
+      "sector": "Financials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Willis%20Towers%20Watson%20careers",
+      "email": null,
+      "notes": "Insurance Brokers • HQ: London, United Kingdom (WTW)"
+    },
+    {
+      "name": "Workday, Inc.",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Workday%2C%20Inc.%20careers",
+      "email": null,
+      "notes": "Application Software • HQ: Pleasanton, California (WDAY)"
+    },
+    {
+      "name": "Wynn Resorts",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Wynn%20Resorts%20careers",
+      "email": null,
+      "notes": "Casinos & Gaming • HQ: Paradise, Nevada (WYNN)"
+    },
+    {
+      "name": "Xcel Energy",
+      "sector": "Utilities",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Xcel%20Energy%20careers",
+      "email": null,
+      "notes": "Multi-Utilities • HQ: Minneapolis, Minnesota (XEL)"
+    },
+    {
+      "name": "Xylem Inc.",
+      "sector": "Industrials",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Xylem%20Inc.%20careers",
+      "email": null,
+      "notes": "Industrial Machinery & Supplies & Components • HQ: White Plains, New York (XYL)"
+    },
+    {
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Yum!%20Brands%20careers",
+      "email": null,
+      "notes": "Restaurants • HQ: Louisville, Kentucky (YUM)"
+    },
+    {
+      "name": "Zebra Technologies",
+      "sector": "Information Technology",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Zebra%20Technologies%20careers",
+      "email": null,
+      "notes": "Electronic Equipment & Instruments • HQ: Lincolnshire, Illinois (ZBRA)"
+    },
+    {
+      "name": "Zimmer Biomet",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Zimmer%20Biomet%20careers",
+      "email": null,
+      "notes": "Health Care Equipment • HQ: Warsaw, Indiana (ZBH)"
+    },
+    {
+      "name": "Zoetis",
+      "sector": "Health Care",
+      "region": "Global",
+      "method": "Portal",
+      "portalUrl": "https://www.google.com/search?q=Zoetis%20careers",
+      "email": null,
+      "notes": "Pharmaceuticals • HQ: Parsippany, New Jersey (ZTS)"
     }
   ],
   "portalListings": [
