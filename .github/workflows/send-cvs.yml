@@ -46,6 +46,14 @@ jobs:
             node scripts/send-cv.mjs --send
           fi
 
+      - name: Check Gmail for bounced emails
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_PASS }}
+          GMAIL_USER_2: ${{ secrets.GMAIL_USER_2 }}
+          GMAIL_APP_PASSWORD_2: ${{ secrets.GMAIL_PASS_2 }}
+        run: node scripts/check-bounces.mjs
+
       - name: Commit sent and failed email logs
         run: |
           git config user.name "github-actions[bot]"
