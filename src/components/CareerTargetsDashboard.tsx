@@ -14,6 +14,7 @@ import {
 import careerData from "@/data/career-targets.json";
 import rawJobEmails from "../../scripts/job-emails.json";
 import rawFailedEmails from "../../scripts/cv-failed-log.json";
+import rawSentEmails from "../../scripts/cv-sent-log.json";
 
 interface FailedEmailEntry {
   email: string;
@@ -53,9 +54,14 @@ export default function CareerTargetsDashboard() {
   );
 
   const failedEmails = (rawFailedEmails as FailedEmailEntry[]) || [];
+  const sentEmails = ((rawSentEmails as Array<{ email: string; company?: string; timestamp?: string } | string>) || []).map((e) =>
+    typeof e === "string" ? { email: e } : e
+  );
+  const sentSet = new Set(sentEmails.map((e) => e.email.toLowerCase()));
 
-  const [tab, setTab] = useState<"companies" | "portals" | "emails" | "failed">("companies");
+  const [tab, setTab] = useState<"companies" | "portals" | "emails" | "sent" | "failed">("companies");
   const [cvEmails, setCvEmails] = useState<CvEmailEntry[]>(initialEmails);
+  const unsentCvEmails = cvEmails.filter((e) => !sentSet.has(e.email.toLowerCase()));
   const [newEmail, setNewEmail] = useState("");
   const [newCompany, setNewCompany] = useState("");
   const [search, setSearch] = useState("");
@@ -97,7 +103,7 @@ export default function CareerTargetsDashboard() {
   const filteredEmails = useMemo(() => {
     if (!search.trim()) return cvEmails;
     const q = search.toLowerCase();
-    return cvEmails.filter(
+    return unsentCvEmails.filter(
       (e) =>
         e.email.toLowerCase().includes(q) ||
         (e.company && e.company.toLowerCase().includes(q))
@@ -191,7 +197,18 @@ export default function CareerTargetsDashboard() {
                 : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
             }`}
           >
-            CV Emails ({cvEmails.length})
+            CV Emails ({unsentCvEmails.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab("sent")}
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors ${
+              tab === "sent"
+                ? "bg-teal-600 text-white"
+                : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+            }`}
+          >
+            Emails Sent ({sentEmails.length})
           </button>
           <button
             type="button"
@@ -248,6 +265,51 @@ export default function CareerTargetsDashboard() {
             className="px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-700 text-white transition-colors"
           >
             Send CV Emails
+          </button>
+          <button
+            type="button"
+            onClick={async () => {
+              const pat =
+                typeof window !== "undefined"
+                  ? window.localStorage.getItem("abc_gh_pat") ||
+                    window.prompt(
+                      "Enter your GitHub PAT (with workflow scope) to trigger Repeat Send, or Cancel to open GitHub Actions:"
+                    )
+                  : null;
+              if (!pat) {
+                window.open(
+                  "https://github.com/takundak101-source/abc-opportunities/actions",
+                  "_blank",
+                  "noopener,noreferrer"
+                );
+                return;
+              }
+              window.localStorage.setItem("abc_gh_pat", pat.trim());
+              try {
+                const res = await fetch(
+                  "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/send-cvs.yml/dispatches",
+                  {
+                    method: "POST",
+                    headers: {
+                      Authorization: `Bearer ${pat.trim()}`,
+                      Accept: "application/vnd.github+json",
+                    },
+                    body: JSON.stringify({ ref: "main", inputs: { repeat: "true" } }),
+                  }
+                );
+                if (res.ok) {
+                  alert("Repeat Send workflow triggered on GitHub Actions!");
+                } else {
+                  const err = await res.text();
+                  alert(`GitHub API error (${res.status}): ${err}`);
+                }
+              } catch (e) {
+                alert(`Failed to trigger workflow: ${String(e)}`);
+              }
+            }}
+            className="px-4 py-2 rounded-xl text-sm font-bold bg-purple-600 hover:bg-purple-700 text-white transition-colors"
+          >
+            Repeat Send
           </button>
           <button
             type="button"
@@ -533,6 +595,27 @@ export default function CareerTargetsDashboard() {
               </div>
             ))}
           </div>
+        </div>
+      )}
+
+      {tab === "sent" && (
+        <div className="bg-white dark:bg-[#0C1E26] rounded-2xl border border-[#E2E8F0] dark:border-slate-700 p-4">
+          {sentEmails.length === 0 ? (
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              No emails sent yet. Sent emails will appear here as a list and will not be sent again unless you click Repeat Send.
+            </p>
+          ) : (
+            <ul className="divide-y divide-[#E2E8F0] dark:divide-slate-800 text-sm">
+              {sentEmails.map((item, idx) => (
+                <li key={`${item.email}-${idx}`} className="py-2 flex items-center justify-between gap-4">
+                  <span className="font-mono text-slate-800 dark:text-slate-100">{item.email}</span>
+                  <span className="text-xs text-slate-500 dark:text-slate-400">
+                    {item.company || ""}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       )}
 

@@ -2,6 +2,15 @@ name: Send CV Emails
 
 on:
   workflow_dispatch:
+    inputs:
+      repeat:
+        description: "Re-send to already-sent emails"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
 
 jobs:
   send-cvs:
@@ -29,7 +38,12 @@ jobs:
           GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
           GMAIL_USER_2: ${{ secrets.GMAIL_USER_2 }}
           GMAIL_PASS_2: ${{ secrets.GMAIL_PASS_2 }}
-        run: node scripts/send-cvs.mjs
+        run: |
+          if [ "${{ inputs.repeat }}" = "true" ]; then
+            node scripts/send-cvs.mjs --repeat
+          else
+            node scripts/send-cvs.mjs
+          fi
 
       - name: Commit sent and failed email logs
         run: |
