@@ -142,6 +142,10 @@ export default function AdminDashboard() {
   const [showShareModal, setShowShareModal] = useState(false);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
+  // Quick add email to CV list
+  const [cvEmailInput, setCvEmailInput] = useState("");
+  const [cvCompanyInput, setCvCompanyInput] = useState("");
+
   // GitHub config
   const [owner, setOwner] = useState("takundak101-source");
   const [repo, setRepo] = useState("abc-opportunities");
@@ -452,6 +456,94 @@ export default function AdminDashboard() {
     a.download = "posts.json";
     a.click();
     URL.revokeObjectURL(url);
+  }
+
+  async function addEmailToCvList(e: React.FormEvent) {
+    e.preventDefault();
+    const cleanEmail = cvEmailInput.trim();
+    const cleanCompany = cvCompanyInput.trim();
+    if (!cleanEmail) return;
+    if (!token.trim()) {
+      setShowSettings(true);
+      setStatus({
+        type: "error",
+        message: "Connect your GitHub token first to save emails to your CV list.",
+      });
+      return;
+    }
+
+    setBusy(true);
+    setStatus(null);
+    try {
+      const apiPath = `https://api.github.com/repos/${owner.trim()}/${repo.trim()}/contents/scripts/job-emails.json`;
+      const getRes = await fetch(
+        `${apiPath}?ref=${encodeURIComponent(branch.trim())}`,
+        {
+          headers: {
+            Authorization: `Bearer ${token.trim()}`,
+            Accept: "application/vnd.github+json",
+          },
+          cache: "no-store",
+        }
+      );
+
+      let existingList: Array<{ email: string; company?: string } | string> = [];
+      let sha: string | undefined;
+      if (getRes.ok) {
+        const data = await getRes.json();
+        sha = data.sha;
+        existingList = JSON.parse(decodeUtf8Base64(data.content).replace(/^\uFEFF/, ""));
+      }
+
+      const alreadyExists = existingList.some((item) => {
+        const addr = typeof item === "string" ? item : item.email;
+        return addr?.toLowerCase() === cleanEmail.toLowerCase();
+      });
+
+      if (alreadyExists) {
+        setStatus({
+          type: "info",
+          message: `${cleanEmail} is already in your CV list.`,
+        });
+        setBusy(false);
+        return;
+      }
+
+      const updated = [{ email: cleanEmail, company: cleanCompany }, ...existingList];
+      const putRes = await fetch(apiPath, {
+        method: "PUT",
+        headers: {
+          Authorization: `Bearer ${token.trim()}`,
+          Accept: "application/vnd.github+json",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          message: `admin: add ${cleanEmail} to CV list`,
+          content: encodeUtf8Base64(JSON.stringify(updated, null, 2)),
+          branch: branch.trim(),
+          ...(sha ? { sha } : {}),
+        }),
+      });
+
+      if (!putRes.ok) {
+        const err = await putRes.json().catch(() => ({}));
+        throw new Error(err.message || `Failed (${putRes.status})`);
+      }
+
+      setCvEmailInput("");
+      setCvCompanyInput("");
+      setStatus({
+        type: "success",
+        message: `Added ${cleanEmail} to scripts/job-emails.json! Total: ${updated.length}.`,
+      });
+    } catch (err) {
+      setStatus({
+        type: "error",
+        message: err instanceof Error ? err.message : "Failed to add email.",
+      });
+    } finally {
+      setBusy(false);
+    }
   }
 
   async function copyText(key: string, text: string) {
