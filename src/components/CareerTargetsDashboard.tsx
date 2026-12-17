@@ -517,7 +517,7 @@ export default function CareerTargetsDashboard() {
             </div>
           ))}
         </div>
-      ) : (
+      ) : tab === "emails" ? (
         <div className="space-y-4">
           <form
             onSubmit={handleAddEmail}
@@ -596,7 +596,7 @@ export default function CareerTargetsDashboard() {
             ))}
           </div>
         </div>
-      )}
+      ) : null}
 
       {tab === "sent" && (
         <div className="bg-white dark:bg-[#0C1E26] rounded-2xl border border-[#E2E8F0] dark:border-slate-700 p-4">
