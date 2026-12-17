@@ -51,12 +51,15 @@ export default function CareerTargetsDashboard() {
   const [search, setSearch] = useState("");
   const [regionFilter, setRegionFilter] = useState("all");
   const [sectorFilter, setSectorFilter] = useState("all");
+  const [methodFilter, setMethodFilter] = useState<"all" | "portal" | "email">("all");
   const [copiedEmail, setCopiedEmail] = useState<string | null>(null);
 
   const filteredCompanies = useMemo(() => {
     return companies.filter((c) => {
       if (regionFilter !== "all" && c.region !== regionFilter) return false;
       if (sectorFilter !== "all" && c.sector !== sectorFilter) return false;
+      if (methodFilter === "email" && !c.email) return false;
+      if (methodFilter === "portal" && c.email) return false;
       if (search.trim()) {
         const q = search.toLowerCase();
         return (
@@ -68,7 +71,7 @@ export default function CareerTargetsDashboard() {
       }
       return true;
     });
-  }, [companies, regionFilter, sectorFilter, search]);
+  }, [companies, regionFilter, sectorFilter, methodFilter, search]);
 
   const filteredPortals = useMemo(() => {
     return portalListings.filter((p) => {
@@ -219,6 +222,17 @@ export default function CareerTargetsDashboard() {
               <option value="Betting & Gaming Tech">Betting &amp; Gaming Tech</option>
               <option value="Telecoms & ISP">Telecoms &amp; ISP</option>
               <option value="Global Tech & Remote">Global Tech &amp; Remote</option>
+            </select>
+            <select
+              value={methodFilter}
+              onChange={(e) =>
+                setMethodFilter(e.target.value as "all" | "portal" | "email")
+              }
+              className="px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100 font-medium"
+            >
+              <option value="all">All Methods (Portals + Emails)</option>
+              <option value="portal">Portal Only</option>
+              <option value="email">Has Email</option>
             </select>
           </>
         )}
