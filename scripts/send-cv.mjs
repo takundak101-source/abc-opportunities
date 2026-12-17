@@ -42,10 +42,10 @@ function loadEnvLocal() {
 
 function buildEmailBody(job, applicantName, applicantPhone) {
   const companyRef = job.company ? ` at ${job.company}` : "";
-  const subject = `Application for Software Engineering / IT & Technical Positions – ${applicantName}`;
+  const subject = `Application for Software Engineering / IT Positions – ${applicantName}`;
   const text = `Dear Sir/Madam,
 
-Please find attached my cover letter, CV and academic transcript for Software Engineering, IT, and related technical positions${companyRef}.
+Please find attached my cover letter, CV and academic transcript for Software Engineering and IT positions${companyRef}.
 
 I am open to an interview at your convenience.
 
