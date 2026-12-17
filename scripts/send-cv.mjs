@@ -63,8 +63,25 @@ async function main() {
   const doSend = args.includes("--send");
   const allRoles = args.includes("--all");
   const itOnly = args.includes("--it-only") || !allRoles;
-  const limitArg = args.find((a) => a.startsWith("--limit="));
-  const dailyLimit = limitArg ? Math.min(Number(limitArg.split("=")[1]) || 450, 450) : 450;
+  const perAcctArg = args.find((a) => a.startsWith("--per-account="));
+  const perAccountLimit = perAcctArg
+    ? Math.min(Number(perAcctArg.split("=")[1]) || 400, 450)
+    : 400;
+
+  // Load up to 10+ Gmail accounts from .env.local (GMAIL_USER / GMAIL_USER_1..N)
+  const accounts = [];
+  if (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD) {
+    accounts.push({
+      user: process.env.GMAIL_USER,
+      pass: process.env.GMAIL_APP_PASSWORD,
+    });
+  }
+  for (let i = 1; i <= 20; i++) {
+    const u = process.env[`GMAIL_USER_${i}`];
+    const p = process.env[`GMAIL_APP_PASSWORD_${i}`];
+    if (u && p) accounts.push({ user: u, pass: p });
+  }
+  const dailyLimit = Math.max(accounts.length, 1) * perAccountLimit;
 
   if (!existsSync(EMAILS_FILE)) {
     console.error("Run `node scripts/extract-emails.mjs` first.");
@@ -110,13 +127,11 @@ async function main() {
     return;
   }
 
-  const gmailUser = process.env.GMAIL_USER;
-  const gmailPass = process.env.GMAIL_APP_PASSWORD;
   const cvPath = process.env.CV_PATH;
 
-  if (!gmailUser || !gmailPass || !cvPath) {
+  if (accounts.length === 0 || !cvPath) {
     console.error(
-      "Missing GMAIL_USER, GMAIL_APP_PASSWORD, or CV_PATH in .env.local"
+      "Missing GMAIL_USER/GMAIL_APP_PASSWORD (or GMAIL_USER_1/GMAIL_APP_PASSWORD_1...) or CV_PATH in .env.local"
     );
     process.exit(1);
   }
@@ -125,29 +140,48 @@ async function main() {
     process.exit(1);
   }
 
-  const transporter = nodemailer.createTransport({
-    service: "gmail",
-    auth: {
-      user: gmailUser,
-      pass: gmailPass,
-    },
-  });
+  console.log(
+    `Using ${accounts.length} Gmail account(s) (max ${perAccountLimit}/account).`
+  );
 
+  const transports = accounts.map((acc) => ({
+    user: acc.user,
+    sentCount: 0,
+    transporter: nodemailer.createTransport({
+      service: "gmail",
+      auth: { user: acc.user, pass: acc.pass },
+    }),
+  }));
+
+  let acctIdx = 0;
   const failedList = [];
 
   for (const job of queue) {
+    while (
+      acctIdx < transports.length &&
+      transports[acctIdx].sentCount >= perAccountLimit
+    ) {
+      acctIdx++;
+    }
+    if (acctIdx >= transports.length) {
+      console.log("Reached daily limit across all configured Gmail accounts.");
+      break;
+    }
+
+    const current = transports[acctIdx];
     const { subject, text } = buildEmailBody(job, applicantName, applicantPhone);
     try {
-      await transporter.sendMail({
-        from: `"${applicantName}" <${gmailUser}>`,
+      await current.transporter.sendMail({
+        from: `"${applicantName}" <${current.user}>`,
         to: job.email,
         subject,
         text,
         attachments: [{ filename: basename(cvPath), path: cvPath }],
       });
+      current.sentCount++;
       sentSet.add(job.email.toLowerCase());
       writeFileSync(SENT_LOG_FILE, JSON.stringify([...sentSet], null, 2));
-      console.log(`  SENT -> ${job.email}`);
+      console.log(`  SENT [${current.user}] -> ${job.email}`);
     } catch (err) {
       const entry = {
         email: job.email,
