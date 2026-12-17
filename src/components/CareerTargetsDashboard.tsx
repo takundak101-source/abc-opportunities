@@ -204,7 +204,7 @@ export default function CareerTargetsDashboard() {
               window.localStorage.setItem("abc_gh_pat", pat.trim());
               try {
                 const res = await fetch(
-                  "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/sync-deploy.yml/dispatches",
+                  "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/send-test-email.yml/dispatches",
                   {
                     method: "POST",
                     headers: {
