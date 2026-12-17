@@ -13,6 +13,14 @@ import {
 } from "lucide-react";
 import careerData from "@/data/career-targets.json";
 import rawJobEmails from "../../scripts/job-emails.json";
+import rawFailedEmails from "../../scripts/cv-failed-log.json";
+
+interface FailedEmailEntry {
+  email: string;
+  company?: string;
+  error?: string;
+  timestamp?: string;
+}
 
 interface CvEmailEntry {
   email: string;
@@ -44,7 +52,9 @@ export default function CareerTargetsDashboard() {
     typeof e === "string" ? { email: e, company: "" } : e
   );
 
-  const [tab, setTab] = useState<"companies" | "portals" | "emails">("companies");
+  const failedEmails = (rawFailedEmails as FailedEmailEntry[]) || [];
+
+  const [tab, setTab] = useState<"companies" | "portals" | "emails" | "failed">("companies");
   const [cvEmails, setCvEmails] = useState<CvEmailEntry[]>(initialEmails);
   const [newEmail, setNewEmail] = useState("");
   const [newCompany, setNewCompany] = useState("");
@@ -182,6 +192,62 @@ export default function CareerTargetsDashboard() {
             }`}
           >
             CV Emails ({cvEmails.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab("failed")}
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors ${
+              tab === "failed"
+                ? "bg-rose-600 text-white"
+                : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+            }`}
+          >
+            Failed / Refused ({failedEmails.length})
+          </button>
+          <button
+            type="button"
+            onClick={async () => {
+              const pat =
+                typeof window !== "undefined"
+                  ? window.localStorage.getItem("abc_gh_pat") ||
+                    window.prompt(
+                      "Enter your GitHub PAT (with workflow scope) to trigger Send CV Emails, or Cancel to open GitHub Actions:"
+                    )
+                  : null;
+              if (!pat) {
+                window.open(
+                  "https://github.com/takundak101-source/abc-opportunities/actions",
+                  "_blank",
+                  "noopener,noreferrer"
+                );
+                return;
+              }
+              window.localStorage.setItem("abc_gh_pat", pat.trim());
+              try {
+                const res = await fetch(
+                  "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/send-cvs.yml/dispatches",
+                  {
+                    method: "POST",
+                    headers: {
+                      Authorization: `Bearer ${pat.trim()}`,
+                      Accept: "application/vnd.github+json",
+                    },
+                    body: JSON.stringify({ ref: "main" }),
+                  }
+                );
+                if (res.ok) {
+                  alert("Send CV Emails workflow triggered on GitHub Actions!");
+                } else {
+                  const err = await res.text();
+                  alert(`GitHub API error (${res.status}): ${err}`);
+                }
+              } catch (e) {
+                alert(`Failed to trigger workflow: ${String(e)}`);
+              }
+            }}
+            className="px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-700 text-white transition-colors"
+          >
+            Send CV Emails
           </button>
           <button
             type="button"
@@ -467,6 +533,53 @@ export default function CareerTargetsDashboard() {
               </div>
             ))}
           </div>
+        </div>
+      )}
+
+      {tab === "failed" && (
+        <div className="space-y-3">
+          {failedEmails.length === 0 ? (
+            <div className="bg-white dark:bg-[#0C1E26] rounded-2xl border border-[#E2E8F0] dark:border-slate-700 p-6 text-sm text-slate-600 dark:text-slate-300">
+              No failed or refused emails logged yet. When a CV send fails, it will appear here with the error details.
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {failedEmails.map((item, idx) => (
+                <div
+                  key={`${item.email}-${idx}`}
+                  className="bg-white dark:bg-[#0C1E26] rounded-xl border border-rose-200 dark:border-rose-900/50 p-4 flex items-start justify-between gap-3"
+                >
+                  <div className="min-w-0">
+                    <p className="font-mono text-sm font-semibold text-rose-700 dark:text-rose-300 truncate">
+                      {item.email}
+                    </p>
+                    {item.company && (
+                      <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5 truncate">
+                        {item.company}
+                      </p>
+                    )}
+                    {item.error && (
+                      <p className="text-xs text-rose-600 dark:text-rose-400 mt-1 break-words">
+                        {item.error}
+                      </p>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => copyEmail(item.email)}
+                    className="p-2 rounded-lg border border-[#E2E8F0] dark:border-slate-700 text-slate-700 dark:text-slate-200 shrink-0"
+                    title="Copy email"
+                  >
+                    {copiedEmail === item.email ? (
+                      <Check className="w-3.5 h-3.5 text-emerald-600" />
+                    ) : (
+                      <Copy className="w-3.5 h-3.5" />
+                    )}
+                  </button>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       )}
     </div>
