@@ -62,13 +62,13 @@ async function scanCompanyForEmails(company) {
 
 async function fetchRemotiveJobs() {
   try {
-    const raw = await fetchText("https://remotive.com/api/remote-jobs?category=software-dev&limit=25", 10000);
+    const raw = await fetchText("https://remotive.com/api/remote-jobs?limit=50", 10000);
     if (!raw) return [];
     const data = JSON.parse(raw);
     return (data.jobs || []).map((j) => ({
       title: `${j.company_name}: ${j.title}`,
       slug: `remotive-${j.id}`,
-      category: "Global Remote Tech",
+      category: j.category || "Global Remote",
       date: (j.publication_date || "").slice(0, 10),
       applyUrl: j.url,
     }));
@@ -83,12 +83,11 @@ async function fetchArbeitnowJobs() {
     if (!raw) return [];
     const data = JSON.parse(raw);
     return (data.data || [])
-      .filter((j) => /\b(software|developer|engineer|full.?stack|backend|frontend|react|node|python|devops)\b/i.test(j.title))
-      .slice(0, 25)
+      .slice(0, 50)
       .map((j) => ({
         title: `${j.company_name}: ${j.title}`,
         slug: `arbeitnow-${j.slug}`,
-        category: j.remote ? "Remote Software" : "Global Tech",
+        category: j.remote ? "Global Remote" : "Global Jobs",
         date: new Date((j.created_at || Date.now() / 1000) * 1000).toISOString().slice(0, 10),
         applyUrl: j.url,
       }));

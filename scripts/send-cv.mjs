@@ -59,10 +59,12 @@ ${applicantName}${applicantPhone ? `\n${applicantPhone}` : ""}`;
 async function main() {
   loadEnvLocal();
 
-  const args = new Set(process.argv.slice(2));
-  const doSend = args.has("--send");
-  const allRoles = args.has("--all");
-  const itOnly = args.has("--it-only") || !allRoles;
+  const args = process.argv.slice(2);
+  const doSend = args.includes("--send");
+  const allRoles = args.includes("--all");
+  const itOnly = args.includes("--it-only") || !allRoles;
+  const limitArg = args.find((a) => a.startsWith("--limit="));
+  const dailyLimit = limitArg ? Math.min(Number(limitArg.split("=")[1]) || 450, 450) : 450;
 
   if (!existsSync(EMAILS_FILE)) {
     console.error("Run `node scripts/extract-emails.mjs` first.");
@@ -76,10 +78,12 @@ async function main() {
       : []
   );
 
-  const queue = allJobs.filter((j) => {
-    if (sentSet.has(j.email.toLowerCase())) return false;
-    return itOnly ? j.isIT : true;
-  });
+  const queue = allJobs
+    .filter((j) => {
+      if (sentSet.has(j.email.toLowerCase())) return false;
+      return itOnly ? j.isIT : true;
+    })
+    .slice(0, dailyLimit);
 
   console.log(
     `Mode: ${doSend ? "LIVE SEND" : "DRY-RUN PREVIEW"} | Filter: ${
