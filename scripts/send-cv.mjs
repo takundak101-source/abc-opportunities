@@ -42,15 +42,17 @@ function loadEnvLocal() {
 
 function buildEmailBody(job, applicantName, applicantPhone) {
   const companyRef = job.company ? ` at ${job.company}` : "";
-  const subject = `Application: Software Engineer / IT Specialist – ${applicantName}`;
+  const subject = `Application for Software Engineering / IT & Technical Positions – ${applicantName}`;
   const text = `Dear Sir/Madam,
 
-I am writing to express my interest in software engineering, IT, and related technical opportunities${companyRef}.
+Please find attached my cover letter, CV and academic transcript for Software Engineering, IT, and related technical positions${companyRef}.
 
-Please find my Curriculum Vitae attached for your consideration.
+I am open to an interview at your convenience.
 
-Kind regards,
-${applicantName}${applicantPhone ? `\n${applicantPhone}` : ""}`;
+Yours faithfully,
+${applicantName}
+${applicantPhone || "+263 775 444 280"}
+takundakondongwe866@gmail.com`;
 
   return { subject, text };
 }
@@ -141,18 +143,24 @@ async function main() {
     return;
   }
 
-  const cvPath = process.env.CV_PATH;
+  const cvPaths = (process.env.CV_PATH || "")
+    .split(",")
+    .map((p) => p.trim())
+    .filter(Boolean);
 
-  if (accounts.length === 0 || !cvPath) {
+  if (accounts.length === 0 || cvPaths.length === 0) {
     console.error(
       "Missing GMAIL_USER/GMAIL_APP_PASSWORD (or GMAIL_USER_1/GMAIL_APP_PASSWORD_1...) or CV_PATH in .env.local"
     );
     process.exit(1);
   }
-  if (!existsSync(cvPath)) {
-    console.error(`CV file not found at: ${cvPath}`);
-    process.exit(1);
+  for (const p of cvPaths) {
+    if (!existsSync(p)) {
+      console.error(`Attachment file not found at: ${p}`);
+      process.exit(1);
+    }
   }
+  const attachments = cvPaths.map((p) => ({ filename: basename(p), path: p }));
 
   console.log(
     `Using ${accounts.length} Gmail account(s) (max ${perAccountLimit}/account).`
@@ -190,7 +198,7 @@ async function main() {
         to: job.email,
         subject,
         text,
-        attachments: [{ filename: basename(cvPath), path: cvPath }],
+        attachments,
       });
       current.sentCount++;
       if (!testEmail) {
