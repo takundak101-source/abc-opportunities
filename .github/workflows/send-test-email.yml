@@ -27,4 +27,4 @@ jobs:
           GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
           GMAIL_USER_2: ${{ secrets.GMAIL_USER_2 }}
           GMAIL_PASS_2: ${{ secrets.GMAIL_PASS_2 }}
-        run: node scripts/send-cvs.mjs --test
+        run: node scripts/send-cv.mjs --test
