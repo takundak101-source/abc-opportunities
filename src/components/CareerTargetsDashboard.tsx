@@ -183,6 +183,51 @@ export default function CareerTargetsDashboard() {
           >
             CV Emails ({cvEmails.length})
           </button>
+          <button
+            type="button"
+            onClick={async () => {
+              const pat =
+                typeof window !== "undefined"
+                  ? window.localStorage.getItem("abc_gh_pat") ||
+                    window.prompt(
+                      "Enter your GitHub PAT (with workflow scope) to trigger a Test Email, or Cancel to open GitHub Actions:"
+                    )
+                  : null;
+              if (!pat) {
+                window.open(
+                  "https://github.com/takundak101-source/abc-opportunities/actions",
+                  "_blank",
+                  "noopener,noreferrer"
+                );
+                return;
+              }
+              window.localStorage.setItem("abc_gh_pat", pat.trim());
+              try {
+                const res = await fetch(
+                  "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/sync-deploy.yml/dispatches",
+                  {
+                    method: "POST",
+                    headers: {
+                      Authorization: `Bearer ${pat.trim()}`,
+                      Accept: "application/vnd.github+json",
+                    },
+                    body: JSON.stringify({ ref: "main" }),
+                  }
+                );
+                if (res.ok) {
+                  alert("Test email workflow triggered on GitHub Actions!");
+                } else {
+                  const err = await res.text();
+                  alert(`GitHub API error (${res.status}): ${err}`);
+                }
+              } catch (e) {
+                alert(`Failed to trigger workflow: ${String(e)}`);
+              }
+            }}
+            className="px-4 py-2 rounded-xl text-sm font-bold bg-amber-500 hover:bg-amber-600 text-white transition-colors"
+          >
+            Send Test Email
+          </button>
         </div>
       </div>
 
