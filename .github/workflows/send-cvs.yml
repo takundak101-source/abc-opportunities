@@ -35,14 +35,14 @@ jobs:
       - name: Send CV emails
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_PASS }}
           GMAIL_USER_2: ${{ secrets.GMAIL_USER_2 }}
-          GMAIL_PASS_2: ${{ secrets.GMAIL_PASS_2 }}
+          GMAIL_APP_PASSWORD_2: ${{ secrets.GMAIL_PASS_2 }}
         run: |
           if [ "${{ inputs.repeat }}" = "true" ]; then
-            node scripts/send-cv.mjs --repeat
+            node scripts/send-cv.mjs --send --repeat
           else
-            node scripts/send-cv.mjs
+            node scripts/send-cv.mjs --send
           fi
 
       - name: Commit sent and failed email logs

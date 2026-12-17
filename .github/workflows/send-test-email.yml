@@ -24,7 +24,7 @@ jobs:
       - name: Send test CV email
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_PASS }}
           GMAIL_USER_2: ${{ secrets.GMAIL_USER_2 }}
-          GMAIL_PASS_2: ${{ secrets.GMAIL_PASS_2 }}
-        run: node scripts/send-cv.mjs --test
+          GMAIL_APP_PASSWORD_2: ${{ secrets.GMAIL_PASS_2 }}
+        run: node scripts/send-cv.mjs --test=takundakondongwe866@gmail.com
