@@ -38,6 +38,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_PASS }}
           GMAIL_USER_2: ${{ secrets.GMAIL_USER_2 }}
           GMAIL_APP_PASSWORD_2: ${{ secrets.GMAIL_PASS_2 }}
+          CV_PATH: ./cv.pdf
         run: |
           if [ "${{ inputs.repeat }}" = "true" ]; then
             node scripts/send-cv.mjs --send --repeat
