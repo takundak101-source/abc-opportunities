@@ -58,6 +58,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add scripts/cv-sent-log.json scripts/cv-failed-log.json
+          git add scripts/cv-sent-log.json scripts/cv-failed-log.json scripts/job-emails.json
           git diff --staged --quiet || git commit -m "chore: update cv sent and failed email logs"
           git push
