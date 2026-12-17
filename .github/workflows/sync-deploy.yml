@@ -29,6 +29,8 @@ on:
 jobs:
   sync-and-deploy:
     runs-on: ubuntu-latest
+    env:
+      CHANGED: "false"
     permissions:
       contents: write  # needed to commit posts.json back to repo
 

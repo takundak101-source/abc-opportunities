@@ -41,14 +41,13 @@ function loadEnvLocal() {
 }
 
 function buildEmailBody(job, applicantName, applicantPhone) {
+  const companyRef = job.company ? ` at ${job.company}` : "";
   const subject = `Application: Software Engineer / IT Specialist – ${applicantName}`;
   const text = `Dear Hiring Team,
 
-I am writing to express my interest in software engineering, IT, and related technical opportunities within your organisation (referencing: ${job.title}).
+I am writing to express my interest in software engineering, IT, and related technical opportunities${companyRef}.
 
-I am a Software Engineer with hands-on experience building, deploying, and maintaining full-stack web applications, REST APIs, cloud-hosted platforms, and automated systems. Please find my Curriculum Vitae attached for your consideration.
-
-I would welcome the opportunity to discuss how my technical skills can add value to your team.
+Please find my Curriculum Vitae attached for your consideration.
 
 Kind regards,
 ${applicantName}${applicantPhone ? `\n${applicantPhone}` : ""}`;
@@ -62,6 +61,9 @@ async function main() {
   const args = process.argv.slice(2);
   const doSend = args.includes("--send");
   const allRoles = args.includes("--all");
+  const repeatSent = args.includes("--repeat");
+  const testArg = args.find((a) => a.startsWith("--test="));
+  const testEmail = testArg ? testArg.split("=")[1]?.trim() : "";
   const itOnly = args.includes("--it-only") || !allRoles;
   const perAcctArg = args.find((a) => a.startsWith("--per-account="));
   const perAccountLimit = perAcctArg
@@ -88,24 +90,36 @@ async function main() {
     process.exit(1);
   }
 
-  const allJobs = JSON.parse(readFileSync(EMAILS_FILE, "utf8"));
+  const rawJobs = JSON.parse(readFileSync(EMAILS_FILE, "utf8"));
+  const allJobs = rawJobs
+    .map((j) =>
+      typeof j === "string"
+        ? { email: j.trim(), company: "" }
+        : { email: (j.email || "").trim(), company: j.company || j.title || "" }
+    )
+    .filter((j) => j.email);
+
   const sentSet = new Set(
     existsSync(SENT_LOG_FILE)
       ? JSON.parse(readFileSync(SENT_LOG_FILE, "utf8"))
       : []
   );
 
-  const queue = allJobs
-    .filter((j) => {
-      if (sentSet.has(j.email.toLowerCase())) return false;
-      return itOnly ? j.isIT : true;
-    })
-    .slice(0, dailyLimit);
+  const queue = testEmail
+    ? [
+        {
+          email: testEmail,
+          company: "Test Company",
+        },
+      ]
+    : allJobs
+        .filter((j) => repeatSent || !sentSet.has(j.email.toLowerCase()))
+        .slice(0, dailyLimit);
 
   console.log(
-    `Mode: ${doSend ? "LIVE SEND" : "DRY-RUN PREVIEW"} | Filter: ${
-      itOnly ? "IT-related only" : "All emails"
-    } | Pending: ${queue.length}`
+    `Mode: ${testEmail ? "TEST EMAIL" : doSend ? "LIVE SEND" : "DRY-RUN PREVIEW"} | Filter: ${
+      testEmail ? testEmail : itOnly ? "IT-related only" : "All emails"
+    }${repeatSent ? " (REPEAT)" : ""} | Pending: ${queue.length}`
   );
 
   if (queue.length === 0) {
@@ -114,12 +128,12 @@ async function main() {
   }
 
   const applicantName = process.env.APPLICANT_NAME || "Takunda Kondongwe";
-  const applicantPhone = process.env.APPLICANT_PHONE || "";
+  const applicantPhone = process.env.APPLICANT_PHONE || "+263775444280";
 
-  if (!doSend) {
+  if (!doSend && !testEmail) {
     console.log("\nPreviewing first 10 recipients:");
     for (const job of queue.slice(0, 10)) {
-      console.log(`  -> ${job.email}  (${job.title.slice(0, 65)})`);
+      console.log(`  -> ${job.email}${job.company ? ` (${job.company})` : ""}`);
     }
     console.log(
       "\nTo actually send, add GMAIL_USER, GMAIL_APP_PASSWORD, and CV_PATH to .env.local and run with --send"
@@ -179,25 +193,25 @@ async function main() {
         attachments: [{ filename: basename(cvPath), path: cvPath }],
       });
       current.sentCount++;
-      sentSet.add(job.email.toLowerCase());
-      writeFileSync(SENT_LOG_FILE, JSON.stringify([...sentSet], null, 2));
+      if (!testEmail) {
+        sentSet.add(job.email.toLowerCase());
+        writeFileSync(SENT_LOG_FILE, JSON.stringify([...sentSet], null, 2));
+      }
       console.log(`  SENT [${current.user}] -> ${job.email}`);
     } catch (err) {
       const entry = {
         email: job.email,
-        title: job.title,
-        slug: job.slug,
-        postUrl: `https://abcopportunities.com/blog/${job.slug}`,
+        company: job.company || "",
         error: err.message,
         failedAt: new Date().toISOString(),
       };
       failedList.push(entry);
       writeFileSync(FAILED_LOG_FILE, JSON.stringify(failedList, null, 2));
       const csvRows = [
-        "email,title,postUrl,error,failedAt",
+        "email,company,error,failedAt",
         ...failedList.map(
           (f) =>
-            `"${f.email}","${f.title.replace(/"/g, '""')}","${f.postUrl}","${f.error.replace(/"/g, '""')}","${f.failedAt}"`
+            `"${f.email}","${f.company.replace(/"/g, '""')}","${f.error.replace(/"/g, '""')}","${f.failedAt}"`
         ),
       ];
       writeFileSync(FAILED_CSV_FILE, csvRows.join("\n"), "utf8");
