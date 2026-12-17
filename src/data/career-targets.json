@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:03:16.293Z",
+  "generatedAt": "2026-12-17T00:14:24.449Z",
   "companies": [
     {
       "name": "CBZ Holdings",
@@ -160,7 +160,7 @@
       "region": "Global Remote",
       "method": "Portal",
       "portalUrl": "https://www.bet365careers.com/",
-      "email": null,
+      "email": "jobs@bet365.com",
       "notes": "Distributed Systems, Go, C#, JS"
     },
     {
@@ -178,7 +178,7 @@
       "region": "Africa",
       "method": "Portal",
       "portalUrl": "https://liquid.tech/careers/",
-      "email": null,
+      "email": "careers@liquidtech.co.tz",
       "notes": "Cloud, Cyber, Fiber & Software"
     },
     {
@@ -232,7 +232,7 @@
       "region": "Global Remote",
       "method": "Portal",
       "portalUrl": "https://weworkremotely.com/categories/remote-programming-jobs",
-      "email": null,
+      "email": "careers@itsasap.com",
       "notes": "Programming & DevOps Remote Jobs"
     },
     {
@@ -273,6 +273,265 @@
     }
   ],
   "portalListings": [
+    {
+      "title": "Mitre Media: Tech Lead Full-Stack Rails Engineer",
+      "slug": "remotive-2069746",
+      "category": "Global Remote Tech",
+      "date": "2026-12-14",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+    },
+    {
+      "title": "Coalition Technologies : Remote Office Assistant",
+      "slug": "remotive-1680495",
+      "category": "Global Remote Tech",
+      "date": "2026-12-11",
+      "applyUrl": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
+    },
+    {
+      "title": "ShyftOff: Customer Service Representative",
+      "slug": "remotive-2091171",
+      "category": "Global Remote Tech",
+      "date": "2026-12-11",
+      "applyUrl": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
+    },
+    {
+      "title": "Credit Wellness, LLC: Inside Sales Contractor",
+      "slug": "remotive-2086540",
+      "category": "Global Remote Tech",
+      "date": "2026-12-08",
+      "applyUrl": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
+    },
+    {
+      "title": "Unio Digital: Tier III Service Desk Engineer",
+      "slug": "remotive-2091045",
+      "category": "Global Remote Tech",
+      "date": "2026-12-07",
+      "applyUrl": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
+    },
+    {
+      "title": "VXI Global Solutions: US Remote Patient Care Advocate (Customer Service)",
+      "slug": "remotive-2091168",
+      "category": "Global Remote Tech",
+      "date": "2026-12-05",
+      "applyUrl": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168"
+    },
+    {
+      "title": "IAPWE: Freelance Writer",
+      "slug": "remotive-1185979",
+      "category": "Global Remote Tech",
+      "date": "2026-12-04",
+      "applyUrl": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979"
+    },
+    {
+      "title": "Coalition Technologies : Freelance Copywriter",
+      "slug": "remotive-1749306",
+      "category": "Global Remote Tech",
+      "date": "2026-12-02",
+      "applyUrl": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
+    },
+    {
+      "title": "Fluence International, Inc.: Full-Stack Developer",
+      "slug": "remotive-2091165",
+      "category": "Global Remote Tech",
+      "date": "2026-11-29",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+    },
+    {
+      "title": "Creative Force : Produktspezialist:in (German-speaking)",
+      "slug": "remotive-2091212",
+      "category": "Global Remote Tech",
+      "date": "2026-11-25",
+      "applyUrl": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212"
+    },
+    {
+      "title": "Steward Web Development: WordPress Theme & Plugin Developer",
+      "slug": "remotive-2091179",
+      "category": "Global Remote Tech",
+      "date": "2026-11-24",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
+    },
+    {
+      "title": "TELUS Digital: Content Reviewer - United States",
+      "slug": "remotive-2091177",
+      "category": "Global Remote Tech",
+      "date": "2026-11-19",
+      "applyUrl": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177"
+    },
+    {
+      "title": "Arsipa GmbH: Senior Data Engineer (w/m/d) - Berlin",
+      "slug": "arbeitnow-remote-senior-data-engineer-berlin-449540",
+      "category": "Remote Software",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540"
+    },
+    {
+      "title": "CesiumAstro: Senior Mechanical Engineer",
+      "slug": "arbeitnow-senior-mechanical-engineer-munich-germany-130505",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505"
+    },
+    {
+      "title": "Agile Defense: Data Engineer - Stuttgart",
+      "slug": "arbeitnow-data-engineer-stuttgart-stuttgart-germany-39430",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430"
+    },
+    {
+      "title": "Artefactlinkedin: Senior Applied AI Engineer (m/w/d)",
+      "slug": "arbeitnow-senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438"
+    },
+    {
+      "title": "Artefactlinkedin: Junior Applied AI Engineer (m/w/d)",
+      "slug": "arbeitnow-junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-29645",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-29645"
+    },
+    {
+      "title": "Artefact: Senior Applied AI Engineer (m/w/d)",
+      "slug": "arbeitnow-senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/artefact/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360"
+    },
+    {
+      "title": "Artefact: Junior Applied AI Engineer (m/w/d)",
+      "slug": "arbeitnow-junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-467438",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/artefact/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-467438"
+    },
+    {
+      "title": "databricks: Staff Forward Deployed Engineer",
+      "slug": "arbeitnow-staff-forward-deployed-engineer-berlin-munich-361346",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/databricks/staff-forward-deployed-engineer-berlin-munich-361346"
+    },
+    {
+      "title": "Kayak: Data Engineer",
+      "slug": "arbeitnow-data-engineer-berlin-47325",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325"
+    },
+    {
+      "title": "Thorit: Working Student AI Software Engineer, LangChain (all genders)",
+      "slug": "arbeitnow-working-student-ai-software-engineer-langchain-all-genders-boblingen-370191",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/thorit/working-student-ai-software-engineer-langchain-all-genders-boblingen-370191"
+    },
+    {
+      "title": "ABALON Group: Technical Support Engineer / Technical Account Manager – Customer Success (m/w/d)",
+      "slug": "arbeitnow-technical-support-engineer-technical-account-manager-customer-success-munich-480480",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/technical-support-engineer-technical-account-manager-customer-success-munich-480480"
+    },
+    {
+      "title": "ABALON Group: Lead Developer Fullstack (m/w/d)",
+      "slug": "arbeitnow-lead-developer-fullstack-munich-272080",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/lead-developer-fullstack-munich-272080"
+    },
+    {
+      "title": "ABALON Group: IT Systems Engineer (m/w/d)",
+      "slug": "arbeitnow-it-systems-engineer-munich-357316",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/it-systems-engineer-munich-357316"
+    },
+    {
+      "title": "Alphapet Ventures GmbH: DevOps Engineer (m/w/d)",
+      "slug": "arbeitnow-devops-engineer-munich-345668",
+      "category": "Remote Software",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668"
+    },
+    {
+      "title": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation: (ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+      "slug": "arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "category": "Remote Software",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374"
+    },
+    {
+      "title": "Skdse: Working Student – Flight Software Engineering (PX4 / Autopilot) (All Genders)",
+      "slug": "arbeitnow-working-student-flight-software-engineering-px4-autopilot-all-genders-88403",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-flight-software-engineering-px4-autopilot-all-genders-88403"
+    },
+    {
+      "title": "Skdse: Senior Cloud Engineer (All genders)",
+      "slug": "arbeitnow-senior-cloud-engineer-all-genders-munich-bavaria-11908",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/senior-cloud-engineer-all-genders-munich-bavaria-11908"
+    },
+    {
+      "title": "Skdse: Flight Test Engineer (All genders)",
+      "slug": "arbeitnow-flight-test-engineer-all-genders-berlin-343163",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-berlin-343163"
+    },
+    {
+      "title": "Skdse: DevOps Engineer (All genders)",
+      "slug": "arbeitnow-devops-engineer-all-genders-berlin-496169",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/devops-engineer-all-genders-berlin-496169"
+    },
+    {
+      "title": "Skdse: Data Engineer (All Genders)",
+      "slug": "arbeitnow-data-engineer-all-genders-munich-bavaria-433598",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-433598"
+    },
+    {
+      "title": "isaraerospace: Senior Propulsion Design Engineer - Thrust Chamber Assembly",
+      "slug": "arbeitnow-senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143"
+    },
+    {
+      "title": "Enpal: Senior Security Engineer (f/x/d)",
+      "slug": "arbeitnow-senior-security-engineer-berlin-229030",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030"
+    },
+    {
+      "title": "Sidekick Network GmbH & Co. KG: Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+      "slug": "arbeitnow-senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+      "category": "Remote Software",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349"
+    },
+    {
+      "title": "Cross ALM: SAP/ ABAP Developer (w/m/d)",
+      "slug": "arbeitnow-sap-abap-developer-berlin-5726",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cross-alm/sap-abap-developer-berlin-5726"
+    },
+    {
+      "title": "Batch Robotics GmbH: Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
+      "slug": "arbeitnow-forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-467774",
+      "category": "Global Tech",
+      "date": "2026-12-16",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-467774"
+    },
     {
       "title": "Canopy Is Hiring a Director, CanopyStyle (Remote, CAD$145,000 per Year)",
       "slug": "canopy",
