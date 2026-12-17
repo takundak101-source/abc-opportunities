@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:22:40.146Z",
+  "generatedAt": "2026-12-17T00:46:05.433Z",
   "companies": [
     {
       "name": "CBZ Holdings",
@@ -273,6 +273,356 @@
     }
   ],
   "portalListings": [
+    {
+      "title": "Attain Talent: Medicare Investigator II",
+      "slug": "jobicy-169500",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169500-medicare-investigator-ii"
+    },
+    {
+      "title": "Motive: Enterprise Account Executive- Western Canada",
+      "slug": "jobicy-169498",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169498-enterprise-account-executive-western-canada"
+    },
+    {
+      "title": "1Password: Senior Director, Product Security",
+      "slug": "jobicy-169497",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169497-senior-director-product-security"
+    },
+    {
+      "title": "Motive: Enterprise Account Executive- Quebec",
+      "slug": "jobicy-169494",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169494-enterprise-account-executive-quebec"
+    },
+    {
+      "title": "1Password: Senior Self-Serve Campaigns Manager",
+      "slug": "jobicy-169492",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager"
+    },
+    {
+      "title": "Attain Talent: Client Experience Director",
+      "slug": "jobicy-169491",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169491-client-experience-director"
+    },
+    {
+      "title": "Motive: Director, Enterprise and Strategic Implementation",
+      "slug": "jobicy-169489",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation"
+    },
+    {
+      "title": "Adaptive Home Health: Physical Therapist (PT)",
+      "slug": "jobicy-169487",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169487-physical-therapist-pt"
+    },
+    {
+      "title": "1Password: Senior Developer, Device Trust",
+      "slug": "jobicy-169486",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169486-senior-developer-device-trust"
+    },
+    {
+      "title": "Attain Talent: Case Resolution Analyst",
+      "slug": "jobicy-169485",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169485-case-resolution-analyst"
+    },
+    {
+      "title": "Lexroom: Field Account Executive | Italian Market (Verona/Padova)",
+      "slug": "jobicy-169481",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169481-field-account-executive-italian-market-verona-padova"
+    },
+    {
+      "title": "Elevenlabs: Site Reliability Engineer",
+      "slug": "jobicy-169480",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169480-site-reliability-engineer-8"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - Estonia)",
+      "slug": "jobicy-169479",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169479-affiliate-manager-remote-estonia-2"
+    },
+    {
+      "title": "Elevenlabs: Full-Stack Engineer - Poland",
+      "slug": "jobicy-169478",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169478-full-stack-engineer-poland"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - Ukraine)",
+      "slug": "jobicy-169477",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169477-affiliate-manager-remote-ukraine-2"
+    },
+    {
+      "title": "Elevenlabs: Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "slug": "jobicy-169475",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - Italy)",
+      "slug": "jobicy-169474",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169474-affiliate-manager-remote-italy-2"
+    },
+    {
+      "title": "Elevenlabs: Full-Stack Engineer (Front-End Leaning) - Poland",
+      "slug": "jobicy-169473",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - Turkey)",
+      "slug": "jobicy-169472",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169472-affiliate-manager-remote-turkey-2"
+    },
+    {
+      "title": "Tenable: Territory Account Manager - Enterprise",
+      "slug": "jobicy-169471",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169471-territory-account-manager-enterprise"
+    },
+    {
+      "title": "Oowlish Technology: Senior Java Engineer (AWS & Microservices)",
+      "slug": "jobicy-169470",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices"
+    },
+    {
+      "title": "Elevenlabs: Full-Stack Engineer (Backend Leaning) - Poland",
+      "slug": "jobicy-169469",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - Bulgaria)",
+      "slug": "jobicy-169468",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169468-affiliate-manager-remote-bulgaria-2"
+    },
+    {
+      "title": "Tenable: Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo",
+      "slug": "jobicy-169466",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo"
+    },
+    {
+      "title": "Oowlish Technology: Azure Cloud Engineer",
+      "slug": "jobicy-169465",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169465-azure-cloud-engineer"
+    },
+    {
+      "title": "Elevenlabs: Public Sector Partnerships - Australia",
+      "slug": "jobicy-169464",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169464-public-sector-partnerships-australia-3"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - Lithuania)",
+      "slug": "jobicy-169463",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169463-affiliate-manager-remote-lithuania-2"
+    },
+    {
+      "title": "Actian: Platform Engineering Lead [gn] – Data Intelligence Platform",
+      "slug": "jobicy-169462",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform"
+    },
+    {
+      "title": "Kayzen: Business Development Lead - Media Buyers (m/f/d)",
+      "slug": "jobicy-169460",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169460-business-development-lead-media-buyers-m-f-d-2"
+    },
+    {
+      "title": "Amplemarket: Scale Customer Success Manager",
+      "slug": "jobicy-169459",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169459-scale-customer-success-manager"
+    },
+    {
+      "title": "Tenable: Channel Account Manager",
+      "slug": "jobicy-169457",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169457-channel-account-manager-7"
+    },
+    {
+      "title": "Superside: Salesforce Operations Senior Manager",
+      "slug": "jobicy-169456",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169456-salesforce-operations-senior-manager"
+    },
+    {
+      "title": "Oowlish Technology: AWS Cloud Engineer",
+      "slug": "jobicy-169455",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169455-aws-cloud-engineer"
+    },
+    {
+      "title": "Pigment: Technical Solutions Consultant (x/f/m)",
+      "slug": "jobicy-169454",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169454-technical-solutions-consultant-x-f-m"
+    },
+    {
+      "title": "Elevenlabs: B2B Marketing - France",
+      "slug": "jobicy-169453",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169453-b2b-marketing-france-2"
+    },
+    {
+      "title": "ICEYE: Program Manager",
+      "slug": "jobicy-169452",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169452-program-manager-4"
+    },
+    {
+      "title": "EverAI: Affiliate Manager (Remote - UAE)",
+      "slug": "jobicy-169451",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169451-affiliate-manager-remote-uae-2"
+    },
+    {
+      "title": "Okta: Deal Operations Support",
+      "slug": "jobicy-169450",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169450-deal-operations-support"
+    },
+    {
+      "title": "RevenueCat: Customer Growth Advisory Lead",
+      "slug": "jobicy-169449",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169449-customer-growth-advisory-lead"
+    },
+    {
+      "title": "Actian: Ontologist [gn] | Actian Ontology Lab APAG",
+      "slug": "jobicy-169448",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169448-ontologist-gn-actian-ontology-lab-apag"
+    },
+    {
+      "title": "Headway.co: Director, Clinical Product (Payer & Outcomes)",
+      "slug": "jobicy-169444",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169444-director-clinical-product-payer-outcomes"
+    },
+    {
+      "title": "Headway.co: Principal, Clinical Product",
+      "slug": "jobicy-169443",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169443-principal-clinical-product"
+    },
+    {
+      "title": "Headway.co: Senior Engineering Manager (Infrastructure)",
+      "slug": "jobicy-169442",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169442-senior-engineering-manager-infrastructure"
+    },
+    {
+      "title": "Headway.co: Director, Patient and Brand Marketing",
+      "slug": "jobicy-169441",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169441-director-patient-and-brand-marketing"
+    },
+    {
+      "title": "Headway.co: Security Engineer (Product)",
+      "slug": "jobicy-169440",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169440-security-engineer-product"
+    },
+    {
+      "title": "Headway.co: BDA Team Lead, Care Partnerships",
+      "slug": "jobicy-169439",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169439-bda-team-lead-care-partnerships"
+    },
+    {
+      "title": "Headway.co: Senior Engineering Manager (Patient New Verticals)",
+      "slug": "jobicy-169438",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals"
+    },
+    {
+      "title": "Headway.co: Staff Product Manager, Growth Automation & Sales Effectiveness",
+      "slug": "jobicy-169437",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169437-staff-product-manager-growth-automation-sales-effectiveness"
+    },
+    {
+      "title": "Headway.co: Accounting Manager",
+      "slug": "jobicy-169436",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169436-accounting-manager-5"
+    },
+    {
+      "title": "Headway.co: Accounts Payable Manager",
+      "slug": "jobicy-169435",
+      "category": "Global Remote",
+      "date": "2026-12-16",
+      "applyUrl": "https://jobicy.com/jobs/169435-accounts-payable-manager"
+    },
     {
       "title": "Codesphere: Working Student CEO Office (m/f/d)",
       "slug": "arbeitnow-working-student-ceo-office-karlsruhe-444435",

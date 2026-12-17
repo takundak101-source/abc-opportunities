@@ -96,6 +96,23 @@ async function fetchArbeitnowJobs() {
   }
 }
 
+async function fetchJobicyJobs() {
+  try {
+    const raw = await fetchText("https://jobicy.com/api/v2/remote-jobs?count=50", 10000);
+    if (!raw) return [];
+    const data = JSON.parse(raw);
+    return (data.jobs || []).map((j) => ({
+      title: `${j.companyName}: ${j.jobTitle}`,
+      slug: `jobicy-${j.id}`,
+      category: "Global Remote",
+      date: (j.pubDate || "").slice(0, 10),
+      applyUrl: j.url,
+    }));
+  } catch {
+    return [];
+  }
+}
+
 async function main() {
   const targets = JSON.parse(readFileSync(TARGETS_FILE, "utf8"));
   const existingEmails = existsSync(EMAILS_JSON)
@@ -129,15 +146,16 @@ async function main() {
     }
   }
 
-  console.log("Fetching live Remote Software Engineer jobs from Remotive & Arbeitnow...");
-  const [remotive, arbeitnow] = await Promise.all([
+  console.log("Fetching live Remote jobs from Remotive, Arbeitnow & Jobicy...");
+  const [remotive, arbeitnow, jobicy] = await Promise.all([
     fetchRemotiveJobs(),
     fetchArbeitnowJobs(),
+    fetchJobicyJobs(),
   ]);
-  console.log(`  Remotive: ${remotive.length} jobs | Arbeitnow: ${arbeitnow.length} jobs`);
+  console.log(`  Remotive: ${remotive.length} | Arbeitnow: ${arbeitnow.length} | Jobicy: ${jobicy.length}`);
 
   const existingPortalUrls = new Set(targets.portalListings.map((p) => p.applyUrl));
-  const newPortals = [...remotive, ...arbeitnow].filter(
+  const newPortals = [...remotive, ...arbeitnow, ...jobicy].filter(
     (j) => j.applyUrl && !existingPortalUrls.has(j.applyUrl)
   );
   targets.portalListings = [...newPortals, ...targets.portalListings];
