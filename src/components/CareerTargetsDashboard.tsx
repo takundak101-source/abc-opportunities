@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Building2,
@@ -61,6 +61,30 @@ export default function CareerTargetsDashboard() {
 
   const [tab, setTab] = useState<"companies" | "portals" | "emails" | "sent" | "failed">("companies");
   const [cvEmails, setCvEmails] = useState<CvEmailEntry[]>(initialEmails);
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem("abc_custom_emails");
+      if (saved) {
+        const parsed = JSON.parse(saved) as CvEmailEntry[];
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          setCvEmails((prev) => {
+            const seen = new Set(prev.map((x) => x.email.toLowerCase()));
+            const merged = [...prev];
+            for (const item of parsed) {
+              if (item?.email && !seen.has(item.email.toLowerCase())) {
+                seen.add(item.email.toLowerCase());
+                merged.unshift(item);
+              }
+            }
+            return merged;
+          });
+        }
+      }
+    } catch {
+      // ignore localStorage errors
+    }
+  }, []);
   const unsentCvEmails = cvEmails.filter((e) => !sentSet.has(e.email.toLowerCase()));
   const [newEmail, setNewEmail] = useState("");
   const [newCompany, setNewCompany] = useState("");
@@ -117,7 +141,18 @@ export default function CareerTargetsDashboard() {
     if (cvEmails.some((x) => x.email.toLowerCase() === clean.toLowerCase())) {
       return;
     }
-    setCvEmails((prev) => [{ email: clean, company: newCompany.trim() }, ...prev]);
+    const entry = { email: clean, company: newCompany.trim() };
+    setCvEmails((prev) => [entry, ...prev]);
+    try {
+      const saved = window.localStorage.getItem("abc_custom_emails");
+      const existing = saved ? (JSON.parse(saved) as CvEmailEntry[]) : [];
+      window.localStorage.setItem(
+        "abc_custom_emails",
+        JSON.stringify([entry, ...existing])
+      );
+    } catch {
+      // ignore localStorage errors
+    }
     setNewEmail("");
     setNewCompany("");
   }
