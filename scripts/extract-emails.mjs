@@ -19,7 +19,12 @@ const posts = JSON.parse(readFileSync(POSTS_FILE, "utf8").replace(/^\uFEFF/, "")
 const seen = new Set();
 const rows = [];
 
+const NON_JOB_REGEX = /fellowship|scholarship|bursary|grant|tuition|phd|masters|study abroad/i;
+
 for (const p of posts) {
+  if (NON_JOB_REGEX.test(`${p.categoryName || ""} ${p.categorySlug || ""} ${p.title || ""}`)) {
+    continue;
+  }
   const matches = (
     (p.content || "") +
     " " +
@@ -27,7 +32,7 @@ for (const p of posts) {
   ).match(EMAIL_REGEX) || [];
 
   const uniqueEmails = [...new Set(matches)].filter(
-    (e) => !/abcopportunities|applynow|example\.com/i.test(e)
+    (e) => !/abcopportunities|applynow|example\.com|fellowship|scholarship/i.test(e)
   );
 
   for (const email of uniqueEmails) {
