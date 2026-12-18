@@ -38,3 +38,14 @@ jobs:
           git add scripts/job-emails.json scripts/job-emails.csv
           git diff --staged --quiet || git commit -m "chore: daily job emails update"
           git push
+
+      - name: Build site
+        run: npm run build
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SA }}
+          channelId: live
+          projectId: abcopportunities-3751a
