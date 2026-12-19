@@ -88,6 +88,8 @@ export default function CareerTargetsDashboard() {
   const unsentCvEmails = cvEmails.filter((e) => !sentSet.has(e.email.toLowerCase()));
   const [newEmail, setNewEmail] = useState("");
   const [newCompany, setNewCompany] = useState("");
+  const [showBulkPaste, setShowBulkPaste] = useState(false);
+  const [bulkText, setBulkText] = useState("");
   const [search, setSearch] = useState("");
   const [regionFilter, setRegionFilter] = useState("all");
   const [sectorFilter, setSectorFilter] = useState("all");
@@ -163,6 +165,44 @@ export default function CareerTargetsDashboard() {
     }
     setNewEmail("");
     setNewCompany("");
+  }
+
+  function importBulkEmails(rawText: string) {
+    const lines = rawText.split(/\r?\n/);
+    const existing = new Set(cvEmails.map((x) => x.email.toLowerCase()));
+    const toAdd: CvEmailEntry[] = [];
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed) continue;
+      const emailMatch = trimmed.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+      if (!emailMatch) continue;
+      const email = emailMatch[0];
+      const lower = email.toLowerCase();
+      if (existing.has(lower) || sentSet.has(lower)) continue;
+      existing.add(lower);
+      const remainder = trimmed
+        .replace(email, "")
+        .replace(/^[,;\s-]+|[,;\s-]+$/g, "")
+        .replace(/^"|"$/g, "")
+        .trim();
+      toAdd.push({ email, company: remainder });
+    }
+    if (toAdd.length === 0) {
+      alert("No new unsent emails found in the imported list.");
+      return;
+    }
+    setCvEmails((prev) => [...toAdd, ...prev]);
+    try {
+      const saved = window.localStorage.getItem("abc_custom_emails");
+      const prevSaved = saved ? (JSON.parse(saved) as CvEmailEntry[]) : [];
+      window.localStorage.setItem(
+        "abc_custom_emails",
+        JSON.stringify([...toAdd, ...prevSaved])
+      );
+    } catch {
+      // ignore localStorage errors
+    }
+    alert(`Added ${toAdd.length} new email(s) to CV Emails.`);
   }
 
   function downloadEmailsCsv() {
@@ -639,7 +679,61 @@ export default function CareerTargetsDashboard() {
             >
               Export CSV
             </button>
+            <label className="px-4 py-2 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-200 shrink-0 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800">
+              Import CSV
+              <input
+                type="file"
+                accept=".csv,.txt"
+                className="hidden"
+                onChange={async (e) => {
+                  const file = e.target.files?.[0];
+                  if (!file) return;
+                  const text = await file.text();
+                  importBulkEmails(text);
+                  e.target.value = "";
+                }}
+              />
+            </label>
+            <button
+              type="button"
+              onClick={() => setShowBulkPaste((v) => !v)}
+              className="px-4 py-2 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-200 shrink-0"
+            >
+              Paste List
+            </button>
           </form>
+
+          {showBulkPaste && (
+            <div className="bg-white dark:bg-[#0C1E26] p-4 rounded-2xl border border-[#E2E8F0] dark:border-slate-700 space-y-2.5">
+              <textarea
+                rows={5}
+                value={bulkText}
+                onChange={(e) => setBulkText(e.target.value)}
+                placeholder={"Paste emails (one per line or CSV, e.g. hr@company.com, Company Name)"}
+                className="w-full px-3.5 py-2 text-sm rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-[#F8FAFC] dark:bg-slate-900 dark:text-slate-100 font-mono"
+              />
+              <div className="flex justify-end gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowBulkPaste(false)}
+                  className="px-3.5 py-1.5 rounded-xl border border-[#E2E8F0] dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-300"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    importBulkEmails(bulkText);
+                    setBulkText("");
+                    setShowBulkPaste(false);
+                  }}
+                  className="px-4 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold"
+                >
+                  Add All Emails
+                </button>
+              </div>
+            </div>
+          )}
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
             {filteredEmails
