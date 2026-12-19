@@ -1,6 +1,8 @@
 name: Send CV Emails
 
 on:
+  schedule:
+    - cron: "0 7 * * *"
   workflow_dispatch:
     inputs:
       repeat:
