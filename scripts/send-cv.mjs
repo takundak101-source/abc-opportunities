@@ -85,6 +85,14 @@ async function main() {
     const p = process.env[`GMAIL_APP_PASSWORD_${i}`];
     if (u && p) accounts.push({ user: u, pass: p });
   }
+
+  // Rotate starting Gmail account each day
+  if (accounts.length > 1) {
+    const dayOffset = Math.floor(Date.now() / 86400000) % accounts.length;
+    const rotated = accounts.slice(dayOffset).concat(accounts.slice(0, dayOffset));
+    accounts.length = 0;
+    accounts.push(...rotated);
+  }
   const dailyLimit = Math.max(accounts.length, 1) * perAccountLimit;
 
   if (!existsSync(EMAILS_FILE)) {
