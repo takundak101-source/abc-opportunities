@@ -136,6 +136,62 @@ export default function CareerTargetsDashboard() {
     );
   }, [unsentCvEmails, search]);
 
+  async function syncEmailsToGitHub(newEntries: CvEmailEntry[]) {
+    const pat =
+      typeof window !== "undefined"
+        ? window.localStorage.getItem("abc_gh_pat")
+        : null;
+    if (!pat || newEntries.length === 0) return;
+    try {
+      const apiUrl =
+        "https://api.github.com/repos/takundak101-source/abc-opportunities/contents/scripts/job-emails.json";
+      const getRes = await fetch(apiUrl, {
+        headers: {
+          Authorization: `Bearer ${pat.trim()}`,
+          Accept: "application/vnd.github+json",
+        },
+      });
+      if (!getRes.ok) return;
+      const fileData = (await getRes.json()) as { content: string; sha: string };
+      const decoded = atob(fileData.content.replace(/\n/g, ""));
+      const currentList = JSON.parse(decoded) as CvEmailEntry[];
+      const seen = new Set(
+        currentList.map((x) =>
+          (typeof x === "string" ? x : x.email).toLowerCase()
+        )
+      );
+      const merged = [...currentList];
+      let added = 0;
+      for (const item of newEntries) {
+        if (!seen.has(item.email.toLowerCase())) {
+          seen.add(item.email.toLowerCase());
+          merged.push(item);
+          added++;
+        }
+      }
+      if (added === 0) return;
+      const updatedContent = btoa(
+        unescape(encodeURIComponent(JSON.stringify(merged, null, 2) + "\n"))
+      );
+      await fetch(apiUrl, {
+        method: "PUT",
+        headers: {
+          Authorization: `Bearer ${pat.trim()}`,
+          Accept: "application/vnd.github+json",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          message: `chore: add ${added} email(s) to job-emails.json from /apply`,
+          content: updatedContent,
+          sha: fileData.sha,
+          branch: "main",
+        }),
+      });
+    } catch {
+      // ignore GitHub sync errors
+    }
+  }
+
   function handleAddEmail(e: React.FormEvent) {
     e.preventDefault();
     const clean = newEmail.trim();
@@ -163,6 +219,7 @@ export default function CareerTargetsDashboard() {
     } catch {
       // ignore localStorage errors
     }
+    void syncEmailsToGitHub([entry]);
     setNewEmail("");
     setNewCompany("");
   }
@@ -202,6 +259,7 @@ export default function CareerTargetsDashboard() {
     } catch {
       // ignore localStorage errors
     }
+    void syncEmailsToGitHub(toAdd);
     alert(`Added ${toAdd.length} new email(s) to CV Emails.`);
   }
 
