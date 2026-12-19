@@ -141,8 +141,12 @@ export default function CareerTargetsDashboard() {
       alert("Please enter an email address.");
       return;
     }
-    if (cvEmails.some((x) => x.email.toLowerCase() === clean.toLowerCase())) {
-      alert("That email is already in the list.");
+    if (unsentCvEmails.some((x) => x.email.toLowerCase() === clean.toLowerCase())) {
+      alert("That email is already in the unsent list.");
+      return;
+    }
+    if (sentSet.has(clean.toLowerCase())) {
+      alert("That email was already sent (see the Emails Sent tab).");
       return;
     }
     const entry = { email: clean, company: newCompany.trim() };
