@@ -125,20 +125,24 @@ export default function CareerTargetsDashboard() {
   }, [portalListings, search]);
 
   const filteredEmails = useMemo(() => {
-    if (!search.trim()) return cvEmails;
+    if (!search.trim()) return unsentCvEmails;
     const q = search.toLowerCase();
     return unsentCvEmails.filter(
       (e) =>
         e.email.toLowerCase().includes(q) ||
         (e.company && e.company.toLowerCase().includes(q))
     );
-  }, [cvEmails, search]);
+  }, [unsentCvEmails, search]);
 
   function handleAddEmail(e: React.FormEvent) {
     e.preventDefault();
     const clean = newEmail.trim();
-    if (!clean) return;
+    if (!clean) {
+      alert("Please enter an email address.");
+      return;
+    }
     if (cvEmails.some((x) => x.email.toLowerCase() === clean.toLowerCase())) {
+      alert("That email is already in the list.");
       return;
     }
     const entry = { email: clean, company: newCompany.trim() };
