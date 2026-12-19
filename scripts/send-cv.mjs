@@ -215,6 +215,11 @@ async function main() {
       }
       console.log(`  SENT [${current.user}] -> ${job.email}`);
     } catch (err) {
+      if (/550-5\.4\.5|Daily user sending limit exceeded/i.test(err.message || "")) {
+        console.warn(`  LIMIT HIT [${current.user}] -> switching to next Gmail account...`);
+        current.sentCount = perAccountLimit;
+        continue;
+      }
       const entry = {
         email: job.email,
         company: job.company || "",
