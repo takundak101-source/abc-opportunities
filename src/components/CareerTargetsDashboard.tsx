@@ -634,7 +634,9 @@ export default function CareerTargetsDashboard() {
           </form>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-            {filteredEmails.map((item) => (
+            {filteredEmails
+              .filter((item) => !sentSet.has(item.email.toLowerCase()))
+              .map((item) => (
               <div
                 key={item.email}
                 className="bg-white dark:bg-[#0C1E26] rounded-xl border border-[#E2E8F0] dark:border-slate-700 p-4 flex items-center justify-between gap-3"
