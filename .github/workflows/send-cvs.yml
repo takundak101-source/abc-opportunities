@@ -61,3 +61,14 @@ jobs:
           git add scripts/cv-sent-log.json scripts/cv-failed-log.json scripts/job-emails.json
           git diff --staged --quiet || git commit -m "chore: update cv sent and failed email logs"
           git push
+
+      - name: Build site
+        run: npm run build
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SA }}
+          channelId: live
+          projectId: abcopportunities-3751a
