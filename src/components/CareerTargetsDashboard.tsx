@@ -432,6 +432,13 @@ export default function CareerTargetsDashboard() {
               }
               window.localStorage.setItem("abc_gh_pat", pat.trim());
               try {
+                const saved = window.localStorage.getItem("abc_custom_emails");
+                if (saved) {
+                  const customList = JSON.parse(saved) as CvEmailEntry[];
+                  if (Array.isArray(customList) && customList.length > 0) {
+                    await syncEmailsToGitHub(customList);
+                  }
+                }
                 const res = await fetch(
                   "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/send-cvs.yml/dispatches",
                   {
@@ -477,6 +484,13 @@ export default function CareerTargetsDashboard() {
               }
               window.localStorage.setItem("abc_gh_pat", pat.trim());
               try {
+                const saved = window.localStorage.getItem("abc_custom_emails");
+                if (saved) {
+                  const customList = JSON.parse(saved) as CvEmailEntry[];
+                  if (Array.isArray(customList) && customList.length > 0) {
+                    await syncEmailsToGitHub(customList);
+                  }
+                }
                 const res = await fetch(
                   "https://api.github.com/repos/takundak101-source/abc-opportunities/actions/workflows/send-cvs.yml/dispatches",
                   {
