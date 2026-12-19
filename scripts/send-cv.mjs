@@ -122,25 +122,9 @@ async function main() {
           company: "Test Company",
         },
       ]
-    : (() => {
-        const FREE_DOMAINS = new Set(["gmail.com", "yahoo.com", "outlook.com", "hotmail.com"]);
-        const sentDomains = new Set(
-          [...sentSet]
-            .map((e) => e.split("@")[1])
-            .filter((d) => d && !FREE_DOMAINS.has(d))
-        );
-        return allJobs
-          .filter((j) => {
-            if (repeatSent) return true;
-            const lower = j.email.toLowerCase();
-            if (sentSet.has(lower)) return false;
-            const domain = lower.split("@")[1];
-            if (domain && sentDomains.has(domain)) return false;
-            if (domain && !FREE_DOMAINS.has(domain)) sentDomains.add(domain);
-            return true;
-          })
-          .slice(0, dailyLimit);
-      })();
+    : allJobs
+        .filter((j) => repeatSent || !sentSet.has(j.email.toLowerCase()))
+        .slice(0, dailyLimit);
 
   console.log(
     `Mode: ${testEmail ? "TEST EMAIL" : doSend ? "LIVE SEND" : "DRY-RUN PREVIEW"} | Filter: ${
