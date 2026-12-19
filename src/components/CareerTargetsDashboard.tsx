@@ -173,7 +173,7 @@ export default function CareerTargetsDashboard() {
       const updatedContent = btoa(
         unescape(encodeURIComponent(JSON.stringify(merged, null, 2) + "\n"))
       );
-      await fetch(apiUrl, {
+      const putRes = await fetch(apiUrl, {
         method: "PUT",
         headers: {
           Authorization: `Bearer ${pat.trim()}`,
@@ -187,6 +187,11 @@ export default function CareerTargetsDashboard() {
           branch: "main",
         }),
       });
+      if (!putRes.ok) {
+        alert(
+          `Saved locally, but GitHub sync failed (${putRes.status}). Make sure your GitHub PAT has "Contents: Read and write" permission.`
+        );
+      }
     } catch {
       // ignore GitHub sync errors
     }
