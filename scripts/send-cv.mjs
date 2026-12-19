@@ -21,8 +21,8 @@ import nodemailer from "nodemailer";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const EMAILS_FILE = join(__dirname, "job-emails.json");
-const SENT_LOG_FILE = join(__dirname, ".sent-cvs.json");
-const FAILED_LOG_FILE = join(__dirname, ".failed-cvs.json");
+const SENT_LOG_FILE = join(__dirname, "cv-sent-log.json");
+const FAILED_LOG_FILE = join(__dirname, "cv-failed-log.json");
 const FAILED_CSV_FILE = join(__dirname, "failed-cvs.csv");
 const ENV_LOCAL_FILE = join(__dirname, "../.env.local");
 
