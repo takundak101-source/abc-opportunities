@@ -696,7 +696,15 @@ export default function CareerTargetsDashboard() {
             </p>
           ) : (
             <ul className="divide-y divide-[#E2E8F0] dark:divide-slate-800 text-sm">
-              {sentEmails.map((item, idx) => (
+              {sentEmails
+                .filter(
+                  (item) =>
+                    !search.trim() ||
+                    item.email.toLowerCase().includes(search.toLowerCase()) ||
+                    (item.company &&
+                      item.company.toLowerCase().includes(search.toLowerCase()))
+                )
+                .map((item, idx) => (
                 <li key={`${item.email}-${idx}`} className="py-2 flex items-center justify-between gap-4">
                   <span className="font-mono text-slate-800 dark:text-slate-100">{item.email}</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400">
